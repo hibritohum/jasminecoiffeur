@@ -45,20 +45,25 @@ export default function Analytics({ gtmId, gaId }: { gtmId: string; gaId: string
     window.addEventListener(CONSENT_EVENT, load);
 
     // Dönüşüm olayları: WhatsApp, telefon ve randevu formu
+    // Tag Manager'a dataLayer olayı, Analytics'e (gaId varsa) doğrudan gtag olayı gönderilir.
+    const track = (name: string, params: Record<string, string>) => {
+      if (gtmId) window.dataLayer!.push({ event: name, ...params });
+      if (gaId && window.gtag) window.gtag("event", name, params);
+    };
     const onClick = (e: MouseEvent) => {
       if (!loaded.current) return;
       const a = (e.target as HTMLElement | null)?.closest?.("a");
       if (!a) return;
       const href = a.getAttribute("href") || "";
       if (href.includes("wa.me/")) {
-        window.dataLayer!.push({ event: "whatsapp_click", link_url: href.split("?")[0], page_path: location.pathname });
+        track("whatsapp_click", { link_url: href.split("?")[0], page_path: location.pathname });
       } else if (href.startsWith("tel:")) {
-        window.dataLayer!.push({ event: "phone_click", page_path: location.pathname });
+        track("phone_click", { page_path: location.pathname });
       }
     };
     const onRequest = (e: Event) => {
       if (!loaded.current) return;
-      window.dataLayer!.push({ event: "appointment_request", service_category: (e as CustomEvent).detail?.category || "", page_path: location.pathname });
+      track("appointment_request", { service_category: (e as CustomEvent).detail?.category || "", page_path: location.pathname });
     };
     document.addEventListener("click", onClick, true);
     window.addEventListener("jc-appointment", onRequest);
