@@ -77,6 +77,10 @@ const tr = {
     otherCategories: "Diğer hizmetlerimiz",
     photoSoon: "Fotoğraf yakında",
     allServices: "Tüm hizmetler",
+    focusTitle: "Öne çıkan uygulamalar",
+    relatedTitle: "İlgili uygulamalar",
+    whyTitle: "Neden Jasmine Coiffeur?",
+    includes: "Bu sayfadaki uygulamalar",
   },
   gallery: {
     title: "Galeri",
@@ -147,7 +151,7 @@ const tr = {
     google: "Google yorumlarını gör",
   },
   cookie: {
-    text: "Sitemiz yalnızca dil ve çerez tercihinizi hatırlamak için tarayıcı depolamasını kullanır. Google Haritalar, onayınızla yüklenir ve Google'ın çerezlerini kullanabilir.",
+    text: "Çerez tercihinizi hatırlamak için tarayıcı depolamasını kullanırız. Google Haritalar ve ziyaret istatistikleri için Google Analytics yalnızca onayınızla yüklenir ve Google çerezlerini kullanabilir.",
     accept: "Kabul et",
     necessary: "Yalnızca gerekli",
     policy: "Çerez politikası",
@@ -176,7 +180,7 @@ const tr = {
   },
   legal: {
     title: "KVKK, Gizlilik ve Çerez Politikası",
-    updated: "Son güncelleme: Aralık 2026",
+    updated: "Son güncelleme: 13 Aralık 2026",
     sections: [
       { id: "kvkk", h: "KVKK Aydınlatma Metni", p: [
         "6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) uyarınca veri sorumlusu, Jasmine Coiffeur adına işletme sahibi Yasemin BEYAZ'dır (Merkez, Atatürk Cd. No:29/1, 07980 Kemer/Antalya).",
@@ -186,13 +190,13 @@ const tr = {
         "Haklarınız: KVKK m.11 kapsamında verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltme, silme ve itiraz etme haklarına sahipsiniz. Taleplerinizi yukarıdaki adrese yazılı olarak veya 0535 627 54 29 numarası üzerinden iletebilirsiniz.",
       ]},
       { id: "privacy", h: "Gizlilik Politikası", p: [
-        "Web sitemiz üyelik, ödeme veya kullanıcı hesabı içermez ve ziyaretçi takibi (analitik/reklam) yapmaz.",
+        "Web sitemiz üyelik, ödeme veya kullanıcı hesabı içermez ve reklam amaçlı takip yapmaz. Ziyaret istatistikleri için Google Analytics yalnızca çerez onayı verdiğinizde, IP anonimleştirmesiyle çalışır.",
         "Randevu formu verileri sitemizde saklanmaz. WhatsApp üzerinden gelen yazışmalar yalnızca randevu ve hizmet iletişimi için kullanılır ve amaç ortadan kalktığında makul süre içinde silinir.",
         "Sitemizden Instagram, YouTube, Facebook ve Google Haritalar gibi üçüncü taraf sitelere bağlantı verilir; bu sitelerin kendi gizlilik politikaları geçerlidir.",
       ]},
       { id: "cookies", h: "Çerez Politikası", p: [
         "Zorunlu: Çerez tercihinizi hatırlamak için tarayıcınızın yerel depolama alanı kullanılır. Bu kayıt kişisel veri içermez ve sitemizin çalışması için gereklidir.",
-        "Üçüncü taraf: Google Haritalar haritası yalnızca onay vermeniz halinde yüklenir ve Google tarafından çerez kullanılabilir. Onay vermezseniz harita yerine yol tarifi bağlantısı gösterilir.",
+        "Üçüncü taraf: Google Haritalar ve Google Analytics yalnızca “Kabul et” seçeneğiyle onay vermeniz halinde yüklenir; Google tarafından çerez kullanılabilir. Onay vermezseniz analitik çalışmaz ve harita yerine yol tarifi bağlantısı gösterilir.",
         "Tercihinizi değiştirmek için sayfanın altındaki “Çerez tercihleri” bağlantısını kullanabilirsiniz.",
       ]},
     ],
@@ -303,6 +307,10 @@ const en: Dictionary = {
     otherCategories: "Our other services",
     photoSoon: "Photo coming soon",
     allServices: "All services",
+    focusTitle: "Featured treatments",
+    relatedTitle: "Related treatments",
+    whyTitle: "Why Jasmine Coiffeur?",
+    includes: "Treatments on this page",
   },
   gallery: {
     title: "Gallery",
@@ -373,7 +381,7 @@ const en: Dictionary = {
     google: "See Google reviews",
   },
   cookie: {
-    text: "We only use browser storage to remember your cookie choice. Google Maps loads with your consent and may set Google cookies.",
+    text: "We use browser storage to remember your cookie choice. Google Maps and Google Analytics (visit statistics) load only with your consent and may set Google cookies.",
     accept: "Accept",
     necessary: "Necessary only",
     policy: "Cookie policy",
@@ -412,13 +420,13 @@ const en: Dictionary = {
         "Your rights: under KVKK Art. 11 you may ask whether your data is processed, request information, correction, deletion, and object. Send requests in writing to the address above or via +90 535 627 54 29.",
       ]},
       { id: "privacy", h: "Privacy Policy", p: [
-        "Our website has no membership, payments or user accounts and does not track visitors for analytics or advertising.",
+        "Our website has no membership, payments or user accounts and does no advertising tracking. Google Analytics (visit statistics) runs only if you accept cookies, with IP anonymisation.",
         "Appointment form data is not stored on our website. WhatsApp conversations are used only for appointments and service communication and are deleted within a reasonable time once no longer needed.",
         "Our website links to third-party sites such as Instagram, YouTube, Facebook and Google Maps; their own privacy policies apply.",
       ]},
       { id: "cookies", h: "Cookie Policy", p: [
         "Necessary: your browser's local storage is used to remember your cookie choice. This contains no personal data and is required for the site to work.",
-        "Third party: the Google Maps map is loaded only if you consent, and Google may set cookies. If you do not consent, a directions link is shown instead.",
+        "Third party: Google Maps and Google Analytics load only if you choose “Accept”; Google may set cookies. Without consent, no analytics run and a directions link replaces the map.",
         "You can change your choice at any time via the “Cookie settings” link at the bottom of the page.",
       ]},
     ],
@@ -527,6 +535,10 @@ const ru: Dictionary = {
     otherCategories: "Другие услуги",
     photoSoon: "Фото скоро",
     allServices: "Все услуги",
+    focusTitle: "Популярные процедуры",
+    relatedTitle: "Похожие процедуры",
+    whyTitle: "Почему Jasmine Coiffeur?",
+    includes: "Процедуры на этой странице",
   },
   gallery: {
     title: "Галерея",
@@ -597,7 +609,7 @@ const ru: Dictionary = {
     google: "Отзывы в Google",
   },
   cookie: {
-    text: "Мы используем хранилище браузера только для запоминания вашего выбора cookie. Google Карты загружаются с вашего согласия и могут использовать cookie Google.",
+    text: "Мы используем хранилище браузера, чтобы запомнить ваш выбор cookie. Google Карты и Google Analytics (статистика посещений) загружаются только с вашего согласия и могут использовать cookie Google.",
     accept: "Принять",
     necessary: "Только необходимые",
     policy: "Политика cookie",
@@ -636,13 +648,13 @@ const ru: Dictionary = {
         "Ваши права: по ст. 11 KVKK вы можете узнать, обрабатываются ли ваши данные, запросить информацию, исправление, удаление и возразить против обработки. Запросы направляйте письменно по указанному адресу или по номеру +90 535 627 54 29.",
       ]},
       { id: "privacy", h: "Политика конфиденциальности", p: [
-        "На сайте нет регистрации, оплаты и личных кабинетов; мы не отслеживаем посетителей для аналитики или рекламы.",
+        "На сайте нет регистрации, оплаты и личных кабинетов, рекламного отслеживания нет. Google Analytics (статистика посещений) работает только при вашем согласии на cookie, с анонимизацией IP.",
         "Данные формы записи на сайте не хранятся. Переписка в WhatsApp используется только для записи и общения по услугам и удаляется в разумный срок, когда она больше не нужна.",
         "Сайт содержит ссылки на сторонние ресурсы (Instagram, YouTube, Facebook, Google Карты); на них действуют их собственные правила конфиденциальности.",
       ]},
       { id: "cookies", h: "Политика cookie", p: [
         "Необходимые: локальное хранилище браузера используется для запоминания вашего выбора cookie. Оно не содержит персональных данных и нужно для работы сайта.",
-        "Сторонние: Google Карты загружаются только с вашего согласия; Google может устанавливать cookie. Без согласия вместо карты показывается ссылка на маршрут.",
+        "Сторонние: Google Карты и Google Analytics загружаются только при выборе «Принять»; Google может устанавливать cookie. Без согласия аналитика не работает, а вместо карты показывается ссылка на маршрут.",
         "Изменить выбор можно в любой момент по ссылке «Настройки cookie» внизу страницы.",
       ]},
     ],
@@ -751,6 +763,10 @@ const de: Dictionary = {
     otherCategories: "Weitere Leistungen",
     photoSoon: "Foto folgt",
     allServices: "Alle Leistungen",
+    focusTitle: "Ausgewählte Anwendungen",
+    relatedTitle: "Ähnliche Anwendungen",
+    whyTitle: "Warum Jasmine Coiffeur?",
+    includes: "Anwendungen auf dieser Seite",
   },
   gallery: {
     title: "Galerie",
@@ -821,7 +837,7 @@ const de: Dictionary = {
     google: "Google-Bewertungen ansehen",
   },
   cookie: {
-    text: "Wir nutzen den Browserspeicher nur, um Ihre Cookie-Auswahl zu speichern. Google Maps wird nur mit Ihrer Zustimmung geladen und kann Google-Cookies setzen.",
+    text: "Wir nutzen den Browserspeicher, um Ihre Cookie-Auswahl zu speichern. Google Maps und Google Analytics (Besuchsstatistik) werden nur mit Ihrer Zustimmung geladen und können Google-Cookies setzen.",
     accept: "Akzeptieren",
     necessary: "Nur notwendige",
     policy: "Cookie-Richtlinie",
@@ -860,13 +876,13 @@ const de: Dictionary = {
         "Ihre Rechte: Nach Art. 11 KVKK können Sie Auskunft, Berichtigung und Löschung verlangen sowie widersprechen. Anfragen richten Sie bitte schriftlich an die obige Adresse oder an +90 535 627 54 29.",
       ]},
       { id: "privacy", h: "Datenschutzerklärung", p: [
-        "Unsere Website hat keine Mitgliedschaft, keine Zahlungen und keine Benutzerkonten und führt kein Besuchertracking für Analyse oder Werbung durch.",
+        "Unsere Website hat keine Mitgliedschaft, keine Zahlungen und keine Benutzerkonten und kein Werbetracking. Google Analytics (Besuchsstatistik) läuft nur mit Ihrer Cookie-Zustimmung und IP-Anonymisierung.",
         "Formulardaten werden auf der Website nicht gespeichert. WhatsApp-Nachrichten nutzen wir nur für Termine und Kommunikation zu unseren Leistungen und löschen sie in angemessener Frist, wenn sie nicht mehr benötigt werden.",
         "Unsere Website verlinkt auf Drittanbieter wie Instagram, YouTube, Facebook und Google Maps; dort gelten deren eigene Datenschutzbestimmungen.",
       ]},
       { id: "cookies", h: "Cookie-Richtlinie", p: [
         "Notwendig: Der lokale Speicher Ihres Browsers speichert Ihre Cookie-Auswahl. Er enthält keine personenbezogenen Daten und ist für den Betrieb der Website erforderlich.",
-        "Drittanbieter: Google Maps wird nur mit Ihrer Zustimmung geladen; Google kann dabei Cookies setzen. Ohne Zustimmung wird stattdessen ein Routenlink angezeigt.",
+        "Drittanbieter: Google Maps und Google Analytics werden nur bei „Akzeptieren“ geladen; Google kann Cookies setzen. Ohne Zustimmung läuft keine Analyse, und statt der Karte erscheint ein Routenlink.",
         "Ihre Auswahl können Sie jederzeit über den Link „Cookie-Einstellungen“ am Seitenende ändern.",
       ]},
     ],

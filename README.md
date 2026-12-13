@@ -17,6 +17,7 @@
 | Ana sayfa (13 bölüm) | `/tr/` `/en/` `/ru/` `/de/` |
 | Hakkımızda | `/tr/about/` |
 | Hizmetlerimiz + 10 kategori sayfası | `/tr/services/`, `/tr/services/hair-coloring/` … |
+| 11 öne çıkan hizmet sayfası (balyaj, ombre, röfle, keratin, saç botoksu, protez tırnak, manikür, pedikür, gelin saçı, kaş tasarımı, kirpik lifting) | `/tr/services/hair-coloring/balayage/` … |
 | Galeri (12 kategori, lightbox) | `/tr/gallery/` |
 | Fiyat Bilgisi (138 hizmet) | `/tr/prices/` |
 | İletişim (harita + form) | `/tr/contact/` |
@@ -24,7 +25,7 @@
 | Kemer mahalleleri + 12 mahalle sayfası | `/tr/kemer/`, `/tr/kemer/beldibi/` … |
 | KVKK, Gizlilik ve Çerez Politikası | `/tr/privacy/` |
 
-Toplam **125 sayfa**. Kök adres (`/`), ziyaretçiyi tarayıcı diline göre ilgili dile yönlendirir.
+Toplam **169 sayfa** (11 öne çıkan hizmet için ayrı SEO sayfaları dahil). Kök adres (`/`), ziyaretçiyi tarayıcı diline göre ilgili dile yönlendirir.
 
 **Randevu sistemi:** Form doğrulanır (zorunlu alanlar, telefon, geçmiş tarih, çalışma saati). Spam koruması olarak gizli alan ve süre kontrolü kullanılır. Gönderilen bilgiler hiçbir sunucuda saklanmaz. Form, yapılandırılmış bir WhatsApp mesajına dönüşür ve **905356275429** numarasına açılır. Müşteriye "talebiniz alındı, randevunuz salon onayıyla kesinleşir" bilgisi gösterilir. Yabancı müşterilerin mesajlarında hizmet adlarının Türkçesi de parantez içinde yer alır.
 
@@ -94,6 +95,24 @@ Sitede hazır gelen SEO altyapısı:
 - Open Graph ve Twitter Card paylaşım görselleri
 - Schema.org yapılandırılmış verileri: `BeautySalon` / `HairSalon` / `LocalBusiness` (adres, konum, çalışma saatleri, sosyal hesaplar), her hizmet için `Service` + `OfferCatalog`, `BreadcrumbList`
 - 12 mahalle için yerel içerik sayfaları
+
+---
+
+## 3b. Google Analytics 4, Search Console, Yandex ve Bing
+
+Doğrulama kodlarını ve ölçüm kimliğini `content/site.json` dosyasına (ya da Pages CMS → **İşletme Bilgileri** bölümüne) yazmanız yeterli. Kaydettiğinizde site otomatik güncellenir.
+
+| Alan | Nereden alınır? | Örnek |
+|---|---|---|
+| `ga4MeasurementId` | analytics.google.com → Yönetici → Veri akışları → Web | `G-AB12CD34EF` |
+| `googleSiteVerification` | Search Console → "URL ön eki" mülkü → HTML etiketi yöntemi; yalnızca `content="..."` içindeki değer | `abc123...` |
+| `yandexVerification` | webmaster.yandex.com → Meta etiket yöntemi | `1a2b3c...` |
+| `bingVerification` | bing.com/webmasters → Meta etiket yöntemi (`msvalidate.01`) | `ABCDEF...` |
+
+- **Analytics ve KVKK:** Google Analytics yalnızca ziyaretçi çerez bildiriminde **"Kabul et"** seçerse yüklenir. "Yalnızca gerekli" seçilirse hiçbir ölçüm yapılmaz. IP anonimleştirme açıktır.
+- **Search Console:** "Alan adı" türünde bir mülkünüz varsa (DNS ile doğrulandıysa) `googleSiteVerification` alanını boş bırakabilirsiniz.
+
+Ayrıntılı rakip analizi ve yerel SEO planı için bkz. **`docs/SEO-STRATEJISI.md`**.
 
 ---
 

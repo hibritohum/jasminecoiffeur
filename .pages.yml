@@ -162,6 +162,10 @@ content:
       - { name: directionsUrl, label: "Yol tarifi bağlantısı", type: string }
       - { name: googleReviewsUrl, label: "Google yorumları bağlantısı", type: string }
       - { name: heroImage, label: "Ana sayfa büyük fotoğraf", type: image }
+      - { name: ga4MeasurementId, label: "Google Analytics 4 ölçüm kimliği (G-XXXXXXX)", type: string }
+      - { name: googleSiteVerification, label: "Google Search Console doğrulama kodu (yalnızca content değeri)", type: string }
+      - { name: yandexVerification, label: "Yandex Webmaster doğrulama kodu", type: string }
+      - { name: bingVerification, label: "Bing Webmaster doğrulama kodu", type: string }
 
   - name: services
     label: Hizmetler

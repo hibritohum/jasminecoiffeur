@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { locales, ogLocale, type Locale } from "@/i18n/config";
 import { absUrl, site } from "./site";
+import { categories } from "./content";
+import { pick } from "@/i18n/config";
 
 /** path: dil ön eki olmadan, sonda "/" ile (ör. "services/" ya da "") */
 export function pageMeta(lang: Locale, path: string, title: string, description: string): Metadata {
@@ -33,7 +35,8 @@ export function salonSchema(lang: Locale) {
     "@type": ["BeautySalon", "HairSalon", "LocalBusiness"],
     "@id": absUrl("/#salon"),
     name: "Jasmine Coiffeur",
-    alternateName: "Jasmine Coiffeur Hair Design & Beauty Center",
+    alternateName: ["Jasmine Coiffeur Hair Design & Beauty Center", "Jasmine Coiffeur Kemer", "Jasmine Kuaför Kemer"],
+    slogan: "Jasmine Coiffeur'da Her Dokunuş, Sizi Hayal Ettiğiniz Güzelliğe Bir Adım Daha Yaklaştırır.",
     description: "Hair Design & Beauty Center – Kemer, Antalya",
     url: absUrl(`/${lang}/`),
     logo: absUrl("/images/brand/logo.png"),
@@ -61,6 +64,14 @@ export function salonSchema(lang: Locale) {
     ],
     sameAs: [site.social.instagram, site.social.youtube, site.social.facebook],
     knowsLanguage: ["tr", "en", "ru", "de"],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Jasmine Coiffeur",
+      itemListElement: categories.map((c) => ({
+        "@type": "Offer",
+        itemOffered: { "@type": "Service", name: pick(c.name, lang), url: absUrl(`/${lang}/services/${c.slug}/`) },
+      })),
+    },
   };
 }
 
