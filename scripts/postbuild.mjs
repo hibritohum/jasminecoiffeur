@@ -4,7 +4,7 @@ import path from "node:path";
 
 const out = path.join(process.cwd(), "out");
 const site = JSON.parse(fs.readFileSync(path.join(process.cwd(), "content", "site.json"), "utf8"));
-const bp = process.env.BASE_PATH || "";
+const bp = (site.customDomain || "").trim() ? "" : process.env.BASE_PATH || "";
 
 fs.writeFileSync(path.join(out, ".nojekyll"), "");
 if (site.customDomain && site.customDomain.trim()) {

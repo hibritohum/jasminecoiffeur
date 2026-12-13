@@ -1,7 +1,13 @@
+import fs from "node:fs";
+
 /** GitHub Pages için statik dışa aktarım.
- *  BASE_PATH: depo adı alt yolu (ör. /jasmine-coiffeur). Özel alan adında boş kalır.
- *  GitHub Actions bunu otomatik ayarlar. */
-const basePath = process.env.BASE_PATH || "";
+ *  content/site.json içinde customDomain doluysa site alan adının köküne derlenir
+ *  (alt yol yok, tüm adresler https://<customDomain> ile üretilir).
+ *  Boşsa GitHub Actions'ın verdiği alt yol (ör. /jasminecoiffeur) ve adres kullanılır. */
+const site = JSON.parse(fs.readFileSync(new URL("./content/site.json", import.meta.url), "utf8"));
+const domain = (site.customDomain || "").trim();
+const basePath = domain ? "" : process.env.BASE_PATH || "";
+const siteUrl = domain ? `https://${domain}` : process.env.SITE_URL || site.siteUrl || "";
 
 const nextConfig = {
   output: "export",
@@ -10,7 +16,7 @@ const nextConfig = {
   images: { unoptimized: true },
   env: {
     NEXT_PUBLIC_BASE_PATH: basePath,
-    NEXT_PUBLIC_SITE_URL: process.env.SITE_URL || "",
+    NEXT_PUBLIC_SITE_URL: siteUrl,
   },
   poweredByHeader: false,
   reactStrictMode: true,
