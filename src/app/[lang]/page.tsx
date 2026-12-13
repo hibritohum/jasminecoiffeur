@@ -15,6 +15,9 @@ import { ButtonLink } from "@/components/Button";
 import MapEmbed from "@/components/MapEmbed";
 import Gallery from "@/components/Gallery";
 import Testimonials from "@/components/Testimonials";
+import { homeSeo } from "@/data/home-seo";
+import { focusServices } from "@/data/focus-services";
+import JsonLd from "@/components/JsonLd";
 import { ArrowIcon, ClockIcon, InstagramIcon, PhoneIcon, PinIcon, WhatsAppIcon, YouTubeIcon } from "@/components/Icons";
 
 export const generateStaticParams = langParams;
@@ -40,6 +43,8 @@ export default async function HomePage({ params }: LangParams) {
     const item = cat?.items.find((i) => i.id === id);
     return item && { id, name: pick(item.name, lang), cat };
   }).filter(Boolean) as { id: string; name: string; cat: (typeof categories)[number] }[];
+  const hs = homeSeo[lang];
+  const focusByItem = new Map(focusServices.flatMap((f) => f.items.map((id) => [id, f] as const)));
   const care = getCategory("hair-care-repair")!;
   const bridal = getCategory("bridal-packages")!;
   const beforeAfter = galleryView(lang, (c) => (t.gallery.categories as Record<string, string>)[c] || "Jasmine Coiffeur")
@@ -157,6 +162,28 @@ export default async function HomePage({ params }: LangParams) {
         </div>
       </section>
 
+      {/* KEMER GÜZELLİK MERKEZİ – içerik bölümü */}
+      <section className="section pt-0">
+        <div className="container-site grid gap-12 lg:grid-cols-[1.2fr_1fr]">
+          <div>
+            <SectionHeading eyebrow={hs.pillarEyebrow} title={hs.pillarTitle} align="left" />
+            {hs.pillar.map((p, i) => <p key={i} className="reveal mb-5 text-[15px] leading-[1.9] text-ink-soft">{p}</p>)}
+          </div>
+          <div className="reveal self-end border border-gold/40 p-8">
+            <h3 className="text-[11px] font-semibold uppercase tracking-luxe text-gold-dark">{hs.focusTitle}</h3>
+            <ul className="mt-5 grid grid-cols-2 gap-x-6">
+              {focusServices.map((f) => (
+                <li key={f.slug} className="border-b border-mink/15">
+                  <Link href={`/${lang}/services/${f.category}/${f.slug}/`} className="group flex items-center justify-between gap-2 py-3 text-[14px] text-ink hover:text-gold-dark">
+                    {pick(f.h1, lang)} <ArrowIcon className="h-3.5 w-3.5 shrink-0 text-gold opacity-60 group-hover:opacity-100" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
       {/* 5 · POPÜLER SAÇ UYGULAMALARI */}
       <section className="section bg-cream-deep">
         <div className="container-site">
@@ -164,7 +191,7 @@ export default async function HomePage({ params }: LangParams) {
           <ol className="mx-auto mt-14 grid max-w-4xl gap-x-12 sm:grid-cols-2">
             {popular.map((p, i) => (
               <li key={p.id} className="reveal border-b border-mink/20">
-                <Link href={`/${lang}/services/${p.cat.slug}/`} className="group flex items-baseline gap-5 py-5">
+                <Link href={focusByItem.get(p.id) ? `/${lang}/services/${p.cat.slug}/${focusByItem.get(p.id)!.slug}/` : `/${lang}/services/${p.cat.slug}/`} className="group flex items-baseline gap-5 py-5">
                   <span className="font-serif text-lg text-gold">{String(i + 1).padStart(2, "0")}</span>
                   <span className="flex-1">
                     <span className="block font-serif text-2xl text-ink transition-colors group-hover:text-gold-dark">{p.name}</span>
@@ -287,6 +314,29 @@ export default async function HomePage({ params }: LangParams) {
             ))}
           </div>
         </div>
+      </section>
+
+      {/* SIK SORULAN SORULAR */}
+      <section className="section" aria-labelledby="faq">
+        <div className="container-site max-w-3xl">
+          <h2 id="faq" className="reveal text-center font-serif text-4xl text-ink sm:text-5xl">{hs.faqTitle}</h2>
+          <div className="hairline mx-auto my-8 w-32" aria-hidden />
+          <div className="divide-y divide-mink/20 border-y border-mink/20">
+            {hs.faq.map((f) => (
+              <details key={f.q} className="group py-5">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-serif text-xl text-ink marker:hidden">
+                  {f.q}
+                  <span className="text-2xl leading-none text-gold transition-transform group-open:rotate-45" aria-hidden>+</span>
+                </summary>
+                <p className="mt-3 text-[15px] leading-relaxed text-ink-soft">{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+        <JsonLd data={{
+          "@context": "https://schema.org", "@type": "FAQPage",
+          mainEntity: hs.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+        }} />
       </section>
 
       {/* 13 · GOOGLE HARİTALAR */}

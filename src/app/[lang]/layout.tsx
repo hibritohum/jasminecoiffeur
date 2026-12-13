@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import { isLocale, locales, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
-import { asset, SITE_URL } from "@/lib/site";
+import { asset, site, SITE_URL } from "@/lib/site";
 import { salonSchema } from "@/lib/seo";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -12,6 +12,7 @@ import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import CookieConsent from "@/components/CookieConsent";
 import Reveal from "@/components/Reveal";
 import JsonLd from "@/components/JsonLd";
+import Analytics from "@/components/Analytics";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -34,6 +35,11 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
     },
     manifest: asset("/manifest.webmanifest"),
     robots: { index: true, follow: true },
+    verification: {
+      google: site.googleSiteVerification || undefined,
+      yandex: site.yandexVerification || undefined,
+      other: site.bingVerification ? { "msvalidate.01": site.bingVerification } : undefined,
+    },
   };
 }
 
@@ -59,6 +65,7 @@ export default async function LangLayout({ children, params }: { children: React
         <FloatingWhatsApp label={t.wa.float} message={t.wa.book} />
         <CookieConsent lang={l} t={t.cookie} />
         <Reveal />
+        <Analytics id={(site.ga4MeasurementId || "").trim()} />
         <JsonLd data={salonSchema(l)} />
       </body>
     </html>

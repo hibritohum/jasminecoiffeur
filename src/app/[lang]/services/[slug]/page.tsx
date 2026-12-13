@@ -8,6 +8,8 @@ import { breadcrumbSchema, pageMeta } from "@/lib/seo";
 import { categories, getCategory, priceFor } from "@/lib/content";
 import { absUrl } from "@/lib/site";
 import { waLink } from "@/lib/whatsapp";
+import { categorySeo } from "@/data/seo-categories";
+import { focusForCategory } from "@/data/focus-services";
 import PageHero from "@/components/PageHero";
 import ServiceVisual from "@/components/ServiceVisual";
 import JsonLd from "@/components/JsonLd";
@@ -24,7 +26,9 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { lang, t } = await resolveLang(params);
   const c = getCategory(slug);
   if (!c) return {};
-  return pageMeta(lang, `services/${slug}/`, fill(t.meta.serviceTitle, { name: pick(c.name, lang) }), pick(c.summary, lang) + " " + t.meta.servicesDesc);
+  const seo = categorySeo[slug];
+  if (seo) return pageMeta(lang, `services/${slug}/`, pick(seo.title, lang), pick(seo.desc, lang));
+  return pageMeta(lang, `services/${slug}/`, fill(t.meta.serviceTitle, { name: pick(c.name, lang) }), pick(c.summary, lang));
 }
 
 export default async function ServiceCategoryPage({ params }: P) {
@@ -33,6 +37,9 @@ export default async function ServiceCategoryPage({ params }: P) {
   const c = getCategory(slug);
   if (!c) notFound();
   const name = pick(c.name, lang);
+  const seo = categorySeo[c.slug];
+  const h1 = seo ? pick(seo.h1, lang) : name;
+  const focus = focusForCategory(c.slug);
   const others = categories.filter((x) => x.slug !== c.slug);
   const crumbs = [
     { href: `/${lang}/`, label: t.nav.home },
@@ -41,7 +48,7 @@ export default async function ServiceCategoryPage({ params }: P) {
   ];
   return (
     <>
-      <PageHero eyebrow={t.services.title} title={name} text={pick(c.summary, lang)} crumbs={crumbs}>
+      <PageHero eyebrow={t.services.title} title={h1} text={pick(c.summary, lang)} crumbs={crumbs}>
         <div className="mt-10 flex flex-col gap-3 sm:flex-row">
           <ButtonLink href={waLink(fill(t.wa.bookService, { service: name }))} variant="wa"><WhatsAppIcon className="h-4 w-4" />{t.services.bookCategory}</ButtonLink>
           <ButtonLink href={`/${lang}/appointment/?hizmet=${c.slug}`} variant="outlineLight">{t.form.title}</ButtonLink>
@@ -51,15 +58,39 @@ export default async function ServiceCategoryPage({ params }: P) {
       <section className="section">
         <div className="container-site grid gap-14 lg:grid-cols-[1.1fr_1fr]">
           <div>
-            <div className="prose-lux reveal"><p className="!text-[16px]">{pick(c.description, lang)}</p></div>
+            <div className="prose-lux reveal">
+              {seo && <p className="!text-[17px] !text-ink">{pick(seo.intro, lang)}</p>}
+              <p className="!text-[16px]">{pick(c.description, lang)}</p>
+            </div>
             <aside className="reveal mt-8 border-l-2 border-gold bg-cream-deep p-7">
               <h2 className="text-[11px] font-semibold uppercase tracking-luxe text-gold-dark">{t.services.infoTitle}</h2>
               <p className="mt-3 text-[14px] leading-relaxed text-ink-soft">{pick(c.info, lang)}</p>
             </aside>
           </div>
-          <ServiceVisual image={c.image} icon={c.icon} alt={name} label={t.services.photoSoon} className="reveal aspect-[4/3] lg:aspect-auto lg:min-h-[420px]" sizes="(min-width:1024px) 45vw, 100vw" />
+          <ServiceVisual image={c.image} icon={c.icon} alt={seo ? pick(seo.alt, lang) : name} label={t.services.photoSoon} className="reveal aspect-[4/3] lg:aspect-auto lg:min-h-[420px]" sizes="(min-width:1024px) 45vw, 100vw" />
         </div>
       </section>
+
+      {focus.length > 0 && (
+        <section className="pb-16 sm:pb-20">
+          <div className="container-site">
+            <h2 className="text-center font-serif text-3xl text-ink">{t.services.focusTitle}</h2>
+            <ul className="mx-auto mt-8 grid max-w-5xl gap-4 sm:grid-cols-3">
+              {focus.map((f) => (
+                <li key={f.slug}>
+                  <Link href={`/${lang}/services/${c.slug}/${f.slug}/`} className="group flex h-full flex-col border border-mink/20 bg-white/60 p-6 hover:border-gold">
+                    <span className="font-serif text-2xl text-ink group-hover:text-gold-dark">{pick(f.h1, lang)}</span>
+                    <span className="mt-2 flex-1 text-[13px] leading-relaxed text-mink-dark">{pick(f.desc, lang)}</span>
+                    <span className="mt-4 inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-gold-dark">
+                      {t.services.explore} <ArrowIcon className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       <section className="section bg-cream-deep pt-16 sm:pt-20">
         <div className="container-site">
@@ -109,7 +140,7 @@ export default async function ServiceCategoryPage({ params }: P) {
       <JsonLd data={[
         breadcrumbSchema(crumbs.map((x) => ({ name: x.label, url: absUrl(x.href) }))),
         {
-          "@context": "https://schema.org", "@type": "Service", name, serviceType: name,
+          "@context": "https://schema.org", "@type": "Service", name: h1, serviceType: name,
           description: pick(c.description, lang),
           provider: { "@id": absUrl("/#salon") },
           areaServed: { "@type": "City", name: "Kemer" },
