@@ -76,7 +76,7 @@ Google'ın `robots.txt` ve `sitemap.xml` dosyalarını doğru okuması için ken
    - Kök alan (`@`) için **A** kayıtları → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
 2. **Settings → Pages → Custom domain** alanına `www.jasminecoiffeur.com` yazıp kaydedin.
 3. DNS doğrulandıktan sonra **Enforce HTTPS** kutusunu işaretleyin.
-4. Actions sekmesinden "Siteyi yayınla" işini **Re-run** ile bir kez daha çalıştırın. Böylece tüm SEO adresleri yeni alan adıyla üretilir.
+4. `content/site.json` dosyasındaki `customDomain` alanına alan adınızı yazın (ör. `jasminecoiffeur.com`). Site artık her derlemede bu alan adının köküne ve `https://` adresleriyle üretilir; GitHub'ın alt yolu kullanılmaz.
 
 ---
 
