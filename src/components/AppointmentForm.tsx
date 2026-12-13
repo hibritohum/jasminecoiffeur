@@ -87,6 +87,7 @@ export default function AppointmentForm({ lang, t, cats, idPrefix = "f" }: {
     ].filter(Boolean) as string[];
     const url = waLink(lines.join("\n"));
     setSentUrl(url);
+    window.dispatchEvent(new CustomEvent("jc-appointment", { detail: { category } }));
     window.open(url, "_blank", "noopener,noreferrer");
   }
 
