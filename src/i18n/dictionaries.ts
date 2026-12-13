@@ -125,7 +125,7 @@ const tr = {
     openWa: "WhatsApp'ı aç",
     newRequest: "Yeni talep oluştur",
     notConfirmed: "Bu form bir randevu talebidir; randevunuz salonumuzun onayıyla kesinleşir.",
-    waGreeting: "Merhaba Jasmine Coiffeur, randevu almak istiyorum.",
+    waGreeting: "Merhaba, Jasmine Coiffeur web sitesinden randevu talebi oluşturuyorum.",
   },
   wa: {
     book: "Merhaba Jasmine Coiffeur, randevu almak istiyorum.",
@@ -351,7 +351,7 @@ const en: Dictionary = {
     openWa: "Open WhatsApp",
     newRequest: "New request",
     notConfirmed: "This form is a request; your appointment is confirmed once our salon replies.",
-    waGreeting: "Hello Jasmine Coiffeur, I would like to book an appointment.",
+    waGreeting: "Hello, I am sending an appointment request from the Jasmine Coiffeur website.",
   },
   wa: {
     book: "Hello Jasmine Coiffeur, I would like to book an appointment.",
@@ -575,7 +575,7 @@ const ru: Dictionary = {
     openWa: "Открыть WhatsApp",
     newRequest: "Новая заявка",
     notConfirmed: "Это заявка; запись подтверждается после ответа салона.",
-    waGreeting: "Здравствуйте, Jasmine Coiffeur! Хочу записаться.",
+    waGreeting: "Здравствуйте! Отправляю заявку на запись с сайта Jasmine Coiffeur.",
   },
   wa: {
     book: "Здравствуйте, Jasmine Coiffeur! Хочу записаться.",
@@ -799,7 +799,7 @@ const de: Dictionary = {
     openWa: "WhatsApp öffnen",
     newRequest: "Neue Anfrage",
     notConfirmed: "Dies ist eine Anfrage; Ihr Termin ist bestätigt, sobald unser Salon antwortet.",
-    waGreeting: "Hallo Jasmine Coiffeur, ich möchte gern einen Termin vereinbaren.",
+    waGreeting: "Hallo, ich sende eine Terminanfrage über die Website von Jasmine Coiffeur.",
   },
   wa: {
     book: "Hallo Jasmine Coiffeur, ich möchte gern einen Termin vereinbaren.",
