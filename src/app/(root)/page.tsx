@@ -2,9 +2,13 @@ import type { Metadata } from "next";
 import { absUrl, BASE_PATH } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Jasmine Coiffeur | Kemer",
-  robots: { index: false, follow: true },
-  alternates: { canonical: absUrl("/tr/") },
+  title: "Jasmine Coiffeur | Kemer Kadın Kuaförü ve Güzellik Merkezi",
+  description: "Kemer Merkez'de 20 yılı aşkın deneyimle kadın kuaförü ve güzellik merkezi. Türkçe, English, Русский, Deutsch.",
+  robots: { index: true, follow: true },
+  alternates: {
+    canonical: absUrl("/tr/"),
+    languages: { tr: absUrl("/tr/"), en: absUrl("/en/"), ru: absUrl("/ru/"), de: absUrl("/de/"), "x-default": absUrl("/tr/") },
+  },
 };
 
 /** Kök adres: tarayıcı diline göre /tr/, /en/, /ru/ veya /de/ sayfasına yönlendirir. */
