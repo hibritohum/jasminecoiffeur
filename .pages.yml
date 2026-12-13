@@ -1,0 +1,197 @@
+# Pages CMS (https://pagescms.org) – kod bilmeden içerik düzenleme paneli.
+# GitHub hesabınızla app.pagescms.org adresinden giriş yapıp bu depoyu seçin.
+# Kaydettiğiniz her değişiklik depoya işlenir ve site birkaç dakika içinde otomatik güncellenir.
+
+media:
+  input: public/images
+  output: /images
+
+components:
+  l10n:
+    type: object
+    fields:
+      - { name: tr, label: Türkçe, type: string }
+      - { name: en, label: İngilizce, type: string }
+      - { name: ru, label: Rusça, type: string }
+      - { name: de, label: Almanca, type: string }
+  l10nText:
+    type: object
+    fields:
+      - { name: tr, label: Türkçe, type: text }
+      - { name: en, label: İngilizce, type: text }
+      - { name: ru, label: Rusça, type: text }
+      - { name: de, label: Almanca, type: text }
+
+content:
+  - name: prices
+    label: Fiyatlar
+    type: file
+    path: content/prices.json
+    format: json
+    fields:
+      - { name: _bilgi, label: Not, type: text, description: "Bu alanı değiştirmeyin." }
+      - name: prices
+        label: Hizmet fiyatları
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.service} — {fields.price}"
+        fields:
+          - { name: id, label: "Kimlik (değiştirmeyin)", type: string }
+          - { name: service, label: Hizmet, type: string }
+          - { name: price, label: Fiyat, type: string, description: "Ör. 1.500 ₺ — boş bırakılırsa 'Fiyat sor' görünür." }
+
+  - name: gallery
+    label: Galeri
+    type: file
+    path: content/gallery.json
+    format: json
+    fields:
+      - { name: _bilgi, label: Not, type: text, description: "Bu alanı değiştirmeyin." }
+      - name: items
+        label: Fotoğraflar
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {fields.category}"
+        fields:
+          - name: type
+            label: Tür
+            type: select
+            options:
+              values: [photo, before-after]
+          - { name: src, label: "Fotoğraf (tek fotoğraf için)", type: image }
+          - { name: before, label: "Öncesi fotoğrafı", type: image }
+          - { name: after, label: "Sonrası fotoğrafı", type: image }
+          - name: category
+            label: Kategori
+            type: select
+            options:
+              values: [haircut, coloring, balayage, ombre, highlights, keratin, botox, bridal, makeup, skincare, nails, salon]
+          - { name: alt, label: "Açıklama (SEO alt metni)", component: l10n }
+          - { name: sample, label: "Örnek görsel mi? (gerçek çalışma değilse işaretleyin)", type: boolean }
+
+  - name: testimonials
+    label: Müşteri Yorumları
+    type: file
+    path: content/testimonials.json
+    format: json
+    fields:
+      - { name: _bilgi, label: Not, type: text, description: "Bu alanı değiştirmeyin." }
+      - name: testimonials
+        label: "Yorumlar (yalnızca gerçek ve izinli yorumlar)"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.name}"
+        fields:
+          - { name: name, label: "Müşteri adı (ör. Ayşe K.)", type: string }
+          - { name: text, label: Yorum, component: l10nText }
+          - { name: source, label: "Kaynak (ör. Google)", type: string }
+          - { name: date, label: Tarih, type: string }
+
+  - name: campaigns
+    label: Kampanyalar
+    type: file
+    path: content/campaigns.json
+    format: json
+    fields:
+      - { name: _bilgi, label: Not, type: text, description: "Bu alanı değiştirmeyin." }
+      - name: campaigns
+        label: Kampanyalar
+        type: object
+        list: true
+        fields:
+          - { name: active, label: Yayında, type: boolean }
+          - { name: title, label: Başlık, component: l10n }
+          - { name: text, label: Metin, component: l10nText }
+          - { name: validUntil, label: "Son geçerlilik (YYYY-AA-GG, boş = süresiz)", type: string }
+
+  - name: site
+    label: İşletme Bilgileri
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - { name: _bilgi, label: Not, type: text }
+      - { name: siteUrl, label: "Site adresi (boş bırakın, otomatik)", type: string }
+      - { name: customDomain, label: "Özel alan adı (ör. www.jasminecoiffeur.com)", type: string }
+      - { name: brand, label: Marka, type: string }
+      - { name: tagline, label: Alt başlık, type: string }
+      - { name: owner, label: İşletme sahibi, type: string }
+      - { name: phoneDisplay, label: "Telefon (görünen)", type: string }
+      - { name: phoneE164, label: "Telefon (+90 ile, boşluksuz)", type: string }
+      - { name: whatsappNumber, label: "WhatsApp (90 ile, boşluksuz)", type: string }
+      - { name: email, label: E-posta, type: string }
+      - name: address
+        label: Adres
+        type: object
+        fields:
+          - { name: street, label: Sokak, type: string }
+          - { name: postalCode, label: Posta kodu, type: string }
+          - { name: city, label: İlçe, type: string }
+          - { name: region, label: İl, type: string }
+          - { name: country, label: Ülke kodu, type: string }
+          - { name: full, label: Tam adres, type: string }
+      - name: geo
+        label: Konum
+        type: object
+        fields:
+          - { name: lat, label: Enlem, type: number }
+          - { name: lng, label: Boylam, type: number }
+      - name: hours
+        label: Çalışma saatleri
+        type: object
+        fields:
+          - { name: open, label: "Açılış (ör. 09:00)", type: string }
+          - { name: close, label: "Kapanış (ör. 21:00)", type: string }
+          - { name: everyDay, label: Her gün açık, type: boolean }
+      - { name: experienceYears, label: Deneyim yılı, type: number }
+      - name: social
+        label: Sosyal medya
+        type: object
+        fields:
+          - { name: instagram, label: Instagram, type: string }
+          - { name: youtube, label: YouTube, type: string }
+          - { name: facebook, label: Facebook, type: string }
+      - { name: mapEmbedUrl, label: "Google Haritalar embed adresi", type: string }
+      - { name: mapPlaceUrl, label: "Google Haritalar işletme bağlantısı", type: string }
+      - { name: directionsUrl, label: "Yol tarifi bağlantısı", type: string }
+      - { name: googleReviewsUrl, label: "Google yorumları bağlantısı", type: string }
+      - { name: heroImage, label: "Ana sayfa büyük fotoğraf", type: image }
+
+  - name: services
+    label: Hizmetler
+    type: file
+    path: content/services.json
+    format: json
+    fields:
+      - { name: _bilgi, label: Not, type: text }
+      - name: categories
+        label: Hizmet kategorileri
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.name.tr}"
+        fields:
+          - { name: slug, label: "Adres kısaltması (değiştirmeyin)", type: string }
+          - { name: icon, label: "Simge (değiştirmeyin)", type: string }
+          - { name: image, label: "Kategori fotoğrafı", type: image }
+          - { name: name, label: Kategori adı, component: l10n }
+          - { name: summary, label: Kısa açıklama, component: l10nText }
+          - { name: description, label: Ayrıntılı açıklama, component: l10nText }
+          - { name: info, label: Uygulama bilgisi, component: l10nText }
+          - name: items
+            label: Uygulamalar
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{fields.name.tr}"
+            fields:
+              - { name: id, label: "Kimlik (yeni eklerken benzersiz yazın)", type: string }
+              - { name: name, label: Uygulama adı, component: l10n }

@@ -1,0 +1,11 @@
+{
+  "_bilgi": "Kampanyalar ana sayfada gösterilir. active: true olanlar görünür. Boş bırakılan diller Türkçe metni gösterir.",
+  "campaigns": [
+    {
+      "active": false,
+      "title": { "tr": "Örnek kampanya başlığı", "en": "", "ru": "", "de": "" },
+      "text": { "tr": "Kampanya açıklamasını buraya yazın.", "en": "", "ru": "", "de": "" },
+      "validUntil": ""
+    }
+  ]
+}

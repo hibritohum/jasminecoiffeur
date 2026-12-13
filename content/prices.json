@@ -1,0 +1,695 @@
+{
+  "_bilgi": "Fiyatları 'price' alanına yazın, ör. \"1.500 ₺\" veya \"1.500 ₺'den başlayan\". Boş bırakılan hizmetlerde 'Bilgi için sorun' ve WhatsApp 'Fiyat sor' butonu görünür. 'id' alanını değiştirmeyin.",
+  "prices": [
+    {
+      "id": "hair-cut-design--kadin-sac-kesimi",
+      "service": "Saç Kesimi ve Tasarım – Kadın saç kesimi",
+      "price": ""
+    },
+    {
+      "id": "hair-cut-design--modern-sac-kesimi",
+      "service": "Saç Kesimi ve Tasarım – Modern saç kesimi",
+      "price": ""
+    },
+    {
+      "id": "hair-cut-design--katli-sac-kesimi",
+      "service": "Saç Kesimi ve Tasarım – Katlı saç kesimi",
+      "price": ""
+    },
+    {
+      "id": "hair-cut-design--kut-sac-kesimi",
+      "service": "Saç Kesimi ve Tasarım – Küt saç kesimi",
+      "price": ""
+    },
+    {
+      "id": "hair-cut-design--bob-ve-lob-kesim",
+      "service": "Saç Kesimi ve Tasarım – Bob ve Lob kesim",
+      "price": ""
+    },
+    {
+      "id": "hair-cut-design--pixie-kesim",
+      "service": "Saç Kesimi ve Tasarım – Pixie kesim",
+      "price": ""
+    },
+    {
+      "id": "hair-cut-design--kahkul-kesimi",
+      "service": "Saç Kesimi ve Tasarım – Kahkül kesimi",
+      "price": ""
+    },
+    {
+      "id": "hair-cut-design--perde-kahkul",
+      "service": "Saç Kesimi ve Tasarım – Perde kahkül",
+      "price": ""
+    },
+    {
+      "id": "hair-cut-design--uclardan-sac-alimi",
+      "service": "Saç Kesimi ve Tasarım – Uçlardan saç alımı",
+      "price": ""
+    },
+    {
+      "id": "hair-cut-design--sac-sekillendirme",
+      "service": "Saç Kesimi ve Tasarım – Saç şekillendirme",
+      "price": ""
+    },
+    {
+      "id": "hair-cut-design--fon",
+      "service": "Saç Kesimi ve Tasarım – Fön",
+      "price": ""
+    },
+    {
+      "id": "hair-cut-design--masa",
+      "service": "Saç Kesimi ve Tasarım – Maşa",
+      "price": ""
+    },
+    {
+      "id": "hair-cut-design--dalgali-sac-tasarimi",
+      "service": "Saç Kesimi ve Tasarım – Dalgalı saç tasarımı",
+      "price": ""
+    },
+    {
+      "id": "hair-cut-design--ozel-gun-sac-tasarimi",
+      "service": "Saç Kesimi ve Tasarım – Özel gün saç tasarımı",
+      "price": ""
+    },
+    {
+      "id": "hair-cut-design--topuz-modelleri",
+      "service": "Saç Kesimi ve Tasarım – Topuz modelleri",
+      "price": ""
+    },
+    {
+      "id": "hair-cut-design--gelin-saci",
+      "service": "Saç Kesimi ve Tasarım – Gelin saçı",
+      "price": ""
+    },
+    {
+      "id": "hair-cut-design--nisan-ve-davet-sac-modelleri",
+      "service": "Saç Kesimi ve Tasarım – Nişan ve davet saç modelleri",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--komple-sac-boyama",
+      "service": "Saç Boyama ve Renklendirme – Komple saç boyama",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--dip-boya",
+      "service": "Saç Boyama ve Renklendirme – Dip boya",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--beyaz-kapatma",
+      "service": "Saç Boyama ve Renklendirme – Beyaz kapatma",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--renk-degistirme",
+      "service": "Saç Boyama ve Renklendirme – Renk değiştirme",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--sac-renk-acma",
+      "service": "Saç Boyama ve Renklendirme – Saç renk açma",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--sari-sac-uygulamalari",
+      "service": "Saç Boyama ve Renklendirme – Sarı saç uygulamaları",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--kullu-sari",
+      "service": "Saç Boyama ve Renklendirme – Küllü sarı",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--platin-sari",
+      "service": "Saç Boyama ve Renklendirme – Platin sarı",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--karamel-tonlari",
+      "service": "Saç Boyama ve Renklendirme – Karamel tonları",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--cikolata-kahve",
+      "service": "Saç Boyama ve Renklendirme – Çikolata kahve",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--kizil-ve-bakir-tonlari",
+      "service": "Saç Boyama ve Renklendirme – Kızıl ve bakır tonları",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--ombre",
+      "service": "Saç Boyama ve Renklendirme – Ombre",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--sombre",
+      "service": "Saç Boyama ve Renklendirme – Sombre",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--balyaj",
+      "service": "Saç Boyama ve Renklendirme – Balyaj",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--rofle",
+      "service": "Saç Boyama ve Renklendirme – Röfle",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--babylights",
+      "service": "Saç Boyama ve Renklendirme – Babylights",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--airtouch",
+      "service": "Saç Boyama ve Renklendirme – AirTouch",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--shadow-root",
+      "service": "Saç Boyama ve Renklendirme – Shadow Root",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--face-framing",
+      "service": "Saç Boyama ve Renklendirme – Face Framing",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--renk-duzeltme",
+      "service": "Saç Boyama ve Renklendirme – Renk düzeltme",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--renk-esitleme",
+      "service": "Saç Boyama ve Renklendirme – Renk eşitleme",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--toner-uygulamasi",
+      "service": "Saç Boyama ve Renklendirme – Toner uygulaması",
+      "price": ""
+    },
+    {
+      "id": "hair-coloring--cila-uygulamasi",
+      "service": "Saç Boyama ve Renklendirme – Cila uygulaması",
+      "price": ""
+    },
+    {
+      "id": "hair-care-repair--keratin-bakimi",
+      "service": "Saç Bakım ve Onarım – Keratin bakımı",
+      "price": ""
+    },
+    {
+      "id": "hair-care-repair--sac-botoksu",
+      "service": "Saç Bakım ve Onarım – Saç botoksu",
+      "price": ""
+    },
+    {
+      "id": "hair-care-repair--yogun-nem-bakimi",
+      "service": "Saç Bakım ve Onarım – Yoğun nem bakımı",
+      "price": ""
+    },
+    {
+      "id": "hair-care-repair--sac-onarim-kurleri",
+      "service": "Saç Bakım ve Onarım – Saç onarım kürleri",
+      "price": ""
+    },
+    {
+      "id": "hair-care-repair--yipranmis-sac-bakimi",
+      "service": "Saç Bakım ve Onarım – Yıpranmış saç bakımı",
+      "price": ""
+    },
+    {
+      "id": "hair-care-repair--kuru-sac-bakimi",
+      "service": "Saç Bakım ve Onarım – Kuru saç bakımı",
+      "price": ""
+    },
+    {
+      "id": "hair-care-repair--boyali-sac-bakimi",
+      "service": "Saç Bakım ve Onarım – Boyalı saç bakımı",
+      "price": ""
+    },
+    {
+      "id": "hair-care-repair--i-slem-gormus-sac-bakimi",
+      "service": "Saç Bakım ve Onarım – İşlem görmüş saç bakımı",
+      "price": ""
+    },
+    {
+      "id": "hair-care-repair--sac-parlaklik-bakimi",
+      "service": "Saç Bakım ve Onarım – Saç parlaklık bakımı",
+      "price": ""
+    },
+    {
+      "id": "hair-care-repair--sac-derisi-bakimi",
+      "service": "Saç Bakım ve Onarım – Saç derisi bakımı",
+      "price": ""
+    },
+    {
+      "id": "hair-care-repair--kepek-karsiti-bakim",
+      "service": "Saç Bakım ve Onarım – Kepek karşıtı bakım",
+      "price": ""
+    },
+    {
+      "id": "hair-care-repair--sac-guclendirme-bakimi",
+      "service": "Saç Bakım ve Onarım – Saç güçlendirme bakımı",
+      "price": ""
+    },
+    {
+      "id": "hair-care-repair--protein-bakimi",
+      "service": "Saç Bakım ve Onarım – Protein bakımı",
+      "price": ""
+    },
+    {
+      "id": "hair-care-repair--bag-onarim-uygulamalari",
+      "service": "Saç Bakım ve Onarım – Bağ onarım uygulamaları",
+      "price": ""
+    },
+    {
+      "id": "hair-care-repair--profesyonel-sac-maskeleri",
+      "service": "Saç Bakım ve Onarım – Profesyonel saç maskeleri",
+      "price": ""
+    },
+    {
+      "id": "hair-care-repair--isi-koruyucu-bakim",
+      "service": "Saç Bakım ve Onarım – Isı koruyucu bakım",
+      "price": ""
+    },
+    {
+      "id": "styling-special--brezilya-fonu",
+      "service": "Saç Şekillendirme ve Özel Uygulamalar – Brezilya fönü",
+      "price": ""
+    },
+    {
+      "id": "styling-special--kalici-fon",
+      "service": "Saç Şekillendirme ve Özel Uygulamalar – Kalıcı fön",
+      "price": ""
+    },
+    {
+      "id": "styling-special--dalgali-sac-tasarimi",
+      "service": "Saç Şekillendirme ve Özel Uygulamalar – Dalgalı saç tasarımı",
+      "price": ""
+    },
+    {
+      "id": "styling-special--su-dalgasi",
+      "service": "Saç Şekillendirme ve Özel Uygulamalar – Su dalgası",
+      "price": ""
+    },
+    {
+      "id": "styling-special--masa-uygulamasi",
+      "service": "Saç Şekillendirme ve Özel Uygulamalar – Maşa uygulaması",
+      "price": ""
+    },
+    {
+      "id": "styling-special--ozel-davet-saclari",
+      "service": "Saç Şekillendirme ve Özel Uygulamalar – Özel davet saçları",
+      "price": ""
+    },
+    {
+      "id": "styling-special--gelin-saci",
+      "service": "Saç Şekillendirme ve Özel Uygulamalar – Gelin saçı",
+      "price": ""
+    },
+    {
+      "id": "styling-special--nisan-saci",
+      "service": "Saç Şekillendirme ve Özel Uygulamalar – Nişan saçı",
+      "price": ""
+    },
+    {
+      "id": "styling-special--ozel-gun-topuzlari",
+      "service": "Saç Şekillendirme ve Özel Uygulamalar – Özel gün topuzları",
+      "price": ""
+    },
+    {
+      "id": "styling-special--sac-aksesuari-uygulamalari",
+      "service": "Saç Şekillendirme ve Özel Uygulamalar – Saç aksesuarı uygulamaları",
+      "price": ""
+    },
+    {
+      "id": "styling-special--sac-kaynak-uygulamalari",
+      "service": "Saç Şekillendirme ve Özel Uygulamalar – Saç kaynak uygulamaları",
+      "price": ""
+    },
+    {
+      "id": "styling-special--citcit-ve-postis-uygulamalari",
+      "service": "Saç Şekillendirme ve Özel Uygulamalar – Çıtçıt ve postiş uygulamaları",
+      "price": ""
+    },
+    {
+      "id": "brows-lashes--kas-tasarimi",
+      "service": "Kaş ve Kirpik Uygulamaları – Kaş tasarımı",
+      "price": ""
+    },
+    {
+      "id": "brows-lashes--kas-sekillendirme",
+      "service": "Kaş ve Kirpik Uygulamaları – Kaş şekillendirme",
+      "price": ""
+    },
+    {
+      "id": "brows-lashes--kas-alma",
+      "service": "Kaş ve Kirpik Uygulamaları – Kaş alma",
+      "price": ""
+    },
+    {
+      "id": "brows-lashes--kas-boyama",
+      "service": "Kaş ve Kirpik Uygulamaları – Kaş boyama",
+      "price": ""
+    },
+    {
+      "id": "brows-lashes--kas-laminasyonu",
+      "service": "Kaş ve Kirpik Uygulamaları – Kaş laminasyonu",
+      "price": ""
+    },
+    {
+      "id": "brows-lashes--kirpik-lifting",
+      "service": "Kaş ve Kirpik Uygulamaları – Kirpik lifting",
+      "price": ""
+    },
+    {
+      "id": "brows-lashes--kirpik-boyama",
+      "service": "Kaş ve Kirpik Uygulamaları – Kirpik boyama",
+      "price": ""
+    },
+    {
+      "id": "brows-lashes--i-pek-kirpik",
+      "service": "Kaş ve Kirpik Uygulamaları – İpek kirpik",
+      "price": ""
+    },
+    {
+      "id": "brows-lashes--kirpik-uzatma",
+      "service": "Kaş ve Kirpik Uygulamaları – Kirpik uzatma",
+      "price": ""
+    },
+    {
+      "id": "brows-lashes--kirpik-dolgu-ve-bakim",
+      "service": "Kaş ve Kirpik Uygulamaları – Kirpik dolgu ve bakım",
+      "price": ""
+    },
+    {
+      "id": "skin-care--klasik-cilt-bakimi",
+      "service": "Cilt Bakımı – Klasik cilt bakımı",
+      "price": ""
+    },
+    {
+      "id": "skin-care--derinlemesine-cilt-temizligi",
+      "service": "Cilt Bakımı – Derinlemesine cilt temizliği",
+      "price": ""
+    },
+    {
+      "id": "skin-care--nem-bakimi",
+      "service": "Cilt Bakımı – Nem bakımı",
+      "price": ""
+    },
+    {
+      "id": "skin-care--hassas-cilt-bakimi",
+      "service": "Cilt Bakımı – Hassas cilt bakımı",
+      "price": ""
+    },
+    {
+      "id": "skin-care--yagli-cilt-bakimi",
+      "service": "Cilt Bakımı – Yağlı cilt bakımı",
+      "price": ""
+    },
+    {
+      "id": "skin-care--kuru-cilt-bakimi",
+      "service": "Cilt Bakımı – Kuru cilt bakımı",
+      "price": ""
+    },
+    {
+      "id": "skin-care--karma-cilt-bakimi",
+      "service": "Cilt Bakımı – Karma cilt bakımı",
+      "price": ""
+    },
+    {
+      "id": "skin-care--akneye-egilimli-cilt-bakimi",
+      "service": "Cilt Bakımı – Akneye eğilimli cilt bakımı",
+      "price": ""
+    },
+    {
+      "id": "skin-care--siyah-nokta-temizligi",
+      "service": "Cilt Bakımı – Siyah nokta temizliği",
+      "price": ""
+    },
+    {
+      "id": "skin-care--peeling",
+      "service": "Cilt Bakımı – Peeling",
+      "price": ""
+    },
+    {
+      "id": "skin-care--maske-uygulamalari",
+      "service": "Cilt Bakımı – Maske uygulamaları",
+      "price": ""
+    },
+    {
+      "id": "skin-care--hydrafacial",
+      "service": "Cilt Bakımı – Hydrafacial",
+      "price": ""
+    },
+    {
+      "id": "skin-care--anti-aging-bakim",
+      "service": "Cilt Bakımı – Anti-aging bakım",
+      "price": ""
+    },
+    {
+      "id": "skin-care--kolajen-destekli-kozmetik-bakim",
+      "service": "Cilt Bakımı – Kolajen destekli kozmetik bakım",
+      "price": ""
+    },
+    {
+      "id": "skin-care--goz-cevresi-bakimi",
+      "service": "Cilt Bakımı – Göz çevresi bakımı",
+      "price": ""
+    },
+    {
+      "id": "hands-feet--manikur",
+      "service": "El ve Ayak Bakımı – Manikür",
+      "price": ""
+    },
+    {
+      "id": "hands-feet--pedikur",
+      "service": "El ve Ayak Bakımı – Pedikür",
+      "price": ""
+    },
+    {
+      "id": "hands-feet--klasik-oje",
+      "service": "El ve Ayak Bakımı – Klasik oje",
+      "price": ""
+    },
+    {
+      "id": "hands-feet--kalici-oje",
+      "service": "El ve Ayak Bakımı – Kalıcı oje",
+      "price": ""
+    },
+    {
+      "id": "hands-feet--jel-tirnak",
+      "service": "El ve Ayak Bakımı – Jel tırnak",
+      "price": ""
+    },
+    {
+      "id": "hands-feet--protez-tirnak",
+      "service": "El ve Ayak Bakımı – Protez tırnak",
+      "price": ""
+    },
+    {
+      "id": "hands-feet--tirnak-uzatma",
+      "service": "El ve Ayak Bakımı – Tırnak uzatma",
+      "price": ""
+    },
+    {
+      "id": "hands-feet--nail-art",
+      "service": "El ve Ayak Bakımı – Nail Art",
+      "price": ""
+    },
+    {
+      "id": "hands-feet--french-manikur",
+      "service": "El ve Ayak Bakımı – French manikür",
+      "price": ""
+    },
+    {
+      "id": "hands-feet--tirnak-guclendirme",
+      "service": "El ve Ayak Bakımı – Tırnak güçlendirme",
+      "price": ""
+    },
+    {
+      "id": "hands-feet--el-bakimi",
+      "service": "El ve Ayak Bakımı – El bakımı",
+      "price": ""
+    },
+    {
+      "id": "hands-feet--ayak-bakimi",
+      "service": "El ve Ayak Bakımı – Ayak bakımı",
+      "price": ""
+    },
+    {
+      "id": "hands-feet--topuk-bakimi",
+      "service": "El ve Ayak Bakımı – Topuk bakımı",
+      "price": ""
+    },
+    {
+      "id": "hands-feet--parafin-bakimi",
+      "service": "El ve Ayak Bakımı – Parafin bakımı",
+      "price": ""
+    },
+    {
+      "id": "makeup--gunluk-makyaj",
+      "service": "Profesyonel Makyaj – Günlük makyaj",
+      "price": ""
+    },
+    {
+      "id": "makeup--profesyonel-makyaj",
+      "service": "Profesyonel Makyaj – Profesyonel makyaj",
+      "price": ""
+    },
+    {
+      "id": "makeup--gece-makyaji",
+      "service": "Profesyonel Makyaj – Gece makyajı",
+      "price": ""
+    },
+    {
+      "id": "makeup--gelin-makyaji",
+      "service": "Profesyonel Makyaj – Gelin makyajı",
+      "price": ""
+    },
+    {
+      "id": "makeup--nisan-makyaji",
+      "service": "Profesyonel Makyaj – Nişan makyajı",
+      "price": ""
+    },
+    {
+      "id": "makeup--ozel-gun-makyaji",
+      "service": "Profesyonel Makyaj – Özel gün makyajı",
+      "price": ""
+    },
+    {
+      "id": "makeup--davet-makyaji",
+      "service": "Profesyonel Makyaj – Davet makyajı",
+      "price": ""
+    },
+    {
+      "id": "makeup--dogal-makyaj",
+      "service": "Profesyonel Makyaj – Doğal makyaj",
+      "price": ""
+    },
+    {
+      "id": "makeup--soft-glam",
+      "service": "Profesyonel Makyaj – Soft Glam",
+      "price": ""
+    },
+    {
+      "id": "makeup--goz-makyaji",
+      "service": "Profesyonel Makyaj – Göz makyajı",
+      "price": ""
+    },
+    {
+      "id": "makeup--kirpik-uygulamalari",
+      "service": "Profesyonel Makyaj – Kirpik uygulamaları",
+      "price": ""
+    },
+    {
+      "id": "makeup--makyaj-danismanligi",
+      "service": "Profesyonel Makyaj – Makyaj danışmanlığı",
+      "price": ""
+    },
+    {
+      "id": "waxing--kas-agdasi",
+      "service": "Ağda ve Epilasyon – Kaş ağdası",
+      "price": ""
+    },
+    {
+      "id": "waxing--biyik-agdasi",
+      "service": "Ağda ve Epilasyon – Bıyık ağdası",
+      "price": ""
+    },
+    {
+      "id": "waxing--yuz-agdasi",
+      "service": "Ağda ve Epilasyon – Yüz ağdası",
+      "price": ""
+    },
+    {
+      "id": "waxing--kol-agdasi",
+      "service": "Ağda ve Epilasyon – Kol ağdası",
+      "price": ""
+    },
+    {
+      "id": "waxing--bacak-agdasi",
+      "service": "Ağda ve Epilasyon – Bacak ağdası",
+      "price": ""
+    },
+    {
+      "id": "waxing--koltuk-alti-agdasi",
+      "service": "Ağda ve Epilasyon – Koltuk altı ağdası",
+      "price": ""
+    },
+    {
+      "id": "waxing--bikini-bolgesi-agdasi",
+      "service": "Ağda ve Epilasyon – Bikini bölgesi ağdası",
+      "price": ""
+    },
+    {
+      "id": "waxing--tum-vucut-agda",
+      "service": "Ağda ve Epilasyon – Tüm vücut ağda",
+      "price": ""
+    },
+    {
+      "id": "waxing--i-stenmeyen-tuy-bakimi",
+      "service": "Ağda ve Epilasyon – İstenmeyen tüy bakımı",
+      "price": ""
+    },
+    {
+      "id": "waxing--epilasyon-uygulamalari",
+      "service": "Ağda ve Epilasyon – Epilasyon uygulamaları",
+      "price": ""
+    },
+    {
+      "id": "bridal-packages--gelin-saci",
+      "service": "Gelin ve Özel Gün Paketleri – Gelin saçı",
+      "price": ""
+    },
+    {
+      "id": "bridal-packages--gelin-makyaji",
+      "service": "Gelin ve Özel Gün Paketleri – Gelin makyajı",
+      "price": ""
+    },
+    {
+      "id": "bridal-packages--gelin-basi-paketi",
+      "service": "Gelin ve Özel Gün Paketleri – Gelin başı paketi",
+      "price": ""
+    },
+    {
+      "id": "bridal-packages--nisan-hazirligi",
+      "service": "Gelin ve Özel Gün Paketleri – Nişan hazırlığı",
+      "price": ""
+    },
+    {
+      "id": "bridal-packages--kina-gecesi-hazirligi",
+      "service": "Gelin ve Özel Gün Paketleri – Kına gecesi hazırlığı",
+      "price": ""
+    },
+    {
+      "id": "bridal-packages--dugun-oncesi-sac-bakimi",
+      "service": "Gelin ve Özel Gün Paketleri – Düğün öncesi saç bakımı",
+      "price": ""
+    },
+    {
+      "id": "bridal-packages--ozel-gun-sac-ve-makyaj",
+      "service": "Gelin ve Özel Gün Paketleri – Özel gün saç ve makyaj",
+      "price": ""
+    },
+    {
+      "id": "bridal-packages--anne-ve-yakinlari-icin-hazirlik",
+      "service": "Gelin ve Özel Gün Paketleri – Anne ve yakınları için hazırlık",
+      "price": ""
+    },
+    {
+      "id": "bridal-packages--dugun-oncesi-guzellik-paketleri",
+      "service": "Gelin ve Özel Gün Paketleri – Düğün öncesi güzellik paketleri",
+      "price": ""
+    }
+  ]
+}
