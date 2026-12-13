@@ -30,8 +30,14 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
     authors: [{ name: "Jasmine Coiffeur" }],
     formatDetection: { telephone: true, address: true },
     icons: {
-      icon: [{ url: asset("/favicon.ico"), sizes: "any" }, { url: asset("/icon-192.png"), type: "image/png", sizes: "192x192" }],
-      apple: asset("/apple-touch-icon.png"),
+      icon: [
+        { url: asset("/favicon.ico"), sizes: "48x48" },
+        { url: asset("/icon-32.png"), type: "image/png", sizes: "32x32" },
+        { url: asset("/icon-48.png"), type: "image/png", sizes: "48x48" },
+        { url: asset("/icon-96.png"), type: "image/png", sizes: "96x96" },
+        { url: asset("/icon-192.png"), type: "image/png", sizes: "192x192" },
+      ],
+      apple: { url: asset("/apple-touch-icon.png"), sizes: "180x180" },
     },
     manifest: asset("/manifest.webmanifest"),
     robots: { index: true, follow: true },
