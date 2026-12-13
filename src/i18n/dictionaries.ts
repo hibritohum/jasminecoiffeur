@@ -128,11 +128,11 @@ const tr = {
     waGreeting: "Merhaba, Jasmine Coiffeur web sitesinden randevu talebi oluşturuyorum.",
   },
   wa: {
-    book: "Merhaba Jasmine Coiffeur, randevu almak istiyorum.",
-    bookService: "Merhaba Jasmine Coiffeur, randevu almak istiyorum. Hizmet: {service}",
-    askPrice: "Merhaba Jasmine Coiffeur, {service} için fiyat bilgisi alabilir miyim?",
+    book: "Merhaba, Jasmine Coiffeur web sitesinden ulaşıyorum. Randevu almak istiyorum.",
+    bookService: "Merhaba, Jasmine Coiffeur web sitesinden ulaşıyorum. Randevu almak istiyorum. Hizmet: {service}",
+    askPrice: "Merhaba, Jasmine Coiffeur web sitesinden ulaşıyorum. {service} için fiyat bilgisi alabilir miyim?",
     float: "WhatsApp ile yazın",
-    askGeneral: "Merhaba Jasmine Coiffeur, hizmetleriniz için fiyat bilgisi alabilir miyim?",
+    askGeneral: "Merhaba, Jasmine Coiffeur web sitesinden ulaşıyorum. Hizmetleriniz için fiyat bilgisi alabilir miyim?",
   },
   contact: {
     title: "İletişim",
@@ -354,11 +354,11 @@ const en: Dictionary = {
     waGreeting: "Hello, I am sending an appointment request from the Jasmine Coiffeur website.",
   },
   wa: {
-    book: "Hello Jasmine Coiffeur, I would like to book an appointment.",
-    bookService: "Hello Jasmine Coiffeur, I would like to book an appointment. Service: {service}",
-    askPrice: "Hello Jasmine Coiffeur, could you tell me the price for {service}?",
+    book: "Hello, I am contacting you from the Jasmine Coiffeur website. I would like to book an appointment.",
+    bookService: "Hello, I am contacting you from the Jasmine Coiffeur website. I would like to book an appointment. Service: {service}",
+    askPrice: "Hello, I am contacting you from the Jasmine Coiffeur website. Could you tell me the price for {service}?",
     float: "Chat on WhatsApp",
-    askGeneral: "Hello Jasmine Coiffeur, could you send me information about your prices?",
+    askGeneral: "Hello, I am contacting you from the Jasmine Coiffeur website. Could you send me information about your prices?",
   },
   contact: {
     title: "Contact",
@@ -578,11 +578,11 @@ const ru: Dictionary = {
     waGreeting: "Здравствуйте! Отправляю заявку на запись с сайта Jasmine Coiffeur.",
   },
   wa: {
-    book: "Здравствуйте, Jasmine Coiffeur! Хочу записаться.",
-    bookService: "Здравствуйте, Jasmine Coiffeur! Хочу записаться. Услуга: {service}",
-    askPrice: "Здравствуйте, Jasmine Coiffeur! Подскажите, пожалуйста, стоимость: {service}",
+    book: "Здравствуйте! Пишу с сайта Jasmine Coiffeur. Хочу записаться.",
+    bookService: "Здравствуйте! Пишу с сайта Jasmine Coiffeur. Хочу записаться. Услуга: {service}",
+    askPrice: "Здравствуйте! Пишу с сайта Jasmine Coiffeur. Подскажите, пожалуйста, стоимость: {service}",
     float: "Написать в WhatsApp",
-    askGeneral: "Здравствуйте, Jasmine Coiffeur! Подскажите, пожалуйста, цены на ваши услуги.",
+    askGeneral: "Здравствуйте! Пишу с сайта Jasmine Coiffeur. Подскажите, пожалуйста, цены на ваши услуги.",
   },
   contact: {
     title: "Контакты",
@@ -802,11 +802,11 @@ const de: Dictionary = {
     waGreeting: "Hallo, ich sende eine Terminanfrage über die Website von Jasmine Coiffeur.",
   },
   wa: {
-    book: "Hallo Jasmine Coiffeur, ich möchte gern einen Termin vereinbaren.",
-    bookService: "Hallo Jasmine Coiffeur, ich möchte gern einen Termin vereinbaren. Leistung: {service}",
-    askPrice: "Hallo Jasmine Coiffeur, was kostet {service}?",
+    book: "Hallo, ich melde mich über die Website von Jasmine Coiffeur. Ich möchte gern einen Termin vereinbaren.",
+    bookService: "Hallo, ich melde mich über die Website von Jasmine Coiffeur. Ich möchte gern einen Termin vereinbaren. Leistung: {service}",
+    askPrice: "Hallo, ich melde mich über die Website von Jasmine Coiffeur. Was kostet {service}?",
     float: "Per WhatsApp schreiben",
-    askGeneral: "Hallo Jasmine Coiffeur, könnten Sie mir Informationen zu Ihren Preisen senden?",
+    askGeneral: "Hallo, ich melde mich über die Website von Jasmine Coiffeur. Könnten Sie mir Informationen zu Ihren Preisen senden?",
   },
   contact: {
     title: "Kontakt",
