@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+src/generated/
+public/_img/
+*.tsbuildinfo
+.DS_Store

@@ -1,0 +1,40 @@
+{
+  "_bilgi": "İşletme bilgileri. Değiştirip kaydettiğinizde site birkaç dakika içinde otomatik güncellenir.",
+  "siteUrl": "",
+  "customDomain": "",
+  "brand": "JASMINE COIFFEUR",
+  "tagline": "HAIR DESIGN & BEAUTY CENTER",
+  "owner": "Yasemin BEYAZ",
+  "phoneDisplay": "0535 627 54 29",
+  "phoneE164": "+905356275429",
+  "whatsappNumber": "905356275429",
+  "email": "",
+  "address": {
+    "street": "Merkez, Atatürk Cd. No:29/1",
+    "postalCode": "07980",
+    "city": "Kemer",
+    "region": "Antalya",
+    "country": "TR",
+    "full": "Merkez, Atatürk Cd. No:29/1, 07980 Kemer/Antalya, Türkiye"
+  },
+  "geo": {
+    "lat": 36.59804646193182,
+    "lng": 30.561833695192405
+  },
+  "hours": {
+    "open": "09:00",
+    "close": "21:00",
+    "everyDay": true
+  },
+  "experienceYears": 20,
+  "social": {
+    "instagram": "https://www.instagram.com/jasminecoiffeur/",
+    "youtube": "https://www.youtube.com/@jasminekuafor9553",
+    "facebook": "https://www.facebook.com/JasmineCoiffeur/"
+  },
+  "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d800.7942440791688!2d30.561833695192405!3d36.59804646193182!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14c3b797a5e15ee5%3A0xd05d6252ea20e97!2sJasmine%20Coiffeur!5e0!3m2!1str!2str!4v1797131712634!5m2!1str!2str",
+  "mapPlaceUrl": "https://maps.google.com/?cid=938391552561122967",
+  "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=36.59804646193182,30.561833695192405",
+  "googleReviewsUrl": "https://maps.google.com/?cid=938391552561122967",
+  "heroImage": "/images/hero/hero.jpg"
+}

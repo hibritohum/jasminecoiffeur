@@ -1,0 +1,4 @@
+{
+  "_bilgi": "Fotoğrafı public/images/gallery/ klasörüne yükleyin, sonra buraya bir kayıt ekleyin. category değerleri: haircut, coloring, balayage, ombre, highlights, keratin, botox, bridal, makeup, skincare, nails, salon. type: 'photo' veya before/after için 'before-after' (before ve after alanlarını doldurun).",
+  "items": []
+}

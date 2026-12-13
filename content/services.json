@@ -1,0 +1,1557 @@
+{
+  "_bilgi": "Hizmet kategorileri ve uygulamalar. 'image' alanına public/images/services/ içine yüklediğiniz fotoğrafın yolunu yazın (ör. /images/services/balyaj.jpg). Boşken zarif bir çizim görünür.",
+  "categories": [
+    {
+      "slug": "hair-cut-design",
+      "icon": "scissors",
+      "image": "",
+      "name": {
+        "tr": "Saç Kesimi ve Tasarım",
+        "en": "Haircuts & Hair Design",
+        "ru": "Стрижки и дизайн волос",
+        "de": "Haarschnitt & Haardesign"
+      },
+      "summary": {
+        "tr": "Yüz hattınıza ve yaşam tarzınıza uygun, kişiye özel kesim ve şekillendirme.",
+        "en": "Personal cuts and styling tailored to your face shape and lifestyle.",
+        "ru": "Индивидуальные стрижки и укладки с учётом формы лица и вашего ритма жизни.",
+        "de": "Individuelle Schnitte und Stylings, abgestimmt auf Gesichtsform und Alltag."
+      },
+      "description": {
+        "tr": "İyi bir kesim, saçın doğal hareketini ortaya çıkarır ve günlük bakımı kolaylaştırır. Yüz hattınızı, saç dokunuzu ve beklentilerinizi dinleyerek size en çok yakışacak modeli birlikte belirliyoruz. Klasik küt kesimden katlı modellere, bob ve pixie kesimlerden perde kahküle kadar güncel ve zamansız tüm stilleri uyguluyoruz. Özel günleriniz için fön, maşa, dalgalı tasarımlar ve topuz modelleriyle görünümünüzü tamamlıyoruz.",
+        "en": "A good cut brings out your hair's natural movement and makes everyday care easier. We listen to your face shape, hair texture and wishes, then decide together on the style that suits you best. From classic blunt cuts and layers to bobs, pixies and curtain bangs, we create both timeless and contemporary looks. For special occasions we complete your style with blow-dries, curls, waves and elegant updos.",
+        "ru": "Хорошая стрижка подчёркивает естественное движение волос и упрощает ежедневный уход. Мы учитываем форму лица, структуру волос и ваши пожелания и вместе выбираем подходящую форму. Делаем классические и многослойные стрижки, боб, лоб, пикси, шторку и другие актуальные варианты. К особым случаям дополняем образ укладкой, локонами, волнами и причёсками.",
+        "de": "Ein guter Schnitt bringt die natürliche Bewegung Ihres Haares zur Geltung und erleichtert die tägliche Pflege. Wir berücksichtigen Gesichtsform, Haarstruktur und Ihre Wünsche und finden gemeinsam den passenden Look. Vom klassischen Bob über Stufenschnitte bis zu Pixie und Curtain Bangs setzen wir zeitlose und moderne Styles um. Für besondere Anlässe runden wir Ihr Styling mit Föhnfrisur, Locken, Wellen und Hochsteckfrisuren ab."
+      },
+      "info": {
+        "tr": "Her kesimden önce kısa bir danışma yapılır. Süre; saç uzunluğu, yoğunluğu ve seçilen modele göre değişir. Gelin ve özel gün tasarımları için önceden randevu almanızı öneririz.",
+        "en": "Every cut starts with a short consultation. Duration depends on hair length, density and the chosen style. For bridal and special-occasion styling we recommend booking in advance.",
+        "ru": "Перед каждой стрижкой — короткая консультация. Время зависит от длины и густоты волос и выбранной формы. На свадебные и праздничные укладки рекомендуем записываться заранее.",
+        "de": "Vor jedem Schnitt findet eine kurze Beratung statt. Die Dauer hängt von Haarlänge, Haardichte und gewähltem Look ab. Für Braut- und Anlassfrisuren empfehlen wir eine frühzeitige Terminbuchung."
+      },
+      "items": [
+        {
+          "id": "hair-cut-design--kadin-sac-kesimi",
+          "name": {
+            "tr": "Kadın saç kesimi",
+            "en": "Women's haircut",
+            "ru": "Женская стрижка",
+            "de": "Damenhaarschnitt"
+          }
+        },
+        {
+          "id": "hair-cut-design--modern-sac-kesimi",
+          "name": {
+            "tr": "Modern saç kesimi",
+            "en": "Modern haircut",
+            "ru": "Современная стрижка",
+            "de": "Moderner Haarschnitt"
+          }
+        },
+        {
+          "id": "hair-cut-design--katli-sac-kesimi",
+          "name": {
+            "tr": "Katlı saç kesimi",
+            "en": "Layered haircut",
+            "ru": "Многослойная стрижка",
+            "de": "Stufenschnitt"
+          }
+        },
+        {
+          "id": "hair-cut-design--kut-sac-kesimi",
+          "name": {
+            "tr": "Küt saç kesimi",
+            "en": "Blunt cut",
+            "ru": "Прямой срез (каре)",
+            "de": "Blunt Cut"
+          }
+        },
+        {
+          "id": "hair-cut-design--bob-ve-lob-kesim",
+          "name": {
+            "tr": "Bob ve Lob kesim",
+            "en": "Bob & lob cut",
+            "ru": "Боб и лоб",
+            "de": "Bob & Lob"
+          }
+        },
+        {
+          "id": "hair-cut-design--pixie-kesim",
+          "name": {
+            "tr": "Pixie kesim",
+            "en": "Pixie cut",
+            "ru": "Стрижка пикси",
+            "de": "Pixie Cut"
+          }
+        },
+        {
+          "id": "hair-cut-design--kahkul-kesimi",
+          "name": {
+            "tr": "Kahkül kesimi",
+            "en": "Fringe / bangs cut",
+            "ru": "Стрижка чёлки",
+            "de": "Pony schneiden"
+          }
+        },
+        {
+          "id": "hair-cut-design--perde-kahkul",
+          "name": {
+            "tr": "Perde kahkül",
+            "en": "Curtain bangs",
+            "ru": "Чёлка-шторка",
+            "de": "Curtain Bangs"
+          }
+        },
+        {
+          "id": "hair-cut-design--uclardan-sac-alimi",
+          "name": {
+            "tr": "Uçlardan saç alımı",
+            "en": "Trim",
+            "ru": "Подравнивание кончиков",
+            "de": "Spitzen schneiden"
+          }
+        },
+        {
+          "id": "hair-cut-design--sac-sekillendirme",
+          "name": {
+            "tr": "Saç şekillendirme",
+            "en": "Hair styling",
+            "ru": "Укладка волос",
+            "de": "Haarstyling"
+          }
+        },
+        {
+          "id": "hair-cut-design--fon",
+          "name": {
+            "tr": "Fön",
+            "en": "Blow-dry",
+            "ru": "Укладка феном",
+            "de": "Föhnen"
+          }
+        },
+        {
+          "id": "hair-cut-design--masa",
+          "name": {
+            "tr": "Maşa",
+            "en": "Curling iron styling",
+            "ru": "Локоны плойкой",
+            "de": "Locken mit dem Lockenstab"
+          }
+        },
+        {
+          "id": "hair-cut-design--dalgali-sac-tasarimi",
+          "name": {
+            "tr": "Dalgalı saç tasarımı",
+            "en": "Wavy hair styling",
+            "ru": "Волнистая укладка",
+            "de": "Wellen-Styling"
+          }
+        },
+        {
+          "id": "hair-cut-design--ozel-gun-sac-tasarimi",
+          "name": {
+            "tr": "Özel gün saç tasarımı",
+            "en": "Special occasion hairstyle",
+            "ru": "Праздничная причёска",
+            "de": "Frisur für besondere Anlässe"
+          }
+        },
+        {
+          "id": "hair-cut-design--topuz-modelleri",
+          "name": {
+            "tr": "Topuz modelleri",
+            "en": "Updos & buns",
+            "ru": "Пучки и собранные причёски",
+            "de": "Hochsteckfrisuren & Dutts"
+          }
+        },
+        {
+          "id": "hair-cut-design--gelin-saci",
+          "name": {
+            "tr": "Gelin saçı",
+            "en": "Bridal hair",
+            "ru": "Свадебная причёска",
+            "de": "Brautfrisur"
+          }
+        },
+        {
+          "id": "hair-cut-design--nisan-ve-davet-sac-modelleri",
+          "name": {
+            "tr": "Nişan ve davet saç modelleri",
+            "en": "Engagement & event hairstyles",
+            "ru": "Причёски на помолвку и мероприятия",
+            "de": "Frisuren für Verlobung & Events"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "hair-coloring",
+      "icon": "palette",
+      "image": "",
+      "name": {
+        "tr": "Saç Boyama ve Renklendirme",
+        "en": "Hair Colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfarbe & Coloration"
+      },
+      "summary": {
+        "tr": "Balyaj, ombre, röfle ve tüm renk teknikleri; saç dokusunu gözeten uygulamalarla.",
+        "en": "Balayage, ombré, highlights and every colour technique, applied with care for the hair.",
+        "ru": "Балаяж, омбре, мелирование и все техники окрашивания с бережным отношением к волосам.",
+        "de": "Balayage, Ombré, Strähnen und alle Farbtechniken – schonend für Ihr Haar."
+      },
+      "description": {
+        "tr": "Renk, Jasmine Coiffeur'un en güçlü uzmanlık alanlarından biridir. Cilt alt tonunuza, doğal renginize ve saçınızın geçmişine bakarak kişiye özel bir renk planı hazırlıyoruz. Balyaj, AirTouch, babylights ve face framing gibi teknikleri saç dokusunu yıpratmamaya özen göstererek uyguluyoruz. Beyaz kapatmadan platin sarıya, sıcak karamel ve bakır tonlardan renk düzeltmeye kadar geniş bir yelpazede çalışıyoruz.",
+        "en": "Colour is one of Jasmine Coiffeur's strongest specialities. We look at your skin undertone, natural shade and colour history to create a personal colour plan. Techniques such as balayage, AirTouch, babylights and face framing are applied with care to protect the hair's texture. We work across a wide range — from grey coverage and platinum blonde to warm caramel and copper tones and colour correction.",
+        "ru": "Окрашивание — одна из сильнейших сторон Jasmine Coiffeur. Мы учитываем подтон кожи, натуральный цвет и историю окрашиваний и составляем индивидуальный план. Балаяж, AirTouch, babylights и face framing выполняем бережно, стараясь сохранить качество волос. Работаем с закрашиванием седины, платиновым блондом, тёплыми карамельными и медными оттенками, а также с коррекцией цвета.",
+        "de": "Farbe gehört zu den größten Stärken von Jasmine Coiffeur. Wir berücksichtigen Hautunterton, Naturfarbe und Farbhistorie Ihres Haares und erstellen einen persönlichen Farbplan. Techniken wie Balayage, AirTouch, Babylights und Face Framing setzen wir mit Rücksicht auf die Haarstruktur um. Von Grauabdeckung und Platinblond über warme Karamell- und Kupfertöne bis zur Farbkorrektur decken wir ein breites Spektrum ab."
+      },
+      "info": {
+        "tr": "Renk işlemlerinden önce saç analizi yapılır; gerekirse tutam testi önerilir. Açma ve renk düzeltme işlemleri saçın durumuna göre birden fazla seansa yayılabilir. Süre ve fiyat; saç uzunluğu, yoğunluğu ve kullanılan ürün miktarına göre belirlenir.",
+        "en": "Colour services start with a hair analysis; a strand test may be recommended. Lightening and colour correction may be spread over more than one session depending on the hair's condition. Time and price depend on hair length, density and the amount of product used.",
+        "ru": "Перед окрашиванием проводится диагностика волос, при необходимости — тест на пряди. Осветление и коррекция цвета могут потребовать нескольких сеансов в зависимости от состояния волос. Время и стоимость зависят от длины, густоты волос и расхода материалов.",
+        "de": "Vor jeder Farbbehandlung erfolgt eine Haaranalyse, bei Bedarf ein Strähnentest. Aufhellungen und Farbkorrekturen können je nach Haarzustand mehrere Sitzungen erfordern. Dauer und Preis richten sich nach Haarlänge, Haardichte und Produktmenge."
+      },
+      "items": [
+        {
+          "id": "hair-coloring--komple-sac-boyama",
+          "name": {
+            "tr": "Komple saç boyama",
+            "en": "Full colour",
+            "ru": "Полное окрашивание",
+            "de": "Komplettfärbung"
+          }
+        },
+        {
+          "id": "hair-coloring--dip-boya",
+          "name": {
+            "tr": "Dip boya",
+            "en": "Root touch-up",
+            "ru": "Окрашивание корней",
+            "de": "Ansatzfärbung"
+          }
+        },
+        {
+          "id": "hair-coloring--beyaz-kapatma",
+          "name": {
+            "tr": "Beyaz kapatma",
+            "en": "Grey coverage",
+            "ru": "Закрашивание седины",
+            "de": "Grauabdeckung"
+          }
+        },
+        {
+          "id": "hair-coloring--renk-degistirme",
+          "name": {
+            "tr": "Renk değiştirme",
+            "en": "Colour change",
+            "ru": "Смена цвета",
+            "de": "Farbwechsel"
+          }
+        },
+        {
+          "id": "hair-coloring--sac-renk-acma",
+          "name": {
+            "tr": "Saç renk açma",
+            "en": "Lightening",
+            "ru": "Осветление",
+            "de": "Aufhellung"
+          }
+        },
+        {
+          "id": "hair-coloring--sari-sac-uygulamalari",
+          "name": {
+            "tr": "Sarı saç uygulamaları",
+            "en": "Blonde services",
+            "ru": "Блонд",
+            "de": "Blondierungen"
+          }
+        },
+        {
+          "id": "hair-coloring--kullu-sari",
+          "name": {
+            "tr": "Küllü sarı",
+            "en": "Ash blonde",
+            "ru": "Пепельный блонд",
+            "de": "Aschblond"
+          }
+        },
+        {
+          "id": "hair-coloring--platin-sari",
+          "name": {
+            "tr": "Platin sarı",
+            "en": "Platinum blonde",
+            "ru": "Платиновый блонд",
+            "de": "Platinblond"
+          }
+        },
+        {
+          "id": "hair-coloring--karamel-tonlari",
+          "name": {
+            "tr": "Karamel tonları",
+            "en": "Caramel tones",
+            "ru": "Карамельные оттенки",
+            "de": "Karamelltöne"
+          }
+        },
+        {
+          "id": "hair-coloring--cikolata-kahve",
+          "name": {
+            "tr": "Çikolata kahve",
+            "en": "Chocolate brown",
+            "ru": "Шоколадный",
+            "de": "Schokobraun"
+          }
+        },
+        {
+          "id": "hair-coloring--kizil-ve-bakir-tonlari",
+          "name": {
+            "tr": "Kızıl ve bakır tonları",
+            "en": "Red & copper tones",
+            "ru": "Рыжие и медные оттенки",
+            "de": "Rot- & Kupfertöne"
+          }
+        },
+        {
+          "id": "hair-coloring--ombre",
+          "name": {
+            "tr": "Ombre",
+            "en": "Ombré",
+            "ru": "Омбре",
+            "de": "Ombré"
+          }
+        },
+        {
+          "id": "hair-coloring--sombre",
+          "name": {
+            "tr": "Sombre",
+            "en": "Sombré",
+            "ru": "Сомбре",
+            "de": "Sombré"
+          }
+        },
+        {
+          "id": "hair-coloring--balyaj",
+          "name": {
+            "tr": "Balyaj",
+            "en": "Balayage",
+            "ru": "Балаяж",
+            "de": "Balayage"
+          }
+        },
+        {
+          "id": "hair-coloring--rofle",
+          "name": {
+            "tr": "Röfle",
+            "en": "Highlights",
+            "ru": "Мелирование",
+            "de": "Strähnen"
+          }
+        },
+        {
+          "id": "hair-coloring--babylights",
+          "name": {
+            "tr": "Babylights",
+            "en": "Babylights",
+            "ru": "Babylights",
+            "de": "Babylights"
+          }
+        },
+        {
+          "id": "hair-coloring--airtouch",
+          "name": {
+            "tr": "AirTouch",
+            "en": "AirTouch",
+            "ru": "AirTouch",
+            "de": "AirTouch"
+          }
+        },
+        {
+          "id": "hair-coloring--shadow-root",
+          "name": {
+            "tr": "Shadow Root",
+            "en": "Shadow root",
+            "ru": "Shadow Root (тень у корней)",
+            "de": "Shadow Root"
+          }
+        },
+        {
+          "id": "hair-coloring--face-framing",
+          "name": {
+            "tr": "Face Framing",
+            "en": "Face framing",
+            "ru": "Face Framing (обрамление лица)",
+            "de": "Face Framing"
+          }
+        },
+        {
+          "id": "hair-coloring--renk-duzeltme",
+          "name": {
+            "tr": "Renk düzeltme",
+            "en": "Colour correction",
+            "ru": "Коррекция цвета",
+            "de": "Farbkorrektur"
+          }
+        },
+        {
+          "id": "hair-coloring--renk-esitleme",
+          "name": {
+            "tr": "Renk eşitleme",
+            "en": "Colour balancing",
+            "ru": "Выравнивание цвета",
+            "de": "Farbausgleich"
+          }
+        },
+        {
+          "id": "hair-coloring--toner-uygulamasi",
+          "name": {
+            "tr": "Toner uygulaması",
+            "en": "Toner",
+            "ru": "Тонирование",
+            "de": "Toner / Tönung"
+          }
+        },
+        {
+          "id": "hair-coloring--cila-uygulamasi",
+          "name": {
+            "tr": "Cila uygulaması",
+            "en": "Gloss treatment",
+            "ru": "Глянцевание (глосс)",
+            "de": "Glossing"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "hair-care-repair",
+      "icon": "drop",
+      "image": "",
+      "name": {
+        "tr": "Saç Bakım ve Onarım",
+        "en": "Hair Care & Repair",
+        "ru": "Уход и восстановление волос",
+        "de": "Haarpflege & Reparatur"
+      },
+      "summary": {
+        "tr": "Keratin, saç botoksu ve profesyonel kürlerle yumuşak, parlak ve sağlıklı görünen saçlar.",
+        "en": "Keratin, hair botox and professional rituals for soft, glossy, healthy-looking hair.",
+        "ru": "Кератин, ботокс для волос и профессиональные процедуры для мягких, блестящих волос.",
+        "de": "Keratin, Haarbotox und professionelle Kuren für weiches, glänzendes Haar."
+      },
+      "description": {
+        "tr": "Güneş, deniz, klor ve ısıyla şekillendirme saçı zamanla yorar. Saç bakım ve onarım uygulamalarımızla saçınıza ihtiyaç duyduğu nemi, yumuşaklığı ve parlaklığı kazandırmayı hedefliyoruz. Keratin bakımı ve saç botoksu kürlerinin yanı sıra protein, nem ve bağ güçlendirici profesyonel ürünlerle saçınızın durumuna uygun bir bakım rutini oluşturuyoruz. Kemer'in güneşli iklimine uygun bakım önerilerimizi de sizinle paylaşıyoruz.",
+        "en": "Sun, sea, chlorine and heat styling gradually tire the hair. Our care rituals aim to give your hair the moisture, softness and shine it needs. Alongside keratin and hair botox treatments, we use professional protein, moisture and bond-building products to build a routine suited to your hair. We also share care tips for Kemer's sunny climate.",
+        "ru": "Солнце, море, хлор и горячие укладки со временем утомляют волосы. Наши уходовые процедуры помогают вернуть волосам увлажнённость, мягкость и блеск. Помимо кератина и ботокса для волос мы используем профессиональные протеиновые, увлажняющие и бонд-средства и подбираем уход под состояние ваших волос. Также подскажем, как ухаживать за волосами в солнечном климате Кемера.",
+        "de": "Sonne, Meer, Chlor und Hitzestyling strapazieren das Haar mit der Zeit. Mit unseren Pflegebehandlungen möchten wir Ihrem Haar Feuchtigkeit, Geschmeidigkeit und Glanz zurückgeben. Neben Keratin- und Haarbotox-Behandlungen nutzen wir professionelle Protein-, Feuchtigkeits- und Bond-Produkte und stellen eine passende Pflegeroutine zusammen. Gern geben wir Ihnen auch Tipps für das sonnige Klima in Kemer."
+      },
+      "info": {
+        "tr": "Uygulama öncesinde saçın durumu değerlendirilir ve size uygun bakım seçilir. Keratin ve saç botoksu süresi saç uzunluğuna göre değişir. Sonuçlar saç yapısına ve evde bakıma göre farklılık gösterebilir.",
+        "en": "We assess your hair beforehand and choose the right treatment. Keratin and hair botox take longer for longer hair. Results vary with hair type and home care.",
+        "ru": "Перед процедурой оценивается состояние волос и подбирается подходящий уход. Время кератина и ботокса зависит от длины волос. Результат зависит от структуры волос и домашнего ухода.",
+        "de": "Vorab wird der Zustand Ihres Haares beurteilt und die passende Pflege gewählt. Die Dauer von Keratin und Haarbotox hängt von der Haarlänge ab. Ergebnisse variieren je nach Haarstruktur und Pflege zu Hause."
+      },
+      "items": [
+        {
+          "id": "hair-care-repair--keratin-bakimi",
+          "name": {
+            "tr": "Keratin bakımı",
+            "en": "Keratin treatment",
+            "ru": "Кератиновый уход",
+            "de": "Keratinbehandlung"
+          }
+        },
+        {
+          "id": "hair-care-repair--sac-botoksu",
+          "name": {
+            "tr": "Saç botoksu",
+            "en": "Hair botox",
+            "ru": "Ботокс для волос",
+            "de": "Haarbotox"
+          }
+        },
+        {
+          "id": "hair-care-repair--yogun-nem-bakimi",
+          "name": {
+            "tr": "Yoğun nem bakımı",
+            "en": "Intensive moisture treatment",
+            "ru": "Интенсивное увлажнение",
+            "de": "Intensive Feuchtigkeitspflege"
+          }
+        },
+        {
+          "id": "hair-care-repair--sac-onarim-kurleri",
+          "name": {
+            "tr": "Saç onarım kürleri",
+            "en": "Repair treatments",
+            "ru": "Восстанавливающие процедуры",
+            "de": "Reparaturkuren"
+          }
+        },
+        {
+          "id": "hair-care-repair--yipranmis-sac-bakimi",
+          "name": {
+            "tr": "Yıpranmış saç bakımı",
+            "en": "Care for damaged hair",
+            "ru": "Уход за повреждёнными волосами",
+            "de": "Pflege für strapaziertes Haar"
+          }
+        },
+        {
+          "id": "hair-care-repair--kuru-sac-bakimi",
+          "name": {
+            "tr": "Kuru saç bakımı",
+            "en": "Care for dry hair",
+            "ru": "Уход за сухими волосами",
+            "de": "Pflege für trockenes Haar"
+          }
+        },
+        {
+          "id": "hair-care-repair--boyali-sac-bakimi",
+          "name": {
+            "tr": "Boyalı saç bakımı",
+            "en": "Care for coloured hair",
+            "ru": "Уход за окрашенными волосами",
+            "de": "Pflege für coloriertes Haar"
+          }
+        },
+        {
+          "id": "hair-care-repair--i-slem-gormus-sac-bakimi",
+          "name": {
+            "tr": "İşlem görmüş saç bakımı",
+            "en": "Care for chemically treated hair",
+            "ru": "Уход за волосами после химических процедур",
+            "de": "Pflege für chemisch behandeltes Haar"
+          }
+        },
+        {
+          "id": "hair-care-repair--sac-parlaklik-bakimi",
+          "name": {
+            "tr": "Saç parlaklık bakımı",
+            "en": "Shine treatment",
+            "ru": "Уход для блеска",
+            "de": "Glanzpflege"
+          }
+        },
+        {
+          "id": "hair-care-repair--sac-derisi-bakimi",
+          "name": {
+            "tr": "Saç derisi bakımı",
+            "en": "Scalp care",
+            "ru": "Уход за кожей головы",
+            "de": "Kopfhautpflege"
+          }
+        },
+        {
+          "id": "hair-care-repair--kepek-karsiti-bakim",
+          "name": {
+            "tr": "Kepek karşıtı bakım",
+            "en": "Anti-dandruff care",
+            "ru": "Уход против перхоти",
+            "de": "Anti-Schuppen-Pflege"
+          }
+        },
+        {
+          "id": "hair-care-repair--sac-guclendirme-bakimi",
+          "name": {
+            "tr": "Saç güçlendirme bakımı",
+            "en": "Strengthening treatment",
+            "ru": "Укрепляющий уход",
+            "de": "Kräftigende Pflege"
+          }
+        },
+        {
+          "id": "hair-care-repair--protein-bakimi",
+          "name": {
+            "tr": "Protein bakımı",
+            "en": "Protein treatment",
+            "ru": "Протеиновый уход",
+            "de": "Proteinbehandlung"
+          }
+        },
+        {
+          "id": "hair-care-repair--bag-onarim-uygulamalari",
+          "name": {
+            "tr": "Bağ onarım uygulamaları",
+            "en": "Bond-building treatments",
+            "ru": "Бонд-уход (восстановление связей)",
+            "de": "Bond-Building-Behandlungen"
+          }
+        },
+        {
+          "id": "hair-care-repair--profesyonel-sac-maskeleri",
+          "name": {
+            "tr": "Profesyonel saç maskeleri",
+            "en": "Professional hair masks",
+            "ru": "Профессиональные маски",
+            "de": "Professionelle Haarmasken"
+          }
+        },
+        {
+          "id": "hair-care-repair--isi-koruyucu-bakim",
+          "name": {
+            "tr": "Isı koruyucu bakım",
+            "en": "Heat-protection care",
+            "ru": "Термозащитный уход",
+            "de": "Hitzeschutzpflege"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "styling-special",
+      "icon": "sparkle",
+      "image": "",
+      "name": {
+        "tr": "Saç Şekillendirme ve Özel Uygulamalar",
+        "en": "Styling & Special Services",
+        "ru": "Укладки и специальные услуги",
+        "de": "Styling & Spezialanwendungen"
+      },
+      "summary": {
+        "tr": "Brezilya fönü, kalıcı fön, su dalgası, kaynak ve özel gün tasarımları.",
+        "en": "Brazilian blow-dry, long-lasting blow-dry, water waves, extensions and occasion styling.",
+        "ru": "Бразильское выпрямление, долговременная укладка, волны, наращивание и праздничные образы.",
+        "de": "Brazilian Blow-Dry, Dauerföhn, Wasserwellen, Extensions und Anlassfrisuren."
+      },
+      "description": {
+        "tr": "Günlük kolaylık ya da özel bir gün için farklı bir görünüm istiyorsanız şekillendirme uygulamalarımız size seçenek sunar. Brezilya fönü ve kalıcı fön ile daha düzenli ve kolay şekil alan saçlar; su dalgası ve maşa uygulamalarıyla hacimli, hareketli görünümler elde edebilirsiniz. Saç kaynak, çıtçıt ve postiş uygulamalarıyla uzunluk ve hacim ekliyor, özel davetler için aksesuarlı tasarımlar hazırlıyoruz.",
+        "en": "Whether you want everyday ease or a special look for an occasion, our styling services offer options. Brazilian and long-lasting blow-dries give smoother, more manageable hair, while water waves and curls add volume and movement. With extensions, clip-ins and hairpieces we add length and volume, and we create accessorised styles for special events.",
+        "ru": "Хотите упростить ежедневную укладку или создать особый образ — наши услуги дают выбор. Бразильское выпрямление и долговременная укладка делают волосы более послушными, а волны и локоны добавляют объём и движение. С помощью наращивания, прядей на заколках и шиньонов добавляем длину и объём, а для торжеств создаём причёски с аксессуарами.",
+        "de": "Ob mehr Leichtigkeit im Alltag oder ein besonderer Look für einen Anlass – unsere Stylingleistungen bieten Ihnen Möglichkeiten. Brazilian Blow-Dry und Dauerföhn sorgen für glatteres, pflegeleichteres Haar, Wasserwellen und Locken für Volumen und Bewegung. Mit Extensions, Clip-ins und Haarteilen ergänzen wir Länge und Fülle und gestalten Frisuren mit Accessoires für besondere Anlässe."
+      },
+      "info": {
+        "tr": "Kaynak ve postiş uygulamalarında renk ve doku eşleştirmesi için önceden görüşme yapılır. Brezilya fönü ve kalıcı fönün kalıcılığı saç yapısı ve bakıma göre değişir.",
+        "en": "For extensions and hairpieces we arrange a prior consultation to match colour and texture. How long a Brazilian or long-lasting blow-dry lasts depends on hair type and care.",
+        "ru": "Для наращивания и шиньонов проводится предварительная консультация для подбора цвета и текстуры. Стойкость бразильского выпрямления зависит от структуры волос и ухода.",
+        "de": "Für Extensions und Haarteile vereinbaren wir vorab eine Beratung, um Farbe und Struktur abzustimmen. Die Haltbarkeit von Brazilian Blow-Dry und Dauerföhn hängt von Haarstruktur und Pflege ab."
+      },
+      "items": [
+        {
+          "id": "styling-special--brezilya-fonu",
+          "name": {
+            "tr": "Brezilya fönü",
+            "en": "Brazilian blow-dry",
+            "ru": "Бразильское выпрямление",
+            "de": "Brazilian Blow-Dry"
+          }
+        },
+        {
+          "id": "styling-special--kalici-fon",
+          "name": {
+            "tr": "Kalıcı fön",
+            "en": "Long-lasting blow-dry",
+            "ru": "Долговременная укладка",
+            "de": "Dauerföhn"
+          }
+        },
+        {
+          "id": "styling-special--dalgali-sac-tasarimi",
+          "name": {
+            "tr": "Dalgalı saç tasarımı",
+            "en": "Wavy styling",
+            "ru": "Волнистая укладка",
+            "de": "Wellen-Styling"
+          }
+        },
+        {
+          "id": "styling-special--su-dalgasi",
+          "name": {
+            "tr": "Su dalgası",
+            "en": "Water waves",
+            "ru": "Голливудские волны",
+            "de": "Wasserwellen"
+          }
+        },
+        {
+          "id": "styling-special--masa-uygulamasi",
+          "name": {
+            "tr": "Maşa uygulaması",
+            "en": "Curling iron styling",
+            "ru": "Локоны плойкой",
+            "de": "Locken mit dem Lockenstab"
+          }
+        },
+        {
+          "id": "styling-special--ozel-davet-saclari",
+          "name": {
+            "tr": "Özel davet saçları",
+            "en": "Event hairstyles",
+            "ru": "Причёски для мероприятий",
+            "de": "Event-Frisuren"
+          }
+        },
+        {
+          "id": "styling-special--gelin-saci",
+          "name": {
+            "tr": "Gelin saçı",
+            "en": "Bridal hair",
+            "ru": "Свадебная причёска",
+            "de": "Brautfrisur"
+          }
+        },
+        {
+          "id": "styling-special--nisan-saci",
+          "name": {
+            "tr": "Nişan saçı",
+            "en": "Engagement hairstyle",
+            "ru": "Причёска на помолвку",
+            "de": "Verlobungsfrisur"
+          }
+        },
+        {
+          "id": "styling-special--ozel-gun-topuzlari",
+          "name": {
+            "tr": "Özel gün topuzları",
+            "en": "Occasion updos",
+            "ru": "Праздничные пучки",
+            "de": "Hochsteckfrisuren für Anlässe"
+          }
+        },
+        {
+          "id": "styling-special--sac-aksesuari-uygulamalari",
+          "name": {
+            "tr": "Saç aksesuarı uygulamaları",
+            "en": "Hair accessory styling",
+            "ru": "Причёски с аксессуарами",
+            "de": "Frisuren mit Haarschmuck"
+          }
+        },
+        {
+          "id": "styling-special--sac-kaynak-uygulamalari",
+          "name": {
+            "tr": "Saç kaynak uygulamaları",
+            "en": "Hair extensions",
+            "ru": "Наращивание волос",
+            "de": "Haarverlängerung"
+          }
+        },
+        {
+          "id": "styling-special--citcit-ve-postis-uygulamalari",
+          "name": {
+            "tr": "Çıtçıt ve postiş uygulamaları",
+            "en": "Clip-ins & hairpieces",
+            "ru": "Пряди на заколках и шиньоны",
+            "de": "Clip-ins & Haarteile"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "brows-lashes",
+      "icon": "eye",
+      "image": "",
+      "name": {
+        "tr": "Kaş ve Kirpik Uygulamaları",
+        "en": "Brows & Lashes",
+        "ru": "Брови и ресницы",
+        "de": "Augenbrauen & Wimpern"
+      },
+      "summary": {
+        "tr": "Yüzünüze uygun kaş tasarımı, laminasyon, lifting ve kirpik uygulamaları.",
+        "en": "Brow design that suits your face, lamination, lifting and lash services.",
+        "ru": "Дизайн бровей по форме лица, ламинирование, лифтинг и ресницы.",
+        "de": "Augenbrauendesign passend zum Gesicht, Lamination, Lifting und Wimpern."
+      },
+      "description": {
+        "tr": "Kaşlar ve kirpikler bakışın çerçevesidir. Yüz oranlarınıza uygun kaş tasarımı ve şekillendirme ile doğal ve düzenli bir görünüm hedefliyoruz. Kaş laminasyonu ve kirpik lifting uygulamalarıyla daha bakımlı bir görünüm, kaş ve kirpik boyama ile belirgin bir ifade elde edebilirsiniz. İpek kirpik ve kirpik uzatma uygulamalarında doğal ya da daha belirgin seçenekler sunuyoruz.",
+        "en": "Brows and lashes frame your gaze. With brow design and shaping suited to your facial proportions, we aim for a natural, polished look. Brow lamination and lash lifting give a groomed finish, while tinting adds definition. For silk lashes and lash extensions we offer natural or more dramatic options.",
+        "ru": "Брови и ресницы — рамка взгляда. Дизайн и коррекция бровей с учётом пропорций лица помогают добиться естественного и ухоженного вида. Ламинирование бровей и лифтинг ресниц придают аккуратность, окрашивание — выразительность. Шёлковые ресницы и наращивание — от натурального эффекта до более яркого.",
+        "de": "Augenbrauen und Wimpern rahmen den Blick. Mit einem Brauendesign passend zu Ihren Gesichtsproportionen streben wir einen natürlichen, gepflegten Look an. Brow Lamination und Wimpernlifting sorgen für ein gepflegtes Finish, Färben für mehr Ausdruck. Bei Seidenwimpern und Wimpernverlängerung bieten wir natürliche oder ausdrucksstärkere Varianten."
+      },
+      "info": {
+        "tr": "Boya ve yapıştırıcı içeren uygulamalardan önce hassasiyet durumu sorulur; gerekirse ön test yapılır. Kirpik uzatmada dolgu aralığı kişiye göre değişir.",
+        "en": "Before tinting or adhesive-based services we ask about sensitivities and may do a patch test. Lash refill intervals vary from person to person.",
+        "ru": "Перед окрашиванием и процедурами с клеем уточняем чувствительность и при необходимости делаем тест. Интервал коррекции наращенных ресниц индивидуален.",
+        "de": "Vor Färbungen und Anwendungen mit Kleber fragen wir nach Empfindlichkeiten und führen bei Bedarf einen Verträglichkeitstest durch. Der Abstand für Wimpern-Refills ist individuell."
+      },
+      "items": [
+        {
+          "id": "brows-lashes--kas-tasarimi",
+          "name": {
+            "tr": "Kaş tasarımı",
+            "en": "Brow design",
+            "ru": "Дизайн бровей",
+            "de": "Augenbrauendesign"
+          }
+        },
+        {
+          "id": "brows-lashes--kas-sekillendirme",
+          "name": {
+            "tr": "Kaş şekillendirme",
+            "en": "Brow shaping",
+            "ru": "Коррекция формы бровей",
+            "de": "Augenbrauen formen"
+          }
+        },
+        {
+          "id": "brows-lashes--kas-alma",
+          "name": {
+            "tr": "Kaş alma",
+            "en": "Brow tidy",
+            "ru": "Коррекция бровей",
+            "de": "Augenbrauen zupfen"
+          }
+        },
+        {
+          "id": "brows-lashes--kas-boyama",
+          "name": {
+            "tr": "Kaş boyama",
+            "en": "Brow tinting",
+            "ru": "Окрашивание бровей",
+            "de": "Augenbrauen färben"
+          }
+        },
+        {
+          "id": "brows-lashes--kas-laminasyonu",
+          "name": {
+            "tr": "Kaş laminasyonu",
+            "en": "Brow lamination",
+            "ru": "Ламинирование бровей",
+            "de": "Brow Lamination"
+          }
+        },
+        {
+          "id": "brows-lashes--kirpik-lifting",
+          "name": {
+            "tr": "Kirpik lifting",
+            "en": "Lash lift",
+            "ru": "Лифтинг ресниц",
+            "de": "Wimpernlifting"
+          }
+        },
+        {
+          "id": "brows-lashes--kirpik-boyama",
+          "name": {
+            "tr": "Kirpik boyama",
+            "en": "Lash tinting",
+            "ru": "Окрашивание ресниц",
+            "de": "Wimpern färben"
+          }
+        },
+        {
+          "id": "brows-lashes--i-pek-kirpik",
+          "name": {
+            "tr": "İpek kirpik",
+            "en": "Silk lashes",
+            "ru": "Шёлковые ресницы",
+            "de": "Seidenwimpern"
+          }
+        },
+        {
+          "id": "brows-lashes--kirpik-uzatma",
+          "name": {
+            "tr": "Kirpik uzatma",
+            "en": "Lash extensions",
+            "ru": "Наращивание ресниц",
+            "de": "Wimpernverlängerung"
+          }
+        },
+        {
+          "id": "brows-lashes--kirpik-dolgu-ve-bakim",
+          "name": {
+            "tr": "Kirpik dolgu ve bakım",
+            "en": "Lash refill & care",
+            "ru": "Коррекция и уход за ресницами",
+            "de": "Wimpern-Refill & Pflege"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "skin-care",
+      "icon": "leaf",
+      "image": "",
+      "name": {
+        "tr": "Cilt Bakımı",
+        "en": "Skin Care",
+        "ru": "Уход за кожей лица",
+        "de": "Gesichtspflege"
+      },
+      "summary": {
+        "tr": "Cilt tipinize göre planlanan temizlik, nem ve kozmetik bakım uygulamaları.",
+        "en": "Cleansing, hydration and cosmetic facials planned for your skin type.",
+        "ru": "Очищение, увлажнение и косметический уход с учётом типа кожи.",
+        "de": "Reinigung, Feuchtigkeit und kosmetische Pflege passend zu Ihrem Hauttyp."
+      },
+      "description": {
+        "tr": "Cilt bakımında ilk adım cildinizi tanımaktır. Kuru, yağlı, karma ya da hassas cilt tipinize göre temizlik, peeling, maske ve nem adımlarından oluşan bir bakım planlıyoruz. Derinlemesine temizlik ve siyah nokta temizliği ile cildinize ferah bir his, nem ve kolajen içerikli kozmetik ürünlerle daha canlı bir görünüm kazandırmayı amaçlıyoruz. Uygulamalarımız kozmetik bakım niteliğindedir; tıbbi bir cilt sorununuz varsa dermatoloğunuza danışmanızı öneririz.",
+        "en": "Good skin care starts with understanding your skin. We plan a routine of cleansing, exfoliation, masks and hydration based on whether your skin is dry, oily, combination or sensitive. Deep cleansing and blackhead removal leave skin feeling fresh, while moisturising and collagen-enriched cosmetic products help it look more radiant. Our services are cosmetic; if you have a medical skin condition, please consult a dermatologist.",
+        "ru": "Уход начинается с понимания вашей кожи. Мы составляем программу из очищения, пилинга, масок и увлажнения в зависимости от того, сухая, жирная, комбинированная или чувствительная у вас кожа. Глубокое очищение и удаление чёрных точек дарят ощущение свежести, а увлажняющие и коллагеновые косметические средства помогают коже выглядеть сияющей. Наши процедуры носят косметический характер; при медицинских проблемах кожи рекомендуем обратиться к дерматологу.",
+        "de": "Gute Gesichtspflege beginnt damit, Ihre Haut zu verstehen. Je nach trockener, fettiger, Misch- oder empfindlicher Haut planen wir eine Behandlung aus Reinigung, Peeling, Maske und Feuchtigkeit. Tiefenreinigung und Mitesserentfernung sorgen für ein frisches Hautgefühl, feuchtigkeitsspendende und kollagenhaltige Kosmetik für einen strahlenderen Look. Unsere Anwendungen sind kosmetischer Natur; bei medizinischen Hautproblemen wenden Sie sich bitte an eine Dermatologin oder einen Dermatologen."
+      },
+      "info": {
+        "tr": "Bakım öncesinde cilt tipiniz ve kullandığınız ürünler hakkında kısa bir görüşme yapılır. Cihaz gerektiren uygulamalar, ilgili mevzuata uygun şekilde ve uygunluk değerlendirmesinden sonra yapılır.",
+        "en": "Each facial begins with a short chat about your skin type and current products. Device-based treatments are carried out in line with applicable regulations and after a suitability check.",
+        "ru": "Перед уходом — короткая беседа о типе кожи и используемых средствах. Аппаратные процедуры проводятся в соответствии с действующими правилами и после оценки показаний.",
+        "de": "Vor der Behandlung sprechen wir kurz über Ihren Hauttyp und Ihre Produkte. Gerätegestützte Anwendungen erfolgen gemäß den geltenden Vorschriften und nach einer Eignungsprüfung."
+      },
+      "items": [
+        {
+          "id": "skin-care--klasik-cilt-bakimi",
+          "name": {
+            "tr": "Klasik cilt bakımı",
+            "en": "Classic facial",
+            "ru": "Классический уход",
+            "de": "Klassische Gesichtsbehandlung"
+          }
+        },
+        {
+          "id": "skin-care--derinlemesine-cilt-temizligi",
+          "name": {
+            "tr": "Derinlemesine cilt temizliği",
+            "en": "Deep cleansing facial",
+            "ru": "Глубокое очищение",
+            "de": "Tiefenreinigung"
+          }
+        },
+        {
+          "id": "skin-care--nem-bakimi",
+          "name": {
+            "tr": "Nem bakımı",
+            "en": "Hydrating facial",
+            "ru": "Увлажняющий уход",
+            "de": "Feuchtigkeitsbehandlung"
+          }
+        },
+        {
+          "id": "skin-care--hassas-cilt-bakimi",
+          "name": {
+            "tr": "Hassas cilt bakımı",
+            "en": "Sensitive skin care",
+            "ru": "Уход для чувствительной кожи",
+            "de": "Pflege für empfindliche Haut"
+          }
+        },
+        {
+          "id": "skin-care--yagli-cilt-bakimi",
+          "name": {
+            "tr": "Yağlı cilt bakımı",
+            "en": "Oily skin care",
+            "ru": "Уход для жирной кожи",
+            "de": "Pflege für fettige Haut"
+          }
+        },
+        {
+          "id": "skin-care--kuru-cilt-bakimi",
+          "name": {
+            "tr": "Kuru cilt bakımı",
+            "en": "Dry skin care",
+            "ru": "Уход для сухой кожи",
+            "de": "Pflege für trockene Haut"
+          }
+        },
+        {
+          "id": "skin-care--karma-cilt-bakimi",
+          "name": {
+            "tr": "Karma cilt bakımı",
+            "en": "Combination skin care",
+            "ru": "Уход для комбинированной кожи",
+            "de": "Pflege für Mischhaut"
+          }
+        },
+        {
+          "id": "skin-care--akneye-egilimli-cilt-bakimi",
+          "name": {
+            "tr": "Akneye eğilimli cilt bakımı",
+            "en": "Care for blemish-prone skin",
+            "ru": "Уход для кожи, склонной к несовершенствам",
+            "de": "Pflege für unreine Haut"
+          }
+        },
+        {
+          "id": "skin-care--siyah-nokta-temizligi",
+          "name": {
+            "tr": "Siyah nokta temizliği",
+            "en": "Blackhead removal",
+            "ru": "Удаление чёрных точек",
+            "de": "Mitesserentfernung"
+          }
+        },
+        {
+          "id": "skin-care--peeling",
+          "name": {
+            "tr": "Peeling",
+            "en": "Exfoliation",
+            "ru": "Пилинг",
+            "de": "Peeling"
+          }
+        },
+        {
+          "id": "skin-care--maske-uygulamalari",
+          "name": {
+            "tr": "Maske uygulamaları",
+            "en": "Face masks",
+            "ru": "Маски для лица",
+            "de": "Gesichtsmasken"
+          }
+        },
+        {
+          "id": "skin-care--hydrafacial",
+          "name": {
+            "tr": "Hydrafacial",
+            "en": "Hydrafacial",
+            "ru": "Hydrafacial",
+            "de": "Hydrafacial"
+          }
+        },
+        {
+          "id": "skin-care--anti-aging-bakim",
+          "name": {
+            "tr": "Anti-aging bakım",
+            "en": "Anti-ageing facial",
+            "ru": "Антивозрастной уход",
+            "de": "Anti-Aging-Pflege"
+          }
+        },
+        {
+          "id": "skin-care--kolajen-destekli-kozmetik-bakim",
+          "name": {
+            "tr": "Kolajen destekli kozmetik bakım",
+            "en": "Collagen cosmetic facial",
+            "ru": "Косметический уход с коллагеном",
+            "de": "Kosmetische Kollagenpflege"
+          }
+        },
+        {
+          "id": "skin-care--goz-cevresi-bakimi",
+          "name": {
+            "tr": "Göz çevresi bakımı",
+            "en": "Eye-area care",
+            "ru": "Уход за кожей вокруг глаз",
+            "de": "Augenpflege"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "hands-feet",
+      "icon": "hand",
+      "image": "",
+      "name": {
+        "tr": "El ve Ayak Bakımı",
+        "en": "Manicure & Pedicure",
+        "ru": "Маникюр и педикюр",
+        "de": "Hand- & Fußpflege"
+      },
+      "summary": {
+        "tr": "Manikür, pedikür, kalıcı oje, jel ve protez tırnak, nail art.",
+        "en": "Manicure, pedicure, gel polish, gel and acrylic nails, nail art.",
+        "ru": "Маникюр, педикюр, гель-лак, гелевые и акриловые ногти, нейл-арт.",
+        "de": "Maniküre, Pediküre, Shellac, Gel- und Acrylnägel, Nail Art."
+      },
+      "description": {
+        "tr": "Bakımlı eller ve ayaklar, özellikle Kemer'in sıcak yaz günlerinde kendinizi iyi hissetmenin bir parçasıdır. Klasik manikür ve pedikürden kalıcı ojeye, jel ve protez tırnaktan French manikür ve nail art tasarımlarına kadar geniş bir hizmet yelpazesi sunuyoruz. Parafin bakımı ve topuk bakımı ile el ve ayaklarınıza yumuşaklık kazandırıyoruz. Hijyen kurallarına özen gösteriyor, kullandığımız aletleri her uygulamadan sonra temizliyoruz.",
+        "en": "Well-groomed hands and feet are part of feeling good, especially on Kemer's warm summer days. We offer everything from classic manicures and pedicures to gel polish, gel and acrylic nails, French manicures and nail art. Paraffin and heel treatments leave hands and feet soft. We follow strict hygiene standards and clean our tools after every client.",
+        "ru": "Ухоженные руки и ноги — часть хорошего самочувствия, особенно жарким летом в Кемере. Мы предлагаем всё: от классического маникюра и педикюра до гель-лака, гелевых и акриловых ногтей, французского маникюра и нейл-арта. Парафинотерапия и уход за пятками делают кожу мягкой. Мы соблюдаем правила гигиены и обрабатываем инструменты после каждого клиента.",
+        "de": "Gepflegte Hände und Füße gehören zum Wohlfühlen – gerade an warmen Sommertagen in Kemer. Wir bieten alles von klassischer Maniküre und Pediküre über Shellac, Gel- und Acrylnägel bis zu French Maniküre und Nail Art. Paraffin- und Fersenpflege machen Hände und Füße geschmeidig. Wir achten auf Hygiene und reinigen unsere Instrumente nach jeder Kundin."
+      },
+      "info": {
+        "tr": "Jel, protez ve tırnak uzatma uygulamalarının süresi tasarıma göre değişir. Nail art tasarımları için örnek görsel getirebilirsiniz.",
+        "en": "Gel, acrylic and extension services take longer depending on the design. Feel free to bring reference pictures for nail art.",
+        "ru": "Время гелевого и акрилового покрытия и наращивания зависит от дизайна. Для нейл-арта можно принести примеры.",
+        "de": "Die Dauer von Gel-, Acryl- und Verlängerungsbehandlungen hängt vom Design ab. Für Nail Art können Sie gern Beispielbilder mitbringen."
+      },
+      "items": [
+        {
+          "id": "hands-feet--manikur",
+          "name": {
+            "tr": "Manikür",
+            "en": "Manicure",
+            "ru": "Маникюр",
+            "de": "Maniküre"
+          }
+        },
+        {
+          "id": "hands-feet--pedikur",
+          "name": {
+            "tr": "Pedikür",
+            "en": "Pedicure",
+            "ru": "Педикюр",
+            "de": "Pediküre"
+          }
+        },
+        {
+          "id": "hands-feet--klasik-oje",
+          "name": {
+            "tr": "Klasik oje",
+            "en": "Classic polish",
+            "ru": "Обычный лак",
+            "de": "Klassischer Nagellack"
+          }
+        },
+        {
+          "id": "hands-feet--kalici-oje",
+          "name": {
+            "tr": "Kalıcı oje",
+            "en": "Gel polish",
+            "ru": "Гель-лак",
+            "de": "Shellac / Gel-Lack"
+          }
+        },
+        {
+          "id": "hands-feet--jel-tirnak",
+          "name": {
+            "tr": "Jel tırnak",
+            "en": "Gel nails",
+            "ru": "Гелевые ногти",
+            "de": "Gelnägel"
+          }
+        },
+        {
+          "id": "hands-feet--protez-tirnak",
+          "name": {
+            "tr": "Protez tırnak",
+            "en": "Acrylic nails",
+            "ru": "Акриловые ногти",
+            "de": "Acrylnägel"
+          }
+        },
+        {
+          "id": "hands-feet--tirnak-uzatma",
+          "name": {
+            "tr": "Tırnak uzatma",
+            "en": "Nail extensions",
+            "ru": "Наращивание ногтей",
+            "de": "Nagelverlängerung"
+          }
+        },
+        {
+          "id": "hands-feet--nail-art",
+          "name": {
+            "tr": "Nail Art",
+            "en": "Nail art",
+            "ru": "Нейл-арт",
+            "de": "Nail Art"
+          }
+        },
+        {
+          "id": "hands-feet--french-manikur",
+          "name": {
+            "tr": "French manikür",
+            "en": "French manicure",
+            "ru": "Французский маникюр",
+            "de": "French Maniküre"
+          }
+        },
+        {
+          "id": "hands-feet--tirnak-guclendirme",
+          "name": {
+            "tr": "Tırnak güçlendirme",
+            "en": "Nail strengthening",
+            "ru": "Укрепление ногтей",
+            "de": "Nagelstärkung"
+          }
+        },
+        {
+          "id": "hands-feet--el-bakimi",
+          "name": {
+            "tr": "El bakımı",
+            "en": "Hand care",
+            "ru": "Уход за руками",
+            "de": "Handpflege"
+          }
+        },
+        {
+          "id": "hands-feet--ayak-bakimi",
+          "name": {
+            "tr": "Ayak bakımı",
+            "en": "Foot care",
+            "ru": "Уход за ногами",
+            "de": "Fußpflege"
+          }
+        },
+        {
+          "id": "hands-feet--topuk-bakimi",
+          "name": {
+            "tr": "Topuk bakımı",
+            "en": "Heel care",
+            "ru": "Уход за пятками",
+            "de": "Fersenpflege"
+          }
+        },
+        {
+          "id": "hands-feet--parafin-bakimi",
+          "name": {
+            "tr": "Parafin bakımı",
+            "en": "Paraffin treatment",
+            "ru": "Парафинотерапия",
+            "de": "Paraffinbehandlung"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "makeup",
+      "icon": "brush",
+      "image": "",
+      "name": {
+        "tr": "Profesyonel Makyaj",
+        "en": "Professional Make-up",
+        "ru": "Профессиональный макияж",
+        "de": "Professionelles Make-up"
+      },
+      "summary": {
+        "tr": "Günlük, gece, gelin ve özel gün makyajı; doğaldan soft glam'e.",
+        "en": "Day, evening, bridal and occasion make-up — from natural to soft glam.",
+        "ru": "Дневной, вечерний, свадебный и праздничный макияж — от натурального до soft glam.",
+        "de": "Tages-, Abend-, Braut- und Anlass-Make-up – von natürlich bis Soft Glam."
+      },
+      "description": {
+        "tr": "Makyajın amacı sizi değiştirmek değil, en güzel halinizi öne çıkarmaktır. Cilt tonunuzu, yüz hatlarınızı, kıyafetinizi ve etkinliğin saatini dikkate alarak size uygun bir makyaj planlıyoruz. Doğal günlük makyajdan soft glam'e, gece makyajından gelin ve nişan makyajına kadar fotoğrafta da gün boyu da güzel görünecek sonuçlar hedefliyoruz. İsterseniz makyaj danışmanlığı ile kendi rutininiz için öneriler de veriyoruz.",
+        "en": "Make-up is not about changing you, but about bringing out your best. We plan your look around your skin tone, features, outfit and the time of the event. From a natural day look and soft glam to evening, bridal and engagement make-up, we aim for results that look beautiful in photos and last through the day. We also offer make-up consultations with tips for your own routine.",
+        "ru": "Задача макияжа — не изменить вас, а подчеркнуть лучшее. Мы учитываем тон кожи, черты лица, наряд и время мероприятия. От натурального дневного макияжа и soft glam до вечернего, свадебного и макияжа на помолвку — стремимся к результату, который красиво смотрится на фото и держится весь день. Также проводим консультации по макияжу для вашего ежедневного ухода.",
+        "de": "Make-up soll Sie nicht verändern, sondern Ihre Schönheit betonen. Wir planen Ihren Look nach Hautton, Gesichtszügen, Outfit und Uhrzeit des Anlasses. Vom natürlichen Tages-Make-up und Soft Glam bis zu Abend-, Braut- und Verlobungs-Make-up streben wir Ergebnisse an, die auf Fotos und den ganzen Tag über schön aussehen. Auf Wunsch bieten wir auch eine Make-up-Beratung für Ihre eigene Routine an."
+      },
+      "info": {
+        "tr": "Gelin ve nişan makyajları için deneme makyajı planlanabilir. Özel gün yoğunluğu nedeniyle randevunuzu önceden almanızı öneririz.",
+        "en": "A trial session can be arranged for bridal and engagement make-up. Because special-occasion dates fill up, we recommend booking early.",
+        "ru": "Для свадебного макияжа и макияжа на помолвку можно запланировать пробный макияж. В сезон торжеств рекомендуем записываться заранее.",
+        "de": "Für Braut- und Verlobungs-Make-up kann ein Probetermin vereinbart werden. Da besondere Termine schnell vergeben sind, empfehlen wir eine frühe Buchung."
+      },
+      "items": [
+        {
+          "id": "makeup--gunluk-makyaj",
+          "name": {
+            "tr": "Günlük makyaj",
+            "en": "Day make-up",
+            "ru": "Дневной макияж",
+            "de": "Tages-Make-up"
+          }
+        },
+        {
+          "id": "makeup--profesyonel-makyaj",
+          "name": {
+            "tr": "Profesyonel makyaj",
+            "en": "Professional make-up",
+            "ru": "Профессиональный макияж",
+            "de": "Professionelles Make-up"
+          }
+        },
+        {
+          "id": "makeup--gece-makyaji",
+          "name": {
+            "tr": "Gece makyajı",
+            "en": "Evening make-up",
+            "ru": "Вечерний макияж",
+            "de": "Abend-Make-up"
+          }
+        },
+        {
+          "id": "makeup--gelin-makyaji",
+          "name": {
+            "tr": "Gelin makyajı",
+            "en": "Bridal make-up",
+            "ru": "Свадебный макияж",
+            "de": "Braut-Make-up"
+          }
+        },
+        {
+          "id": "makeup--nisan-makyaji",
+          "name": {
+            "tr": "Nişan makyajı",
+            "en": "Engagement make-up",
+            "ru": "Макияж на помолвку",
+            "de": "Verlobungs-Make-up"
+          }
+        },
+        {
+          "id": "makeup--ozel-gun-makyaji",
+          "name": {
+            "tr": "Özel gün makyajı",
+            "en": "Special occasion make-up",
+            "ru": "Праздничный макияж",
+            "de": "Make-up für besondere Anlässe"
+          }
+        },
+        {
+          "id": "makeup--davet-makyaji",
+          "name": {
+            "tr": "Davet makyajı",
+            "en": "Event make-up",
+            "ru": "Макияж для мероприятий",
+            "de": "Event-Make-up"
+          }
+        },
+        {
+          "id": "makeup--dogal-makyaj",
+          "name": {
+            "tr": "Doğal makyaj",
+            "en": "Natural make-up",
+            "ru": "Натуральный макияж",
+            "de": "Natürliches Make-up"
+          }
+        },
+        {
+          "id": "makeup--soft-glam",
+          "name": {
+            "tr": "Soft Glam",
+            "en": "Soft glam",
+            "ru": "Soft Glam",
+            "de": "Soft Glam"
+          }
+        },
+        {
+          "id": "makeup--goz-makyaji",
+          "name": {
+            "tr": "Göz makyajı",
+            "en": "Eye make-up",
+            "ru": "Макияж глаз",
+            "de": "Augen-Make-up"
+          }
+        },
+        {
+          "id": "makeup--kirpik-uygulamalari",
+          "name": {
+            "tr": "Kirpik uygulamaları",
+            "en": "Strip & individual lashes",
+            "ru": "Накладные ресницы",
+            "de": "Künstliche Wimpern"
+          }
+        },
+        {
+          "id": "makeup--makyaj-danismanligi",
+          "name": {
+            "tr": "Makyaj danışmanlığı",
+            "en": "Make-up consultation",
+            "ru": "Консультация по макияжу",
+            "de": "Make-up-Beratung"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "waxing",
+      "icon": "feather",
+      "image": "",
+      "name": {
+        "tr": "Ağda ve Epilasyon",
+        "en": "Waxing & Hair Removal",
+        "ru": "Восковая депиляция и эпиляция",
+        "de": "Waxing & Haarentfernung"
+      },
+      "summary": {
+        "tr": "Yüz ve vücut için hijyenik ağda ve istenmeyen tüy uygulamaları.",
+        "en": "Hygienic face and body waxing and hair removal.",
+        "ru": "Гигиеничная депиляция лица и тела.",
+        "de": "Hygienisches Waxing und Haarentfernung für Gesicht und Körper."
+      },
+      "description": {
+        "tr": "Pürüzsüz bir cilt için yüz ve vücut bölgelerine yönelik ağda uygulamaları sunuyoruz. Kaş, bıyık ve yüz ağdasından kol, bacak, koltuk altı ve bikini bölgesine kadar tüm uygulamalarda hijyen ve konforu ön planda tutuyoruz. Tek kullanımlık malzemeler kullanıyor, uygulama sonrası cildinizi rahatlatacak bakım önerileri veriyoruz. Epilasyon uygulamalarının türü ve size uygunluğu ön görüşmede belirlenir.",
+        "en": "We offer waxing for the face and body for smooth skin. From brows, upper lip and face to arms, legs, underarms and bikini line, hygiene and comfort come first. We use single-use materials and give aftercare tips to soothe your skin. The type of hair-removal service and its suitability for you are determined in a prior consultation.",
+        "ru": "Мы предлагаем восковую депиляцию лица и тела для гладкой кожи. Брови, верхняя губа, лицо, руки, ноги, подмышки и зона бикини — во всех процедурах на первом месте гигиена и комфорт. Используем одноразовые материалы и даём рекомендации по уходу после процедуры. Вид эпиляции и её уместность для вас определяются на предварительной консультации.",
+        "de": "Für glatte Haut bieten wir Waxing für Gesicht und Körper an. Von Augenbrauen, Oberlippe und Gesicht bis zu Armen, Beinen, Achseln und Bikinizone stehen Hygiene und Komfort an erster Stelle. Wir verwenden Einwegmaterialien und geben Pflegetipps zur Beruhigung der Haut. Art und Eignung der Haarentfernung werden in einem Vorgespräch festgelegt."
+      },
+      "info": {
+        "tr": "En iyi sonuç için tüylerin birkaç milimetre uzamış olması önerilir. Uygulamadan sonraki gün güneş ve deniz öncesi cildinizi koruyun.",
+        "en": "For best results, hair should be a few millimetres long. Protect your skin before sun and sea exposure for a day afterwards.",
+        "ru": "Для лучшего результата волоски должны отрасти на несколько миллиметров. После процедуры день берегите кожу от солнца и моря.",
+        "de": "Für das beste Ergebnis sollten die Haare einige Millimeter lang sein. Schützen Sie Ihre Haut am Tag danach vor Sonne und Meer."
+      },
+      "items": [
+        {
+          "id": "waxing--kas-agdasi",
+          "name": {
+            "tr": "Kaş ağdası",
+            "en": "Brow wax",
+            "ru": "Депиляция бровей воском",
+            "de": "Augenbrauen-Waxing"
+          }
+        },
+        {
+          "id": "waxing--biyik-agdasi",
+          "name": {
+            "tr": "Bıyık ağdası",
+            "en": "Upper-lip wax",
+            "ru": "Депиляция над губой",
+            "de": "Oberlippen-Waxing"
+          }
+        },
+        {
+          "id": "waxing--yuz-agdasi",
+          "name": {
+            "tr": "Yüz ağdası",
+            "en": "Face wax",
+            "ru": "Депиляция лица",
+            "de": "Gesichts-Waxing"
+          }
+        },
+        {
+          "id": "waxing--kol-agdasi",
+          "name": {
+            "tr": "Kol ağdası",
+            "en": "Arm wax",
+            "ru": "Депиляция рук",
+            "de": "Arm-Waxing"
+          }
+        },
+        {
+          "id": "waxing--bacak-agdasi",
+          "name": {
+            "tr": "Bacak ağdası",
+            "en": "Leg wax",
+            "ru": "Депиляция ног",
+            "de": "Bein-Waxing"
+          }
+        },
+        {
+          "id": "waxing--koltuk-alti-agdasi",
+          "name": {
+            "tr": "Koltuk altı ağdası",
+            "en": "Underarm wax",
+            "ru": "Депиляция подмышек",
+            "de": "Achsel-Waxing"
+          }
+        },
+        {
+          "id": "waxing--bikini-bolgesi-agdasi",
+          "name": {
+            "tr": "Bikini bölgesi ağdası",
+            "en": "Bikini wax",
+            "ru": "Депиляция зоны бикини",
+            "de": "Bikini-Waxing"
+          }
+        },
+        {
+          "id": "waxing--tum-vucut-agda",
+          "name": {
+            "tr": "Tüm vücut ağda",
+            "en": "Full-body wax",
+            "ru": "Депиляция всего тела",
+            "de": "Ganzkörper-Waxing"
+          }
+        },
+        {
+          "id": "waxing--i-stenmeyen-tuy-bakimi",
+          "name": {
+            "tr": "İstenmeyen tüy bakımı",
+            "en": "Unwanted hair care",
+            "ru": "Удаление нежелательных волос",
+            "de": "Entfernung unerwünschter Haare"
+          }
+        },
+        {
+          "id": "waxing--epilasyon-uygulamalari",
+          "name": {
+            "tr": "Epilasyon uygulamaları",
+            "en": "Hair removal services",
+            "ru": "Эпиляция",
+            "de": "Epilation"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "bridal-packages",
+      "icon": "ring",
+      "image": "",
+      "name": {
+        "tr": "Gelin ve Özel Gün Paketleri",
+        "en": "Bridal & Occasion Packages",
+        "ru": "Свадебные и праздничные пакеты",
+        "de": "Braut- & Anlasspakete"
+      },
+      "summary": {
+        "tr": "Gelin başı, nişan, kına ve düğün öncesi güzellik hazırlıkları; aileniz için de.",
+        "en": "Bridal styling, engagement, henna night and pre-wedding beauty — for your family too.",
+        "ru": "Свадебный образ, помолвка, хна-вечер и подготовка к свадьбе — и для близких.",
+        "de": "Brautstyling, Verlobung, Henna-Abend und Beauty vor der Hochzeit – auch für Ihre Familie."
+      },
+      "description": {
+        "tr": "En özel gününüzde kendinizi rahat ve güzel hissetmeniz için tüm hazırlığı bir plan dahilinde yapıyoruz. Gelin saçı ve makyajı, gelin başı paketi, nişan ve kına gecesi hazırlıkları ile düğün öncesi saç ve cilt bakımlarını tek çatı altında topluyoruz. Anneniz ve yakınlarınız için de saç ve makyaj hazırlığı planlayarak günün akışını kolaylaştırıyoruz. Kemer'de evlenen yabancı çiftlere de kendi dillerinde iletişimle hizmet veriyoruz.",
+        "en": "So that you feel relaxed and beautiful on your most special day, we plan every step of your preparation. Bridal hair and make-up, bridal packages, engagement and henna-night styling, and pre-wedding hair and skin care all come together under one roof. We also prepare hair and make-up for your mother and loved ones to keep the day running smoothly. We are happy to welcome couples from abroad who marry in Kemer.",
+        "ru": "Чтобы в самый важный день вы чувствовали себя спокойно и красиво, мы планируем всю подготовку заранее. Свадебная причёска и макияж, свадебные пакеты, подготовка к помолвке и вечеру хны, уход за волосами и кожей перед свадьбой — всё в одном месте. Также готовим причёски и макияж для мамы и близких, чтобы день прошёл легко. Будем рады парам из-за рубежа, которые женятся в Кемере.",
+        "de": "Damit Sie sich an Ihrem besonderen Tag entspannt und schön fühlen, planen wir jeden Schritt Ihrer Vorbereitung. Brautfrisur und Make-up, Brautpakete, Styling für Verlobung und Henna-Abend sowie Haar- und Hautpflege vor der Hochzeit – alles unter einem Dach. Auch für Ihre Mutter und Ihre Liebsten bereiten wir Frisur und Make-up vor, damit der Tag entspannt verläuft. Paare aus dem Ausland, die in Kemer heiraten, sind uns herzlich willkommen."
+      },
+      "info": {
+        "tr": "Paket içeriği ve deneme tarihleri ön görüşmede birlikte belirlenir. Düğün sezonunda tarihler hızla dolduğu için erken iletişime geçmenizi öneririz.",
+        "en": "Package contents and trial dates are agreed together in a consultation. Dates fill quickly in wedding season, so please contact us early.",
+        "ru": "Состав пакета и дата пробного образа согласуются на консультации. В свадебный сезон даты быстро заняты — свяжитесь с нами заранее.",
+        "de": "Paketinhalt und Probetermine stimmen wir gemeinsam in einem Vorgespräch ab. In der Hochzeitssaison sind Termine schnell vergeben – melden Sie sich bitte frühzeitig."
+      },
+      "items": [
+        {
+          "id": "bridal-packages--gelin-saci",
+          "name": {
+            "tr": "Gelin saçı",
+            "en": "Bridal hair",
+            "ru": "Свадебная причёска",
+            "de": "Brautfrisur"
+          }
+        },
+        {
+          "id": "bridal-packages--gelin-makyaji",
+          "name": {
+            "tr": "Gelin makyajı",
+            "en": "Bridal make-up",
+            "ru": "Свадебный макияж",
+            "de": "Braut-Make-up"
+          }
+        },
+        {
+          "id": "bridal-packages--gelin-basi-paketi",
+          "name": {
+            "tr": "Gelin başı paketi",
+            "en": "Bridal hair & make-up package",
+            "ru": "Свадебный пакет: причёска и макияж",
+            "de": "Braut-Komplettpaket Haar & Make-up"
+          }
+        },
+        {
+          "id": "bridal-packages--nisan-hazirligi",
+          "name": {
+            "tr": "Nişan hazırlığı",
+            "en": "Engagement preparation",
+            "ru": "Подготовка к помолвке",
+            "de": "Vorbereitung zur Verlobung"
+          }
+        },
+        {
+          "id": "bridal-packages--kina-gecesi-hazirligi",
+          "name": {
+            "tr": "Kına gecesi hazırlığı",
+            "en": "Henna night preparation",
+            "ru": "Подготовка к вечеру хны",
+            "de": "Vorbereitung zum Henna-Abend"
+          }
+        },
+        {
+          "id": "bridal-packages--dugun-oncesi-sac-bakimi",
+          "name": {
+            "tr": "Düğün öncesi saç bakımı",
+            "en": "Pre-wedding hair care",
+            "ru": "Уход за волосами перед свадьбой",
+            "de": "Haarpflege vor der Hochzeit"
+          }
+        },
+        {
+          "id": "bridal-packages--ozel-gun-sac-ve-makyaj",
+          "name": {
+            "tr": "Özel gün saç ve makyaj",
+            "en": "Occasion hair & make-up",
+            "ru": "Причёска и макияж к празднику",
+            "de": "Haar & Make-up für Anlässe"
+          }
+        },
+        {
+          "id": "bridal-packages--anne-ve-yakinlari-icin-hazirlik",
+          "name": {
+            "tr": "Anne ve yakınları için hazırlık",
+            "en": "Styling for mother & family",
+            "ru": "Образы для мамы и близких",
+            "de": "Styling für Mutter & Familie"
+          }
+        },
+        {
+          "id": "bridal-packages--dugun-oncesi-guzellik-paketleri",
+          "name": {
+            "tr": "Düğün öncesi güzellik paketleri",
+            "en": "Pre-wedding beauty packages",
+            "ru": "Бьюти-пакеты перед свадьбой",
+            "de": "Beauty-Pakete vor der Hochzeit"
+          }
+        }
+      ]
+    }
+  ]
+}
