@@ -151,7 +151,7 @@ const tr = {
     google: "Google yorumlarını gör",
   },
   cookie: {
-    text: "Çerez tercihinizi hatırlamak için tarayıcı depolamasını kullanırız. Google Haritalar ve ziyaret istatistikleri için Google Analytics yalnızca onayınızla yüklenir ve Google çerezlerini kullanabilir.",
+    text: "Çerez tercihinizi hatırlamak için tarayıcı depolamasını kullanırız. Google Haritalar ile ziyaret istatistikleri için Google Tag Manager ve Google Analytics yalnızca onayınızla yüklenir ve Google çerezlerini kullanabilir.",
     accept: "Kabul et",
     necessary: "Yalnızca gerekli",
     policy: "Çerez politikası",
@@ -196,7 +196,7 @@ const tr = {
       ]},
       { id: "cookies", h: "Çerez Politikası", p: [
         "Zorunlu: Çerez tercihinizi hatırlamak için tarayıcınızın yerel depolama alanı kullanılır. Bu kayıt kişisel veri içermez ve sitemizin çalışması için gereklidir.",
-        "Üçüncü taraf: Google Haritalar ve Google Analytics yalnızca “Kabul et” seçeneğiyle onay vermeniz halinde yüklenir; Google tarafından çerez kullanılabilir. Onay vermezseniz analitik çalışmaz ve harita yerine yol tarifi bağlantısı gösterilir.",
+        "Üçüncü taraf: Google Haritalar, Google Tag Manager ve Google Analytics yalnızca “Kabul et” seçeneğiyle onay vermeniz halinde yüklenir; Google tarafından çerez kullanılabilir. Onay vermezseniz analitik çalışmaz ve harita yerine yol tarifi bağlantısı gösterilir.",
         "Tercihinizi değiştirmek için sayfanın altındaki “Çerez tercihleri” bağlantısını kullanabilirsiniz.",
       ]},
     ],
@@ -381,7 +381,7 @@ const en: Dictionary = {
     google: "See Google reviews",
   },
   cookie: {
-    text: "We use browser storage to remember your cookie choice. Google Maps and Google Analytics (visit statistics) load only with your consent and may set Google cookies.",
+    text: "We use browser storage to remember your cookie choice. Google Maps, Google Tag Manager and Google Analytics (visit statistics) load only with your consent and may set Google cookies.",
     accept: "Accept",
     necessary: "Necessary only",
     policy: "Cookie policy",
@@ -426,7 +426,7 @@ const en: Dictionary = {
       ]},
       { id: "cookies", h: "Cookie Policy", p: [
         "Necessary: your browser's local storage is used to remember your cookie choice. This contains no personal data and is required for the site to work.",
-        "Third party: Google Maps and Google Analytics load only if you choose “Accept”; Google may set cookies. Without consent, no analytics run and a directions link replaces the map.",
+        "Third party: Google Maps, Google Tag Manager and Google Analytics load only if you choose “Accept”; Google may set cookies. Without consent, no analytics run and a directions link replaces the map.",
         "You can change your choice at any time via the “Cookie settings” link at the bottom of the page.",
       ]},
     ],
@@ -609,7 +609,7 @@ const ru: Dictionary = {
     google: "Отзывы в Google",
   },
   cookie: {
-    text: "Мы используем хранилище браузера, чтобы запомнить ваш выбор cookie. Google Карты и Google Analytics (статистика посещений) загружаются только с вашего согласия и могут использовать cookie Google.",
+    text: "Мы используем хранилище браузера, чтобы запомнить ваш выбор cookie. Google Карты, Google Tag Manager и Google Analytics (статистика посещений) загружаются только с вашего согласия и могут использовать cookie Google.",
     accept: "Принять",
     necessary: "Только необходимые",
     policy: "Политика cookie",
@@ -654,7 +654,7 @@ const ru: Dictionary = {
       ]},
       { id: "cookies", h: "Политика cookie", p: [
         "Необходимые: локальное хранилище браузера используется для запоминания вашего выбора cookie. Оно не содержит персональных данных и нужно для работы сайта.",
-        "Сторонние: Google Карты и Google Analytics загружаются только при выборе «Принять»; Google может устанавливать cookie. Без согласия аналитика не работает, а вместо карты показывается ссылка на маршрут.",
+        "Сторонние: Google Карты, Google Tag Manager и Google Analytics загружаются только при выборе «Принять»; Google может устанавливать cookie. Без согласия аналитика не работает, а вместо карты показывается ссылка на маршрут.",
         "Изменить выбор можно в любой момент по ссылке «Настройки cookie» внизу страницы.",
       ]},
     ],
@@ -837,7 +837,7 @@ const de: Dictionary = {
     google: "Google-Bewertungen ansehen",
   },
   cookie: {
-    text: "Wir nutzen den Browserspeicher, um Ihre Cookie-Auswahl zu speichern. Google Maps und Google Analytics (Besuchsstatistik) werden nur mit Ihrer Zustimmung geladen und können Google-Cookies setzen.",
+    text: "Wir nutzen den Browserspeicher, um Ihre Cookie-Auswahl zu speichern. Google Maps, Google Tag Manager und Google Analytics (Besuchsstatistik) werden nur mit Ihrer Zustimmung geladen und können Google-Cookies setzen.",
     accept: "Akzeptieren",
     necessary: "Nur notwendige",
     policy: "Cookie-Richtlinie",
@@ -882,7 +882,7 @@ const de: Dictionary = {
       ]},
       { id: "cookies", h: "Cookie-Richtlinie", p: [
         "Notwendig: Der lokale Speicher Ihres Browsers speichert Ihre Cookie-Auswahl. Er enthält keine personenbezogenen Daten und ist für den Betrieb der Website erforderlich.",
-        "Drittanbieter: Google Maps und Google Analytics werden nur bei „Akzeptieren“ geladen; Google kann Cookies setzen. Ohne Zustimmung läuft keine Analyse, und statt der Karte erscheint ein Routenlink.",
+        "Drittanbieter: Google Maps, Google Tag Manager und Google Analytics werden nur bei „Akzeptieren“ geladen; Google kann Cookies setzen. Ohne Zustimmung läuft keine Analyse, und statt der Karte erscheint ein Routenlink.",
         "Ihre Auswahl können Sie jederzeit über den Link „Cookie-Einstellungen“ am Seitenende ändern.",
       ]},
     ],

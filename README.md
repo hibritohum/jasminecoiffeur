@@ -104,12 +104,15 @@ Doğrulama kodlarını ve ölçüm kimliğini `content/site.json` dosyasına (ya
 
 | Alan | Nereden alınır? | Örnek |
 |---|---|---|
+| `gtmContainerId` | tagmanager.google.com → kapsayıcı kimliği | `GTM-MN2M8232` (ayarlı) |
 | `ga4MeasurementId` | analytics.google.com → Yönetici → Veri akışları → Web | `G-AB12CD34EF` |
 | `googleSiteVerification` | Search Console → "URL ön eki" mülkü → HTML etiketi yöntemi; yalnızca `content="..."` içindeki değer | `abc123...` |
 | `yandexVerification` | webmaster.yandex.com → Meta etiket yöntemi | `1a2b3c...` |
 | `bingVerification` | bing.com/webmasters → Meta etiket yöntemi (`msvalidate.01`) | `ABCDEF...` |
 
-- **Analytics ve KVKK:** Google Analytics yalnızca ziyaretçi çerez bildiriminde **"Kabul et"** seçerse yüklenir. "Yalnızca gerekli" seçilirse hiçbir ölçüm yapılmaz. IP anonimleştirme açıktır.
+- **Tag Manager kullanılıyorsa:** Analytics'i Tag Manager içinden ekleyin ve `ga4MeasurementId` alanını **boş bırakın**; ikisi birden doluysa ziyaretler iki kez sayılır.
+- **Tag Manager'a gelen olaylar:** `page_view` (sayfa içi geçişler), `whatsapp_click`, `phone_click`, `appointment_request` (randevu formu gönderimi). Bunları Tag Manager'da "Özel etkinlik" tetikleyicisiyle GA4 olaylarına bağlayabilirsiniz.
+- **Analytics ve KVKK:** Google Tag Manager ve Google Analytics yalnızca ziyaretçi çerez bildiriminde **"Kabul et"** seçerse yüklenir. "Yalnızca gerekli" seçilirse hiçbir ölçüm yapılmaz. IP anonimleştirme açıktır.
 - **Search Console:** "Alan adı" türünde bir mülkünüz varsa (DNS ile doğrulandıysa) `googleSiteVerification` alanını boş bırakabilirsiniz.
 
 Ayrıntılı rakip analizi ve yerel SEO planı için bkz. **`docs/SEO-STRATEJISI.md`**.

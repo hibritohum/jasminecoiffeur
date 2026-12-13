@@ -65,7 +65,7 @@ export default async function LangLayout({ children, params }: { children: React
         <FloatingWhatsApp label={t.wa.float} message={t.wa.book} />
         <CookieConsent lang={l} t={t.cookie} />
         <Reveal />
-        <Analytics id={(site.ga4MeasurementId || "").trim()} />
+        <Analytics gtmId={(site.gtmContainerId || "").trim()} gaId={(site.ga4MeasurementId || "").trim()} />
         <JsonLd data={salonSchema(l)} />
       </body>
     </html>
