@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
-import { absUrl, BASE_PATH, site } from "@/lib/site";
+import { absUrl, asset, BASE_PATH, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Jasmine Coiffeur | Kemer Kadın Kuaförü ve Güzellik Merkezi",
   description: "Kemer Merkez'de 20 yılı aşkın deneyimle kadın kuaförü ve güzellik merkezi. Türkçe, English, Русский, Deutsch.",
   robots: { index: true, follow: true },
+  icons: {
+    icon: [{ url: asset("/favicon.ico"), sizes: "48x48" }, { url: asset("/icon-96.png"), type: "image/png", sizes: "96x96" }],
+    apple: { url: asset("/apple-touch-icon.png"), sizes: "180x180" },
+  },
   verification: {
     google: site.googleSiteVerification || undefined,
     yandex: site.yandexVerification || undefined,
