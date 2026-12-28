@@ -1,13 +1,19 @@
+import manifest from "@/generated/images.json";
 import Picture from "./Picture";
 import { CategoryIcon } from "./Icons";
 
-/** Hizmet fotoğrafı; fotoğraf yüklenmemişse zarif bir çizim gösterir (gerçek çalışma gibi sunulmaz). */
+const m = manifest as Record<string, unknown>;
+
+/** Hizmet görseli. Öncelik: işletmenin kendi fotoğrafı (image) → hizmet görseli (stockKey, content/stock-images.json)
+ *  → zarif çizim. Galeri ve öncesi/sonrası bölümleri bu bileşeni kullanmaz. */
 export default function ServiceVisual({
-  image, icon, alt, label, className = "", sizes,
-}: { image?: string; icon: string; alt: string; label: string; className?: string; sizes?: string }) {
-  if (image) {
+  image, stockKey, icon, alt, label, className = "", sizes,
+}: { image?: string; stockKey?: string; icon: string; alt: string; label: string; className?: string; sizes?: string }) {
+  const stock = stockKey ? `/images/stock/${stockKey}.jpg` : "";
+  const src = image || (stock && m[stock] ? stock : "");
+  if (src) {
     return (
-      <Picture src={image} alt={alt} sizes={sizes} className={`block overflow-hidden ${className}`}
+      <Picture src={src} alt={alt} sizes={sizes} className={`block overflow-hidden bg-beige ${className}`}
         imgClassName="h-full w-full object-cover transition-transform duration-[1200ms] group-hover:scale-105" />
     );
   }

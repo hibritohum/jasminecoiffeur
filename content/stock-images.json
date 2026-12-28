@@ -1,0 +1,68 @@
+{
+  "_bilgi": "Hizmet görselleri (Unsplash lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil). Site derlenirken indirilir ve public/images/stock/ altına kaydedilir. Bir hizmete kendi fotoğrafınızı eklerseniz (services.json 'image' alanı) o fotoğraf bunun yerine kullanılır. Galeri ve öncesi/sonrası bölümünde bu görseller KULLANILMAZ; oraya yalnızca gerçek salon çalışmaları eklenir.",
+  "images": {
+    "hair-cut-design": {
+      "url": "https://images.unsplash.com/photo-1700760934268-8aa0ef52ce0a?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "hair-coloring": {
+      "url": "https://images.unsplash.com/photo-1712213396688-c6f2d536671f?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "balayage": {
+      "url": "https://images.unsplash.com/photo-1785456283212-338f5bc44d50?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "ombre": {
+      "url": "https://images.unsplash.com/photo-1617311454806-1b8b2b8af811?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "highlights": {
+      "url": "https://images.unsplash.com/photo-1554519934-e32b1629d9ee?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "hair-care-repair": {
+      "url": "https://images.unsplash.com/photo-1737085726745-0e408ab9fc8c?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "keratin": {
+      "url": "https://images.unsplash.com/photo-1758315949140-1972ace0644e?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "hair-botox": {
+      "url": "https://images.unsplash.com/photo-1560264641-1b5191cc63e2?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "styling-special": {
+      "url": "https://images.unsplash.com/photo-1701976333339-1d41dad8138b?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "brows-lashes": {
+      "url": "https://images.unsplash.com/photo-1589710751893-f9a6770ad71b?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "brow-design": {
+      "url": "https://images.unsplash.com/photo-1592999177797-0f96d5617ed3?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "lash-lift": {
+      "url": "https://images.unsplash.com/photo-1516220362602-dba5272034e7?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "skin-care": {
+      "url": "https://images.unsplash.com/photo-1731514771613-991a02407132?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "hands-feet": {
+      "url": "https://images.unsplash.com/photo-1632345031435-8727f6897d53?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "manicure": {
+      "url": "https://images.unsplash.com/photo-1690749138086-7422f71dc159?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "acrylic-nails": {
+      "url": "https://images.unsplash.com/photo-1612887390768-fb02affea7a6?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "pedicure": {
+      "url": "https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "makeup": {
+      "url": "https://images.unsplash.com/photo-1709477542149-f4e0e21d590b?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "waxing": {
+      "url": "https://images.unsplash.com/photo-1620733723572-11c53f73a416?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "bridal-packages": {
+      "url": "https://images.unsplash.com/photo-1629326017926-9cad9c909196?w=1800&q=82&fm=jpg&fit=max"
+    },
+    "bridal-hair": {
+      "url": "https://images.unsplash.com/photo-1549236177-f9b0031756eb?w=1800&q=82&fm=jpg&fit=max"
+    }
+  }
+}

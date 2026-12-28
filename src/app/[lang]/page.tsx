@@ -144,7 +144,7 @@ export default async function HomePage({ params }: LangParams) {
             {featured.map((c) => (
               <li key={c.slug} className="reveal">
                 <Link href={`/${lang}/services/${c.slug}/`} className="group block h-full border border-mink/15 bg-white/60 transition-shadow duration-500 hover:shadow-[0_20px_50px_-20px_rgba(21,18,15,.25)]">
-                  <ServiceVisual image={c.image} icon={c.icon} alt={pick(c.name, lang)} label={t.services.photoSoon} className="aspect-[4/3]"
+                  <ServiceVisual image={c.image} stockKey={c.slug} icon={c.icon} alt={pick(c.name, lang)} label={t.services.photoSoon} className="aspect-[4/3]"
                     sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" />
                   <div className="p-7">
                     <h3 className="font-serif text-2xl text-ink">{pick(c.name, lang)}</h3>
@@ -209,7 +209,7 @@ export default async function HomePage({ params }: LangParams) {
       {/* 6 · KERATİN VE SAÇ BOTOKSU */}
       <section className="section">
         <div className="container-site grid items-center gap-14 lg:grid-cols-2">
-          <ServiceVisual image={care.image} icon={care.icon} alt={h.keratinTitle} label={t.services.photoSoon} className="reveal aspect-[5/4]" sizes="(min-width:1024px) 50vw, 100vw" />
+          <ServiceVisual image={care.image} stockKey="keratin" icon={care.icon} alt={h.keratinTitle} label={t.services.photoSoon} className="reveal aspect-[5/4]" sizes="(min-width:1024px) 50vw, 100vw" />
           <div>
             <SectionHeading eyebrow={pick(care.name, lang)} title={h.keratinTitle} align="left" />
             <p className="reveal text-[15px] leading-[1.9] text-ink-soft">{h.keratinText}</p>
@@ -225,7 +225,7 @@ export default async function HomePage({ params }: LangParams) {
       <section className="section bg-champagne-light/60">
         <div className="container-site grid items-center gap-14 lg:grid-cols-2">
           <div className="lg:order-2">
-            <ServiceVisual image={bridal.image} icon={bridal.icon} alt={h.bridalTitle} label={t.services.photoSoon} className="reveal aspect-[5/4]" sizes="(min-width:1024px) 50vw, 100vw" />
+            <ServiceVisual image={bridal.image} stockKey={bridal.slug} icon={bridal.icon} alt={h.bridalTitle} label={t.services.photoSoon} className="reveal aspect-[5/4]" sizes="(min-width:1024px) 50vw, 100vw" />
           </div>
           <div className="lg:order-1">
             <SectionHeading eyebrow={pick(bridal.name, lang)} title={h.bridalTitle} align="left" />

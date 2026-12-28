@@ -86,7 +86,7 @@ export default async function FocusPage({ params }: P) {
             )}
           </article>
           <aside className="space-y-8">
-            <ServiceVisual image={c.image} icon={f.icon} alt={pick(f.alt, lang)} label={t.services.photoSoon} className="aspect-[4/3]" sizes="(min-width:1024px) 40vw, 100vw" />
+            <ServiceVisual image={c.image} stockKey={f.slug} icon={f.icon} alt={pick(f.alt, lang)} label={t.services.photoSoon} className="aspect-[4/3]" sizes="(min-width:1024px) 40vw, 100vw" />
             <div className="bg-ink p-8 text-cream">
               <h2 className="font-serif text-2xl">{t.services.whyTitle}</h2>
               <ul className="mt-5 space-y-3 text-[14px] text-cream/80">

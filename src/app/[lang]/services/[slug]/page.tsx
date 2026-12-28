@@ -67,7 +67,7 @@ export default async function ServiceCategoryPage({ params }: P) {
               <p className="mt-3 text-[14px] leading-relaxed text-ink-soft">{pick(c.info, lang)}</p>
             </aside>
           </div>
-          <ServiceVisual image={c.image} icon={c.icon} alt={seo ? pick(seo.alt, lang) : name} label={t.services.photoSoon} className="reveal aspect-[4/3] lg:aspect-auto lg:min-h-[420px]" sizes="(min-width:1024px) 45vw, 100vw" />
+          <ServiceVisual image={c.image} stockKey={c.slug} icon={c.icon} alt={c.image && seo ? pick(seo.alt, lang) : name} label={t.services.photoSoon} className="reveal aspect-[4/3] lg:aspect-auto lg:min-h-[420px]" sizes="(min-width:1024px) 45vw, 100vw" />
         </div>
       </section>
 
