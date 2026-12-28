@@ -133,7 +133,7 @@ export default function AppointmentForm({ lang, t, cats, idPrefix = "f" }: {
         <Err k="phone" />
       </div>
       <div>
-        <label htmlFor={id("email")} className={label}>{t.email} <span className="normal-case tracking-normal text-mink">({t.optional})</span></label>
+        <label htmlFor={id("email")} className={label}>{t.email} <span className="normal-case tracking-normal text-mink-dark">({t.optional})</span></label>
         <input id={id("email")} name="email" type="email" autoComplete="email" maxLength={100} className={field} {...aria("email")} />
         <Err k="email" />
       </div>
@@ -189,7 +189,7 @@ export default function AppointmentForm({ lang, t, cats, idPrefix = "f" }: {
           className="inline-flex items-center justify-center gap-2.5 bg-ink px-8 py-4 text-[11px] font-semibold uppercase tracking-[0.22em] text-cream transition-colors hover:bg-gold hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold">
           <WhatsAppIcon className="h-4 w-4" /> {t.submit}
         </button>
-        <p className="text-[12px] text-mink">{t.notConfirmed}</p>
+        <p className="text-[12px] text-mink-dark">{t.notConfirmed}</p>
       </div>
     </form>
   );

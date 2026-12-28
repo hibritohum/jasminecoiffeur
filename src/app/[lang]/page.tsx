@@ -9,6 +9,7 @@ import { galleryView } from "@/lib/gallery";
 import { asset, site, telHref } from "@/lib/site";
 import { waLink } from "@/lib/whatsapp";
 import Picture from "@/components/Picture";
+import Logo from "@/components/Logo";
 import SectionHeading from "@/components/SectionHeading";
 import ServiceVisual from "@/components/ServiceVisual";
 import { ButtonLink } from "@/components/Button";
@@ -99,7 +100,7 @@ export default async function HomePage({ params }: LangParams) {
           <div className="reveal relative mx-auto w-full max-w-md">
             <div className="absolute -inset-4 border border-gold/50" aria-hidden />
             <div className="relative flex aspect-[4/5] items-center justify-center bg-ink p-10">
-              <img src={asset("/images/brand/logo.png")} alt="Jasmine Coiffeur – Yasemin BEYAZ" width={1536} height={1024} loading="lazy" className="w-full" />
+              <Logo alt="Jasmine Coiffeur – Yasemin BEYAZ" sizes="(min-width:1024px) 360px, 280px" className="w-full" />
             </div>
           </div>
           <div>

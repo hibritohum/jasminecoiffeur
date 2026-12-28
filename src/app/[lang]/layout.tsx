@@ -59,7 +59,7 @@ export default async function LangLayout({ children, params }: { children: React
   return (
     <html lang={l}>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js');try{if(localStorage.getItem('jc-consent'))document.documentElement.classList.add('jc-consented')}catch(e){}" }} />
       </head>
       <body>
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-cream focus:px-4 focus:py-3 focus:text-sm">

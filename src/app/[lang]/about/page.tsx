@@ -3,6 +3,7 @@ import { langParams, resolveLang, type LangParams } from "@/lib/page";
 import { breadcrumbSchema, pageMeta } from "@/lib/seo";
 import { absUrl, asset, site } from "@/lib/site";
 import PageHero from "@/components/PageHero";
+import Logo from "@/components/Logo";
 import SectionHeading from "@/components/SectionHeading";
 import { ButtonLink } from "@/components/Button";
 import JsonLd from "@/components/JsonLd";
@@ -26,7 +27,7 @@ export default async function AboutPage({ params }: LangParams) {
           <div className="reveal relative mx-auto w-full max-w-md">
             <div className="absolute -inset-4 border border-gold/50" aria-hidden />
             <div className="relative flex aspect-[4/5] flex-col items-center justify-center gap-6 bg-ink p-10 text-center">
-              <img src={asset("/images/brand/logo.png")} alt="Jasmine Coiffeur logo" width={1536} height={1024} loading="lazy" className="w-full" />
+              <Logo alt="Jasmine Coiffeur logo" sizes="(min-width:1024px) 360px, 280px" className="w-full" />
               <p className="text-[11px] uppercase tracking-luxe text-cream/60">{a.ownerLabel} · {site.owner}</p>
             </div>
           </div>

@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { locales, localeNames, localeShort, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
-import { asset } from "@/lib/site";
+import Logo from "./Logo";
 import { CloseIcon, MenuIcon } from "./Icons";
 
 export default function Header({ lang, nav }: { lang: Locale; nav: Dictionary["nav"] }) {
@@ -45,8 +45,7 @@ export default function Header({ lang, nav }: { lang: Locale; nav: Dictionary["n
     <header className={`sticky top-0 z-50 bg-ink/95 text-cream backdrop-blur transition-shadow duration-500 ${scrolled ? "shadow-[0_8px_30px_rgba(0,0,0,.25)]" : ""}`}>
       <div className="mx-auto flex max-w-site items-center justify-between gap-6 px-5 sm:px-8">
         <Link href={`/${lang}/`} className={`flex shrink-0 items-center transition-all duration-500 ${scrolled ? "py-2" : "py-3"}`} aria-label="Jasmine Coiffeur – Hair Design & Beauty Center">
-          <img src={asset("/images/brand/logo.png")} alt="Jasmine Coiffeur logo" width={1536} height={1024}
-            className={`w-auto transition-all duration-500 ${scrolled ? "h-12" : "h-14 sm:h-16"}`} />
+          <Logo alt="Jasmine Coiffeur logo" priority sizes="(min-width:640px) 144px, 120px" className={`w-auto transition-all duration-500 ${scrolled ? "h-12" : "h-14 sm:h-16"}`} />
         </Link>
 
         <nav aria-label="Ana menü" className="hidden lg:block">

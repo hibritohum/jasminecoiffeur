@@ -39,7 +39,7 @@ export function salonSchema(lang: Locale) {
     slogan: "Jasmine Coiffeur'da Her Dokunuş, Sizi Hayal Ettiğiniz Güzelliğe Bir Adım Daha Yaklaştırır.",
     description: "Hair Design & Beauty Center – Kemer, Antalya",
     url: absUrl(`/${lang}/`),
-    logo: absUrl("/images/brand/logo.png"),
+    logo: absUrl("/brand/logo-square-512.png"),
     image: [absUrl("/og-image.jpg")],
     telephone: site.phoneE164,
     founder: { "@type": "Person", name: "Yasemin Beyaz" },

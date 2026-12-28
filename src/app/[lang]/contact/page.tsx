@@ -5,6 +5,7 @@ import { categoryOptions } from "@/lib/content";
 import { absUrl, asset, site, telHref } from "@/lib/site";
 import { waLink } from "@/lib/whatsapp";
 import PageHero from "@/components/PageHero";
+import Logo from "@/components/Logo";
 import MapEmbed from "@/components/MapEmbed";
 import AppointmentForm from "@/components/AppointmentForm";
 import JsonLd from "@/components/JsonLd";
@@ -33,26 +34,26 @@ export default async function ContactPage({ params }: LangParams) {
         <div className="container-site grid gap-14 lg:grid-cols-[1fr_1.2fr]">
           <div>
             <div className="mb-10 flex justify-center bg-ink p-8 lg:justify-start">
-              <img src={asset("/images/brand/logo.png")} alt="Jasmine Coiffeur logo" width={1536} height={1024} loading="lazy" className="h-28 w-auto" />
+              <Logo alt="Jasmine Coiffeur logo" sizes="(min-width:1024px) 360px, 280px" className="h-28 w-auto" />
             </div>
-            <dl className="space-y-7">
+            <ul className="space-y-7">
               {rows.map(({ Icon, label, value, href, cta }) => (
-                <div key={label} className="flex gap-5">
+                <li key={label} className="flex gap-5">
                   <Icon className="mt-1 h-6 w-6 shrink-0 text-gold-dark" />
                   <div>
-                    <dt className="text-[11px] font-semibold uppercase tracking-[0.2em] text-mink">{label}</dt>
-                    <dd className="mt-1 text-[16px] text-ink">{value}</dd>
+                    <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-mink-dark">{label}</p>
+                    <p className="mt-1 text-[16px] text-ink">{value}</p>
                     {href && (
-                      <dd className="mt-1">
+                      <p className="mt-1">
                         <a href={href} {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                           className="text-[12px] uppercase tracking-[0.16em] text-gold-dark underline-offset-4 hover:underline">{cta}</a>
-                      </dd>
+                      </p>
                     )}
                   </div>
-                </div>
+                </li>
               ))}
-            </dl>
-            <h2 className="mt-12 text-[11px] font-semibold uppercase tracking-[0.2em] text-mink">{c.social}</h2>
+            </ul>
+            <h2 className="mt-12 text-[11px] font-semibold uppercase tracking-[0.2em] text-mink-dark">{c.social}</h2>
             <div className="mt-4 flex gap-3">
               {[[site.social.instagram, "Instagram", InstagramIcon], [site.social.facebook, "Facebook", FacebookIcon], [site.social.youtube, "YouTube", YouTubeIcon]].map(([href, label, I]) => {
                 const Icon = I as typeof InstagramIcon;

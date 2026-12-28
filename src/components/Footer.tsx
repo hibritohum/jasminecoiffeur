@@ -6,6 +6,7 @@ import { asset, site, telHref } from "@/lib/site";
 import { waLink } from "@/lib/whatsapp";
 import { neighborhoods } from "@/data/neighborhoods";
 import { CookiePrefsButton } from "./CookieConsent";
+import Logo from "./Logo";
 import { ClockIcon, FacebookIcon, InstagramIcon, PhoneIcon, PinIcon, WhatsAppIcon, YouTubeIcon } from "./Icons";
 
 export default function Footer({ lang, t }: { lang: Locale; t: Dictionary }) {
@@ -19,7 +20,7 @@ export default function Footer({ lang, t }: { lang: Locale; t: Dictionary }) {
     <footer className="bg-ink text-cream/80">
       <div className="mx-auto grid max-w-site gap-12 px-5 py-16 sm:px-8 md:grid-cols-2 lg:grid-cols-4">
         <div>
-          <img src={asset("/images/brand/logo.png")} alt="Jasmine Coiffeur" width={1536} height={1024} loading="lazy" className="h-24 w-auto" />
+          <Logo alt="Jasmine Coiffeur" sizes="120px" className="h-24 w-auto" />
           <p className="mt-5 text-[13px] leading-relaxed text-cream/65">{t.footer.about}</p>
         </div>
         <nav aria-label={t.footer.quick}>
@@ -56,7 +57,7 @@ export default function Footer({ lang, t }: { lang: Locale; t: Dictionary }) {
               );
             })}
           </div>
-          <p className="mt-8 text-[11px] uppercase tracking-[0.18em] text-cream/45">{t.footer.areas}</p>
+          <p className="mt-8 text-[11px] uppercase tracking-[0.18em] text-cream/70">{t.footer.areas}</p>
           <p className="mt-3 text-[12px] leading-relaxed">
             {neighborhoods.map((n, i) => (
               <span key={n.slug}>
@@ -68,7 +69,7 @@ export default function Footer({ lang, t }: { lang: Locale; t: Dictionary }) {
         </div>
       </div>
       <div className="border-t border-cream/10">
-        <div className="mx-auto flex max-w-site flex-col gap-3 px-5 py-6 text-[11px] text-cream/50 sm:flex-row sm:items-center sm:justify-between sm:px-8">
+        <div className="mx-auto flex max-w-site flex-col gap-3 px-5 py-6 text-[11px] text-cream/70 sm:flex-row sm:items-center sm:justify-between sm:px-8">
           <p>© {year} Jasmine Coiffeur · Yasemin BEYAZ. {t.footer.rights}</p>
           <div className="flex flex-wrap gap-x-5 gap-y-2">
             <Link href={`/${lang}/privacy/`} className="text-cream/60 hover:text-gold-light">{t.footer.legal}</Link>
