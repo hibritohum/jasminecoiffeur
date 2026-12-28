@@ -100,9 +100,11 @@ content:
       - { name: _bilgi, type: text, hidden: true }
       - name: categories
         label: "Hizmet kategorileri"
-        description: "Kategori fotoğrafını değiştirmek için ilgili kategoriyi açın. Fotoğraf eklemezseniz sitedeki mevcut görsel kalır."
+        description: "Kategori fotoğrafını değiştirmek için ilgili kategoriyi açın. Fotoğraf eklemezseniz sitedeki mevcut görsel kalır. Kategoriler silinemez ve eklenemez."
         type: object
         list:
+          min: 10
+          max: 10
           collapsible:
             collapsed: true
             summary: "{fields.name.tr}"
@@ -115,7 +117,8 @@ content:
           - { name: description, label: "Ayrıntılı açıklama", component: longTextTr }
           - { name: info, label: "Uygulama bilgisi", component: longTextTr }
           - name: items
-            label: "Uygulamalar"
+            label: "Uygulamalar (değiştirilemez; fiyatlar için Fiyatlar bölümünü kullanın)"
+            readonly: true
             type: object
             list:
               collapsible:
@@ -138,6 +141,8 @@ content:
         description: "Fiyatı ör. “1.500 ₺” veya “1.500 ₺'den başlayan” diye yazın. Boş bırakılırsa sitede “Fiyat sor” düğmesi görünür."
         type: object
         list:
+          min: 138
+          max: 138
           collapsible:
             collapsed: true
             summary: "{fields.service}  →  {fields.price}"
@@ -194,7 +199,7 @@ content:
     path: content/site.json
     format: json
     fields:
-      - { name: heroImage, label: "Ana sayfadaki büyük fotoğraf", type: image, description: "Yatay ve geniş bir fotoğraf seçin; yazılar fotoğrafın sol tarafına gelir. Telefon, adres, saatler ve sosyal medya bilgileri güvenlik için yalnızca yönetici tarafından değiştirilebilir." }
+      - { name: heroImage, label: "Ana sayfadaki büyük fotoğraf", type: image, description: "Şu anki fotoğraf korunan klasörde olduğu için burada önizlenmez. Değiştirmek için yeni fotoğraf yükleyin: yatay ve geniş olsun; yazılar sol tarafa gelir. Telefon, adres, saatler ve sosyal medya bilgileri güvenlik için yalnızca yönetici tarafından değiştirilebilir." }
       # Aşağıdakiler gizli ve kilitli: değerleri korunur, panelden değiştirilemez
       - { name: _bilgi, type: text, hidden: true }
       - { name: phoneDisplay, type: string, hidden: true }
