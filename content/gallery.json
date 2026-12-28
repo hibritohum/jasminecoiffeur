@@ -1,4 +1,89 @@
 {
   "_bilgi": "Fotoğrafı public/images/gallery/ klasörüne yükleyin, sonra buraya bir kayıt ekleyin. category değerleri: haircut, coloring, balayage, ombre, highlights, keratin, botox, bridal, makeup, skincare, nails, salon. type: 'photo' veya before/after için 'before-after' (before ve after alanlarını doldurun).",
-  "items": []
+  "items": [
+    {
+      "type": "photo",
+      "src": "/images/gallery/salon-vitrin.jpg",
+      "category": "salon",
+      "alt": {
+        "tr": "Jasmine Coiffeur salon girişi ve tabelası, Atatürk Caddesi, Kemer",
+        "en": "Jasmine Coiffeur salon entrance and sign, Atatürk Street, Kemer",
+        "ru": "Вход и вывеска салона Jasmine Coiffeur, улица Ататюрка, Кемер",
+        "de": "Eingang und Schild des Salons Jasmine Coiffeur, Atatürk-Straße, Kemer"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/salon-sac-tasarim-alani.jpg",
+      "category": "salon",
+      "alt": {
+        "tr": "Kemer'deki Jasmine Coiffeur salonunda aynalı saç tasarım istasyonları",
+        "en": "Mirrored hair styling stations at Jasmine Coiffeur in Kemer",
+        "ru": "Рабочие места с зеркалами в салоне Jasmine Coiffeur в Кемере",
+        "de": "Frisierplätze mit Spiegeln im Salon Jasmine Coiffeur in Kemer"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/salon-koltuklar.jpg",
+      "category": "salon",
+      "alt": {
+        "tr": "Jasmine Coiffeur salonunda kuaför koltukları",
+        "en": "Styling chairs at Jasmine Coiffeur salon",
+        "ru": "Парикмахерские кресла в салоне Jasmine Coiffeur",
+        "de": "Friseurstühle im Salon Jasmine Coiffeur"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/salon-resepsiyon.jpg",
+      "category": "salon",
+      "alt": {
+        "tr": "Jasmine Coiffeur salonunun resepsiyonu ve bakım ürünleri rafı",
+        "en": "Reception desk and hair care products at Jasmine Coiffeur",
+        "ru": "Ресепшн и средства по уходу в салоне Jasmine Coiffeur",
+        "de": "Empfang und Pflegeprodukte im Salon Jasmine Coiffeur"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/salon-kaynak-sac.jpg",
+      "category": "salon",
+      "alt": {
+        "tr": "Jasmine Coiffeur salonunda kaynak saç renk seçenekleri",
+        "en": "Hair extension colour options at Jasmine Coiffeur",
+        "ru": "Варианты цвета волос для наращивания в салоне Jasmine Coiffeur",
+        "de": "Farbauswahl für Haarverlängerungen im Salon Jasmine Coiffeur"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/salon-bekleme-alani.jpg",
+      "category": "salon",
+      "alt": {
+        "tr": "Jasmine Coiffeur salonunun bekleme ve ikram alanı",
+        "en": "Waiting and refreshment area at Jasmine Coiffeur",
+        "ru": "Зона ожидания в салоне Jasmine Coiffeur",
+        "de": "Wartebereich im Salon Jasmine Coiffeur"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/salon-bakim-alani.jpg",
+      "category": "salon",
+      "alt": {
+        "tr": "Jasmine Coiffeur salonunda ışık alan bakım bölümü",
+        "en": "Bright treatment area at Jasmine Coiffeur",
+        "ru": "Светлая зона ухода в салоне Jasmine Coiffeur",
+        "de": "Heller Behandlungsbereich im Salon Jasmine Coiffeur"
+      },
+      "sample": false
+    }
+  ]
 }
