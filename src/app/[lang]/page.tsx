@@ -6,7 +6,7 @@ import { langParams, resolveLang, type LangParams } from "@/lib/page";
 import { pageMeta } from "@/lib/seo";
 import { activeCampaigns, categories, getCategory, testimonials } from "@/lib/content";
 import { galleryView } from "@/lib/gallery";
-import { asset, site, telHref } from "@/lib/site";
+import { absUrl, asset, site, telHref } from "@/lib/site";
 import { waLink } from "@/lib/whatsapp";
 import Picture from "@/components/Picture";
 import Logo from "@/components/Logo";
@@ -16,6 +16,7 @@ import { ButtonLink } from "@/components/Button";
 import MapEmbed from "@/components/MapEmbed";
 import Gallery from "@/components/Gallery";
 import Testimonials from "@/components/Testimonials";
+import SalonVideo from "@/components/SalonVideo";
 import { homeSeo } from "@/data/home-seo";
 import { focusServices } from "@/data/focus-services";
 import JsonLd from "@/components/JsonLd";
@@ -113,6 +114,37 @@ export default async function HomePage({ params }: LangParams) {
             </div>
           </div>
         </div>
+      </section>
+
+      {/* 2b · SALON TURU (gerçek salon videosu) */}
+      <section className="section bg-cream-deep" aria-label={h.tourTitle}>
+        <div className="container-site grid items-center gap-12 lg:grid-cols-[minmax(0,380px)_1fr] lg:gap-20">
+          <div className="reveal mx-auto w-full max-w-[300px] lg:max-w-none">
+            <SalonVideo
+              src={asset("/video/salon-turu.mp4")}
+              poster={asset("/images/salon/video-kapak.jpg")}
+              label={h.tourVideoLabel}
+              playLabel={h.tourPlay}
+              pauseLabel={h.tourPause}
+            />
+          </div>
+          <div>
+            <SectionHeading eyebrow={h.tourEyebrow} title={h.tourTitle} align="left" />
+            <p className="reveal max-w-xl text-[15px] leading-[1.9] text-ink-soft">{h.tourText}</p>
+            <div className="reveal mt-8">
+              <Link href={`/${lang}/gallery/`} className="group inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-ink">
+                {h.tourCta} <ArrowIcon className="h-4 w-4 text-gold transition-transform group-hover:translate-x-1" />
+              </Link>
+            </div>
+          </div>
+        </div>
+        <JsonLd data={{
+          "@context": "https://schema.org", "@type": "VideoObject",
+          name: h.tourTitle, description: h.tourText,
+          thumbnailUrl: absUrl("/images/salon/video-kapak.jpg"),
+          contentUrl: absUrl("/video/salon-turu.mp4"),
+          uploadDate: "2026-12-29", duration: "PT43S",
+        }} />
       </section>
 
       {/* 3 · 20 YILI AŞKIN DENEYİM */}
