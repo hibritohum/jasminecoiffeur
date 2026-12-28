@@ -50,7 +50,7 @@ content:
       - { name: _bilgi, type: text, hidden: true }
       - name: items
         label: "Galeri fotoğrafları"
-        description: "Yeni fotoğraf için aşağıdaki “+” düğmesine basın. Yalnızca salonun gerçek çalışmalarını ekleyin."
+        description: "Yeni fotoğraf için “+ Add item” düğmesine basın, fotoğrafı yükleyip kategoriyi seçin, sonra sağ üstteki “Save” düğmesine basın. Yalnızca salonun gerçek çalışmalarını ekleyin."
         type: object
         list:
           collapsible:
