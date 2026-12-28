@@ -3,9 +3,10 @@
 # Kaydedilen her değişiklik birkaç dakika içinde siteye otomatik yansır.
 # Teknik alanlar "hidden: true" ile gizlidir; değerleri korunur ve kayıtta silinmez.
 
+# Medya yalnızca "uploads" klasörünü gösterir: logo ve site görselleri panelden silinemez.
 media:
-  input: public/images
-  output: /images
+  input: public/images/uploads
+  output: /images/uploads
 
 components:
   # Dört dilli metin: panelde yalnızca Türkçe görünür, diğer diller korunur
@@ -109,7 +110,7 @@ content:
           - { name: slug, type: string, hidden: true }
           - { name: icon, type: string, hidden: true }
           - { name: image, label: "Kategori fotoğrafı", type: image }
-          - { name: name, label: "Kategori adı", component: textTr }
+          - { name: name, label: "Kategori adı (değiştirilemez)", component: textTr, readonly: true }
           - { name: summary, label: "Kısa açıklama", component: longTextTr }
           - { name: description, label: "Ayrıntılı açıklama", component: longTextTr }
           - { name: info, label: "Uygulama bilgisi", component: longTextTr }
@@ -122,7 +123,7 @@ content:
                 summary: "{fields.name.tr}"
             fields:
               - { name: id, type: string, hidden: true }
-              - { name: name, label: "Uygulama adı", component: textTr }
+              - { name: name, label: "Uygulama adı (değiştirilemez)", component: textTr, readonly: true }
 
   # 3) FİYATLAR -------------------------------------------------------------
   - name: prices
@@ -186,43 +187,43 @@ content:
           - { name: source, label: "Kaynak (ör. Google)", type: string }
           - { name: date, label: "Tarih (ör. 2026-12)", type: string }
 
-  # 6) İŞLETME BİLGİLERİ ----------------------------------------------------
+  # 6) ANA SAYFA FOTOĞRAFI (iletişim bilgileri panelden değiştirilemez) ------
   - name: site
-    label: "🏠 İşletme Bilgileri"
+    label: "🖼️ Ana Sayfa Fotoğrafı"
     type: file
     path: content/site.json
     format: json
     fields:
+      - { name: heroImage, label: "Ana sayfadaki büyük fotoğraf", type: image, description: "Yatay ve geniş bir fotoğraf seçin; yazılar fotoğrafın sol tarafına gelir. Telefon, adres, saatler ve sosyal medya bilgileri güvenlik için yalnızca yönetici tarafından değiştirilebilir." }
+      # Aşağıdakiler gizli ve kilitli: değerleri korunur, panelden değiştirilemez
       - { name: _bilgi, type: text, hidden: true }
-      - { name: heroImage, label: "Ana sayfa büyük fotoğrafı", type: image, description: "Yatay ve geniş bir fotoğraf seçin." }
-      - { name: phoneDisplay, label: "Sitede görünen telefon", type: string, description: "Telefon veya WhatsApp numarası değişirse yöneticiye bildirin; arama ve WhatsApp bağlantıları da güncellenmeli." }
-      - { name: email, label: "E-posta (isteğe bağlı)", type: string }
+      - { name: phoneDisplay, type: string, hidden: true }
+      - { name: email, type: string, hidden: true }
       - name: address
-        label: "Adres"
         type: object
+        hidden: true
         fields:
-          - { name: full, label: "Sitede görünen tam adres", type: string }
-          - { name: street, type: string, hidden: true }
-          - { name: postalCode, type: string, hidden: true }
-          - { name: city, type: string, hidden: true }
-          - { name: region, type: string, hidden: true }
-          - { name: country, type: string, hidden: true }
+          - { name: full, type: string }
+          - { name: street, type: string }
+          - { name: postalCode, type: string }
+          - { name: city, type: string }
+          - { name: region, type: string }
+          - { name: country, type: string }
       - name: hours
-        label: "Çalışma saatleri (her gün)"
         type: object
+        hidden: true
         fields:
-          - { name: open, label: "Açılış (ör. 09:00)", type: string }
-          - { name: close, label: "Kapanış (ör. 21:00)", type: string }
-          - { name: everyDay, type: boolean, hidden: true }
+          - { name: open, type: string }
+          - { name: close, type: string }
+          - { name: everyDay, type: boolean }
       - name: social
-        label: "Sosyal medya bağlantıları"
         type: object
+        hidden: true
         fields:
-          - { name: instagram, label: Instagram, type: string }
-          - { name: youtube, label: YouTube, type: string }
-          - { name: facebook, label: Facebook, type: string }
-      - { name: googleReviewsUrl, label: "Google yorumları bağlantısı", type: string }
-      # Teknik alanlar (gizli, değerleri korunur)
+          - { name: instagram, type: string }
+          - { name: youtube, type: string }
+          - { name: facebook, type: string }
+      - { name: googleReviewsUrl, type: string, hidden: true }
       - { name: siteUrl, type: string, hidden: true }
       - { name: customDomain, type: string, hidden: true }
       - { name: brand, type: string, hidden: true }
