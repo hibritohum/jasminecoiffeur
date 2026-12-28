@@ -251,3 +251,7 @@ content:
       - { name: googleSiteVerification, type: string, hidden: true }
       - { name: yandexVerification, type: string, hidden: true }
       - { name: bingVerification, type: string, hidden: true }
+
+# Panel ayar (yapılandırma) düzenleyicisi kapalı: bu dosya yalnızca GitHub'dan değiştirilir.
+settings:
+  config: false
