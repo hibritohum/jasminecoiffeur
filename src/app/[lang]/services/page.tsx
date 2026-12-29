@@ -35,7 +35,7 @@ export default async function ServicesPage({ params }: LangParams) {
                   </div>
                   <h2 className="mt-6 font-serif text-3xl text-ink transition-colors group-hover:text-gold-dark">{pick(c.name, lang)}</h2>
                   <p className="mt-3 text-[14px] leading-relaxed text-mink-dark">{pick(c.summary, lang)}</p>
-                  <p className="mt-3 text-[12px] text-mink">{c.items.slice(0, 5).map((it) => pick(it.name, lang)).join(" · ")}{c.items.length > 5 ? " …" : ""}</p>
+                  <p className="mt-3 text-[12px] text-mink-dark">{c.items.slice(0, 5).map((it) => pick(it.name, lang)).join(" · ")}{c.items.length > 5 ? " …" : ""}</p>
                   <span className="mt-5 inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-gold-dark">
                     {t.services.explore} <ArrowIcon className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                   </span>

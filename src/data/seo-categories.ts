@@ -76,7 +76,7 @@ export const categorySeo: Record<string, CategorySeo> = {
       tr: "Kemer Brezilya Fönü, Kalıcı Fön ve Saç Kaynak | Jasmine Coiffeur",
       en: "Brazilian Blow-Dry, Styling & Extensions in Kemer | Jasmine Coiffeur",
       ru: "Бразильское выпрямление, укладки и наращивание в Кемере | Jasmine Coiffeur",
-      de: "Brazilian Blow-Dry, Styling & Extensions in Kemer | Jasmine Coiffeur",
+      de: "Brazilian Blow-Dry, Styling & Haarverlängerung in Kemer | Jasmine Coiffeur",
     },
     desc: {
       tr: "Kemer'de Brezilya fönü, kalıcı fön, su dalgası, maşa, davet saçları ve saç kaynak uygulamaları. Özel gününüz için WhatsApp'tan randevu alın.",

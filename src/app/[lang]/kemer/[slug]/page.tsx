@@ -57,7 +57,9 @@ export default async function AreaPage({ params }: P) {
             <p className="reveal">{t.local.tipsText}</p>
             <div className="reveal mt-8 flex flex-col gap-3 sm:flex-row">
               <ButtonLink href={waLink(t.wa.book)} variant="wa"><WhatsAppIcon className="h-4 w-4" />{t.services.bookCategory}</ButtonLink>
-              <ButtonLink href={site.directionsUrl} variant="outline">{t.contact.directions}</ButtonLink>
+              <ButtonLink href={isCentre ? site.directionsUrl : `${site.directionsUrl}&origin=${encodeURIComponent(`${n.name.tr}, Kemer, Antalya`)}`} variant="outline">
+                {isCentre ? t.contact.directions : `${t.contact.directions}: ${area} → Jasmine Coiffeur`}
+              </ButtonLink>
             </div>
           </div>
           <aside>
@@ -68,9 +70,12 @@ export default async function AreaPage({ params }: P) {
                 if (!c) return null;
                 return (
                   <li key={s}>
-                    <Link href={`/${lang}/services/${s}/`} className="group flex items-center justify-between py-4">
-                      <span className="font-serif text-xl text-ink group-hover:text-gold-dark">{pick(c.name, lang)}</span>
-                      <ArrowIcon className="h-4 w-4 text-gold" />
+                    <Link href={`/${lang}/services/${s}/`} className="group flex items-start justify-between gap-4 py-4">
+                      <span>
+                        <span className="block font-serif text-xl text-ink group-hover:text-gold-dark">{pick(c.name, lang)}</span>
+                        <span className="mt-1 block text-[13px] leading-relaxed text-mink-dark">{pick(c.summary, lang)}</span>
+                      </span>
+                      <ArrowIcon className="mt-1.5 h-4 w-4 shrink-0 text-gold" />
                     </Link>
                   </li>
                 );
@@ -82,7 +87,7 @@ export default async function AreaPage({ params }: P) {
       </section>
       <section className="pb-20">
         <div className="container-site">
-          <h2 className="text-center text-[11px] font-semibold uppercase tracking-luxe text-mink">{t.local.allAreas}</h2>
+          <h2 className="text-center text-[11px] font-semibold uppercase tracking-luxe text-mink-dark">{t.local.allAreas}</h2>
           <ul className="mx-auto mt-5 flex max-w-4xl flex-wrap justify-center gap-2">
             {neighborhoods.filter((x) => x.slug !== n.slug).map((x) => (
               <li key={x.slug}>

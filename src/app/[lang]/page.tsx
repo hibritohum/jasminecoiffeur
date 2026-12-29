@@ -228,7 +228,7 @@ export default async function HomePage({ params }: LangParams) {
                   <span className="font-serif text-lg text-gold">{String(i + 1).padStart(2, "0")}</span>
                   <span className="flex-1">
                     <span className="block font-serif text-2xl text-ink transition-colors group-hover:text-gold-dark">{p.name}</span>
-                    <span className="text-[11px] uppercase tracking-[0.18em] text-mink">{pick(p.cat.name, lang)}</span>
+                    <span className="text-[11px] uppercase tracking-[0.18em] text-mink-dark">{pick(p.cat.name, lang)}</span>
                   </span>
                   <ArrowIcon className="h-4 w-4 text-gold opacity-0 transition-opacity group-hover:opacity-100" />
                 </Link>
@@ -301,7 +301,7 @@ export default async function HomePage({ params }: LangParams) {
         <div className="container-site">
           <div className="reveal mx-auto max-w-4xl border border-gold/40 p-10 text-center sm:p-16">
             <SectionHeading title={h.pricesTitle} text={h.pricesText} />
-            <p className="mx-auto mt-2 max-w-2xl text-[13px] italic text-mink">{t.prices.disclaimer}</p>
+            <p className="mx-auto mt-2 max-w-2xl text-[13px] italic text-mink-dark">{t.prices.disclaimer}</p>
             <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
               <ButtonLink href={`/${lang}/prices/`} variant="dark">{h.pricesCta}</ButtonLink>
               <ButtonLink href={waLink(t.wa.askGeneral)} variant="outline"><WhatsAppIcon className="h-4 w-4" />{t.prices.ask}</ButtonLink>

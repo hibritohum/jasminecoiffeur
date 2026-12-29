@@ -1,5 +1,5 @@
 {
-  "_bilgi": "Fotoğrafı public/images/gallery/ klasörüne yükleyin, sonra buraya bir kayıt ekleyin. category değerleri: haircut, coloring, balayage, ombre, highlights, keratin, botox, bridal, makeup, skincare, nails, salon. type: 'photo' veya before/after için 'before-after' (before ve after alanlarını doldurun).",
+  "_bilgi": "Fotoğrafları panelden ekleyin. category değerleri (10 hizmet kategorisi + salon): hair-cut-design, hair-coloring, hair-care-repair, styling-special, brows-lashes, skin-care, hands-feet, makeup, waxing, bridal-packages, salon. type: 'photo' veya öncesi/sonrası için 'before-after' (before ve after alanlarını doldurun).",
   "items": [
     {
       "type": "photo",

@@ -13,8 +13,8 @@ export default {
         gold: { DEFAULT: "#B8924A", light: "#D8B977", dark: "#8C6B2F" },
       },
       fontFamily: {
-        serif: ['"Cormorant Garamond"', "Georgia", "serif"],
-        sans: ["Montserrat", "system-ui", "sans-serif"],
+        serif: ['"Cormorant Garamond"', '"Cormorant Fallback"', "Georgia", "serif"],
+        sans: ["Montserrat", '"Montserrat Fallback"', "system-ui", "sans-serif"],
       },
       letterSpacing: { luxe: "0.32em" },
       maxWidth: { site: "1240px" },

@@ -30,9 +30,16 @@ export const galleryItems = (galleryData as { items: GalleryItem[] }).items;
 export const testimonials = (testimonialsData as { testimonials: Testimonial[] }).testimonials;
 
 export const galleryCategories = [
-  "haircut", "coloring", "balayage", "ombre", "highlights", "keratin",
-  "botox", "bridal", "makeup", "skincare", "nails", "salon",
+  "hair-cut-design", "hair-coloring", "hair-care-repair", "styling-special", "brows-lashes",
+  "skin-care", "hands-feet", "makeup", "waxing", "bridal-packages", "salon",
 ] as const;
+
+/** Eski galeri kategori değerlerini yeni 10 hizmet kategorisine eşler */
+export const legacyGalleryCategory: Record<string, string> = {
+  haircut: "hair-cut-design", coloring: "hair-coloring", balayage: "hair-coloring", ombre: "hair-coloring",
+  highlights: "hair-coloring", keratin: "hair-care-repair", botox: "hair-care-repair", bridal: "bridal-packages",
+  skincare: "skin-care", nails: "hands-feet",
+};
 
 export function getCategory(slug: string) {
   return categories.find((c) => c.slug === slug);

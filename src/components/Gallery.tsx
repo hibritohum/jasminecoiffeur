@@ -20,8 +20,15 @@ export default function Gallery({ items, t, categories, instagram, showFilter = 
   const closeRef = useRef<HTMLButtonElement>(null);
   const lastFocus = useRef<HTMLElement | null>(null);
 
-  const visible = useMemo(() => (filter === "all" ? items : items.filter((i) => i.category === filter)), [items, filter]);
-  const counts = useMemo(() => Object.fromEntries(categories.map((c) => [c, items.filter((i) => i.category === c).length])), [items, categories]);
+  const visible = useMemo(() => (
+    filter === "all" ? items
+      : filter === "before-after" ? items.filter((i) => i.type === "before-after")
+        : items.filter((i) => i.category === filter)
+  ), [items, filter]);
+  const counts = useMemo(() => ({
+    ...Object.fromEntries(categories.map((c) => [c, items.filter((i) => i.category === c).length])),
+    "before-after": items.filter((i) => i.type === "before-after").length,
+  }) as Record<string, number>, [items, categories]);
 
   const open = (i: number) => { lastFocus.current = document.activeElement as HTMLElement; setIndex(i); };
   const close = useCallback(() => { setIndex(null); lastFocus.current?.focus(); }, []);
@@ -40,16 +47,17 @@ export default function Gallery({ items, t, categories, instagram, showFilter = 
     return () => { window.removeEventListener("keydown", onKey); document.body.style.overflow = ""; };
   }, [index, close, step]);
 
-  const label = (c: string) => (t.categories as Record<string, string>)[c] || c;
+  const label = (c: string) => c === "before-after" ? `${t.before} / ${t.after}` : (t.categories as Record<string, string>)[c] || c;
   const current = index !== null ? visible[index] : null;
 
   return (
     <div>
       {showFilter && (
-        <div role="group" aria-label={t.title} className="mb-10 flex flex-wrap justify-center gap-2">
-          {["all", ...categories].map((c) => (
+        <div role="group" aria-label={t.title}
+          className="-mx-5 mb-10 flex gap-2 overflow-x-auto px-5 pb-2 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0 sm:pb-0">
+          {["all", "before-after", ...categories].map((c) => (
             <button key={c} type="button" onClick={() => setFilter(c)} aria-pressed={filter === c}
-              className={`border px-4 py-2 text-[11px] font-medium uppercase tracking-[0.16em] transition-colors ${filter === c ? "border-ink bg-ink text-cream" : "border-mink/30 text-ink-soft hover:border-ink"}`}>
+              className={`shrink-0 whitespace-nowrap border px-4 py-2 text-[11px] font-medium uppercase tracking-[0.16em] transition-colors ${filter === c ? "border-ink bg-ink text-cream" : "border-mink/30 text-ink-soft hover:border-ink"}`}>
               {c === "all" ? t.all : label(c)}
               {c !== "all" && counts[c] > 0 && <span className="ml-1.5 text-gold">{counts[c]}</span>}
             </button>
@@ -81,6 +89,7 @@ export default function Gallery({ items, t, categories, instagram, showFilter = 
                 <span className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/70 to-transparent p-4 text-left text-[11px] uppercase tracking-[0.18em] text-cream opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
                   {it.type === "before-after" ? `${t.before} / ${t.after}` : label(it.category)}
                 </span>
+                {it.type === "before-after" && <span className="absolute right-3 top-3 bg-ink/80 px-2 py-1 text-[10px] uppercase tracking-[0.14em] text-cream">{t.before} / {t.after}</span>}
                 {it.sample && <span className="absolute left-3 top-3 bg-cream/90 px-2 py-1 text-[10px] uppercase tracking-[0.14em] text-ink">{t.sample}</span>}
               </button>
             </li>
@@ -101,14 +110,7 @@ export default function Gallery({ items, t, categories, instagram, showFilter = 
           )}
           <figure className="flex max-h-full max-w-5xl flex-col items-center">
             {current.pair ? (
-              <div className="grid grid-cols-2 gap-2">
-                {(["before", "after"] as const).map((k) => (
-                  <div key={k} className="relative">
-                    <img src={current.pair![k]} alt={`${current.alt} – ${t[k]}`} className="max-h-[78vh] w-auto object-contain" />
-                    <span className="absolute left-2 top-2 bg-cream/90 px-2 py-1 text-[10px] uppercase tracking-[0.16em] text-ink">{t[k]}</span>
-                  </div>
-                ))}
-              </div>
+              <BeforeAfter before={current.pair.before} after={current.pair.after} alt={current.alt} beforeLabel={t.before} afterLabel={t.after} />
             ) : (
               <img src={current.full} alt={current.alt} className="max-h-[82vh] w-auto object-contain" />
             )}
@@ -122,3 +124,28 @@ export default function Gallery({ items, t, categories, instagram, showFilter = 
   );
 }
 
+
+/** Sürüklenebilir öncesi / sonrası karşılaştırması (klavye ve dokunmatik destekli) */
+function BeforeAfter({ before, after, alt, beforeLabel, afterLabel }: {
+  before: string; after: string; alt: string; beforeLabel: string; afterLabel: string;
+}) {
+  const [pos, setPos] = useState(50);
+  return (
+    <div className="relative max-h-[78vh] select-none overflow-hidden" style={{ touchAction: "pan-y" }}>
+      <img src={after} alt={`${alt} – ${afterLabel}`} className="block max-h-[78vh] w-auto object-contain" draggable={false} />
+      <img src={before} alt={`${alt} – ${beforeLabel}`} draggable={false}
+        className="absolute inset-0 h-full w-full object-contain"
+        style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }} />
+      <div className="pointer-events-none absolute inset-y-0 w-0.5 bg-cream shadow" style={{ left: `${pos}%` }} aria-hidden>
+        <span className="absolute left-1/2 top-1/2 flex h-10 w-10 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-cream text-ink shadow-lg">
+          <ChevronLeft className="h-4 w-4" /><ChevronRight className="h-4 w-4" />
+        </span>
+      </div>
+      <span className="absolute left-2 top-2 bg-cream/90 px-2 py-1 text-[10px] uppercase tracking-[0.16em] text-ink">{beforeLabel}</span>
+      <span className="absolute right-2 top-2 bg-cream/90 px-2 py-1 text-[10px] uppercase tracking-[0.16em] text-ink">{afterLabel}</span>
+      <input type="range" min={0} max={100} value={pos} onChange={(e) => setPos(Number(e.target.value))}
+        aria-label={`${beforeLabel} / ${afterLabel}`}
+        className="absolute inset-0 h-full w-full cursor-ew-resize opacity-0" />
+    </div>
+  );
+}
