@@ -51,7 +51,7 @@ export default async function PricesPage({ params }: LangParams) {
                     <span className="flex shrink-0 items-center gap-3">
                       <span className="text-[11px] text-mink-dark md:hidden">{c.items.length}</span>
                       <svg viewBox="0 0 12 12" className="h-3 w-3 text-gold-dark transition-transform group-open:rotate-180 md:hidden" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden><path d="M2 4.5l4 3.5 4-3.5" /></svg>
-                      <Link href={`/${lang}/services/${c.slug}/`} className="hidden shrink-0 text-[11px] uppercase tracking-[0.18em] text-gold-dark hover:underline md:inline">{t.services.explore}</Link>
+                      <Link href={`/${lang}/services/${c.slug}/`} className="hidden min-h-[32px] shrink-0 items-center text-[11px] uppercase tracking-[0.18em] text-gold-dark hover:underline md:inline-flex">{t.services.explore}</Link>
                     </span>
                   </summary>
                   <div className="max-md:border-t max-md:border-mink/15 max-md:px-4 max-md:pb-2">

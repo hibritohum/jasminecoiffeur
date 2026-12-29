@@ -73,16 +73,17 @@ content:
             type: select
             options:
               values:
-                - { value: hair-cut-design, label: "Saç kesimi ve tasarım" }
-                - { value: hair-coloring, label: "Saç boyama, balyaj, ombre, röfle" }
-                - { value: hair-care-repair, label: "Saç bakımı (keratin, botoks)" }
-                - { value: styling-special, label: "Şekillendirme ve kaynak saç" }
-                - { value: brows-lashes, label: "Kaş ve kirpik" }
-                - { value: skin-care, label: "Cilt bakımı" }
-                - { value: hands-feet, label: "Manikür, pedikür, protez tırnak" }
+                - { value: haircut, label: "Saç kesimi" }
+                - { value: balayage, label: "Balyaj" }
+                - { value: ombre, label: "Ombre" }
+                - { value: highlights, label: "Röfle" }
+                - { value: coloring, label: "Saç renklendirme" }
+                - { value: keratin, label: "Keratin" }
+                - { value: hair-care, label: "Saç bakımı" }
+                - { value: bridal, label: "Gelin saçı" }
                 - { value: makeup, label: "Makyaj" }
-                - { value: waxing, label: "Ağda ve epilasyon" }
-                - { value: bridal-packages, label: "Gelin ve özel gün" }
+                - { value: nails, label: "Manikür ve protez tırnak" }
+                - { value: skin-care, label: "Cilt bakımı" }
                 - { value: salon, label: "Salon içi" }
           - name: alt
             label: "Kısa açıklama (ör. Bal tonlarında balyaj)"

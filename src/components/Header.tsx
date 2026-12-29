@@ -75,9 +75,9 @@ export default function Header({ lang, nav }: { lang: Locale; nav: Dictionary["n
           <ul className="flex items-center gap-1" aria-label={nav.language}>
             {locales.map((l) => (
               <li key={l}>
-                <Link href={switchTo(l)} hrefLang={l} lang={l} title={localeNames[l]} aria-label={localeNames[l]}
+                <Link href={switchTo(l)} hrefLang={l} lang={l} title={localeNames[l]} aria-label={`${localeShort[l]} – ${localeNames[l]}`}
                   aria-current={l === lang ? "true" : undefined}
-                  className={`px-1.5 py-1 text-[11px] font-medium tracking-[0.14em] transition-colors ${l === lang ? "text-gold-light" : "text-cream/55 hover:text-cream"}`}>
+                  className={`inline-flex min-h-[28px] min-w-[28px] items-center justify-center px-1.5 text-[11px] font-medium tracking-[0.14em] transition-colors ${l === lang ? "text-gold-light" : "text-cream/55 hover:text-cream"}`}>
                   {localeShort[l]}
                 </Link>
               </li>
@@ -121,14 +121,18 @@ export default function Header({ lang, nav }: { lang: Locale; nav: Dictionary["n
         </div>
       </div>
 
+      {open && (
+        <button type="button" aria-label={nav.close} tabIndex={-1} onClick={() => setOpen(false)}
+          className="absolute inset-x-0 top-full z-30 h-[100dvh] cursor-default bg-ink/45 lg:hidden" />
+      )}
       <div id="mobile-menu" hidden={!open}
-        className="absolute inset-x-0 top-full z-40 h-[calc(100dvh-64px)] overflow-y-auto border-t border-cream/10 bg-ink px-6 pb-28 pt-4 lg:hidden">
-        <nav aria-label="Mobil menü">
+        className="absolute inset-x-0 top-full z-40 max-h-[calc(100dvh-64px-62px-env(safe-area-inset-bottom))] overflow-y-auto overscroll-contain border-t border-cream/10 bg-ink px-6 pb-6 pt-2 shadow-[0_24px_40px_rgba(0,0,0,.35)] lg:hidden">
+        <nav aria-label={nav.menu}>
           <ul className="divide-y divide-cream/10">
             {links.map((l) => (
               <li key={l.href}>
                 <Link href={l.href} aria-current={isActive(l.href) ? "page" : undefined}
-                  className={`block py-4 font-serif text-2xl ${isActive(l.href) ? "text-gold-light" : "text-cream"}`}>
+                  className={`flex min-h-[52px] items-center font-serif text-[22px] ${isActive(l.href) ? "text-gold-light" : "text-cream"}`}>
                   {l.label}
                 </Link>
               </li>
@@ -136,20 +140,9 @@ export default function Header({ lang, nav }: { lang: Locale; nav: Dictionary["n
           </ul>
         </nav>
         <Link href={`/${lang}/appointment/`}
-          className="mt-8 block bg-gold py-4 text-center text-xs font-semibold uppercase tracking-[0.22em] text-ink">
+          className="mt-5 flex min-h-[52px] items-center justify-center bg-gold text-xs font-semibold uppercase tracking-[0.22em] text-ink">
           {nav.book}
         </Link>
-        <p className="mt-10 text-[10px] uppercase tracking-luxe text-cream/50">{nav.language}</p>
-        <ul className="mt-3 grid grid-cols-4 gap-2">
-          {locales.map((l) => (
-            <li key={l}>
-              <Link href={switchTo(l)} hrefLang={l} lang={l} aria-current={l === lang ? "true" : undefined}
-                className={`block border py-3 text-center text-xs tracking-[0.14em] ${l === lang ? "border-gold text-gold-light" : "border-cream/20 text-cream/80"}`}>
-                {localeShort[l]}
-              </Link>
-            </li>
-          ))}
-        </ul>
       </div>
     </header>
   );

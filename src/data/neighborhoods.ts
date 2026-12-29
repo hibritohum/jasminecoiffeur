@@ -18,10 +18,10 @@ export const neighborhoods: Neighborhood[] = [
     fromTr: "Arslanbucak'tan",
     popular: ["hair-coloring", "hair-care-repair", "hands-feet"],
     note: {
-      tr: "Arslanbucak, Kemer merkezine en yakın yerleşim alanlarından biri; bu yüzden pek çok misafirimiz iş çıkışı ya da alışveriş arasında salonumuza uğrayabiliyor. Dip boya, renk tazeleme ve düzenli bakım gibi sık tekrarlanan uygulamalar için yakın bir adres arayan Arslanbucaklı kadınlara Atatürk Caddesi'ndeki salonumuzda hizmet veriyoruz. Gün içinde kısa bir boşluk bulduğunuzda WhatsApp'tan yazmanız yeterli.",
-      en: "Arslanbucak is one of the residential areas closest to Kemer Centre, so many guests drop by after work or between errands. For regular services such as root touch-ups, colour refreshes and hair care, our Atatürk Street salon is just a short trip away.",
-      ru: "Арсланбуджак — один из ближайших к центру Кемера жилых районов, поэтому многие гостьи заходят к нам после работы или между делами. Для регулярных процедур — окрашивания корней, обновления цвета и ухода — наш салон на улице Ататюрка совсем рядом.",
-      de: "Arslanbucak gehört zu den Wohngebieten, die dem Zentrum von Kemer am nächsten liegen – viele Gäste kommen nach der Arbeit oder zwischen Erledigungen vorbei. Für regelmäßige Leistungen wie Ansatzfarbe, Farbauffrischung und Haarpflege ist unser Salon in der Atatürk-Straße nur einen Katzensprung entfernt.",
+      tr: "Arslanbucak, Kemer merkezine en yakın yerleşim alanlarından biri. Dip boya, renk tazeleme ve düzenli bakım gibi sık tekrarlanan uygulamalar için Atatürk Caddesi'ndeki salonumuz kısa bir yol mesafesinde. Gün içinde uygun olduğunuz saati WhatsApp'tan yazmanız yeterli.",
+      en: "Arslanbucak is one of the residential areas closest to Kemer Centre. For regular appointments such as root touch-ups, colour refreshes and hair care, our salon on Atatürk Street is only a short trip away. Just send us a WhatsApp message with a time that suits you.",
+      ru: "Арсланбуджак — один из ближайших к центру Кемера жилых районов. Для регулярных процедур — окрашивания корней, обновления цвета и ухода — наш салон на улице Ататюрка совсем рядом. Напишите нам в WhatsApp удобное для вас время.",
+      de: "Arslanbucak gehört zu den Wohngebieten, die dem Zentrum von Kemer am nächsten liegen. Für regelmäßige Termine wie Ansatzfarbe, Farbauffrischung oder Haarpflege ist unser Salon in der Atatürk-Straße nur eine kurze Fahrt entfernt. Schreiben Sie uns einfach per WhatsApp, wann es Ihnen passt.",
     },
     howTo: {
       tr: "Arslanbucak'tan merkeze kısa bir sürüşle ulaşabilir, Atatürk Caddesi üzerindeki salonumuza kolayca gelebilirsiniz.",
@@ -36,10 +36,10 @@ export const neighborhoods: Neighborhood[] = [
     fromTr: "Beldibi'nden",
     popular: ["styling-special", "makeup", "hair-care-repair"],
     note: {
-      tr: "Kemer'in kuzeyinde, dağ ile denizin buluştuğu Beldibi, otelleri ve uzun sahil şeridiyle hem yerli hem yabancı misafirlerin tercih ettiği bir bölge. Tatilin ortasında bir davet, akşam yemeği ya da fotoğraf çekimi için fön, maşa veya makyaj isteyen Beldibi misafirlerimizi merkezdeki salonumuzda ağırlıyoruz. Deniz ve güneşten yorulan saçlar için keratin ve nem bakımları da bu bölgeden en çok sorulan uygulamalar arasında.",
-      en: "In the north of Kemer, where the mountains meet the sea, Beldibi is popular with both Turkish and international holidaymakers. Guests from Beldibi hotels often visit us in the centre for a blow-dry, curls or make-up before a dinner, event or photo shoot, and for keratin or moisture treatments after days in the sun and sea.",
-      ru: "Бельдиби на севере Кемера, где горы встречаются с морем, любят и местные жители, и туристы. Гостьи из отелей Бельдиби приезжают к нам в центр за укладкой, локонами или макияжем перед ужином, праздником или фотосессией, а также за кератином и увлажнением после солнца и моря.",
-      de: "Im Norden von Kemer, wo Berge und Meer aufeinandertreffen, ist Beldibi bei einheimischen und internationalen Urlaubern beliebt. Gäste aus den Hotels in Beldibi kommen für Föhnfrisur, Locken oder Make-up vor einem Abendessen, Fest oder Fotoshooting zu uns ins Zentrum – und für Keratin- oder Feuchtigkeitspflege nach Tagen in Sonne und Meer.",
+      tr: "Beldibi, Kemer'in kuzeyinde dağ ile denizin buluştuğu, otelleri ve uzun sahil şeridiyle bilinen bir bölge. Tatil sırasında bir davet, akşam yemeği ya da fotoğraf çekimi için fön, maşa veya makyaj planlıyorsanız merkezdeki salonumuzda randevu alabilirsiniz. Deniz ve güneşten sonra saçınız için keratin veya nem bakımı da seçenekler arasında.",
+      en: "In the north of Kemer, where the mountains meet the sea, Beldibi is known for its hotels and long coastline. If you are planning a blow-dry, curls or make-up for a dinner, event or photo shoot during your stay, you can book at our salon in the centre. After days of sun and sea, keratin or moisture treatments are also an option.",
+      ru: "Бельдиби на севере Кемера, где горы встречаются с морем, известен отелями и длинной береговой линией. Если во время отдыха вы планируете укладку, локоны или макияж к ужину, мероприятию или фотосессии, запишитесь в наш салон в центре. После солнца и моря можно выбрать кератин или увлажняющий уход.",
+      de: "Im Norden von Kemer, wo Berge und Meer aufeinandertreffen, ist Beldibi für seine Hotels und die lange Küste bekannt. Planen Sie im Urlaub Föhnfrisur, Locken oder Make-up für ein Abendessen, eine Feier oder ein Fotoshooting, buchen Sie einfach in unserem Salon im Zentrum. Nach Sonne und Meer bieten sich auch Keratin- oder Feuchtigkeitspflege an.",
     },
     howTo: {
       tr: "Beldibi'nden D400 karayolu üzerinden güneye, Kemer merkezine doğru ilerleyerek salonumuza ulaşabilirsiniz; bölgeden merkeze dolmuş seferleri de bulunur.",
@@ -54,10 +54,10 @@ export const neighborhoods: Neighborhood[] = [
     fromTr: "Beycik'ten",
     popular: ["hair-cut-design", "hair-coloring", "skin-care"],
     note: {
-      tr: "Tahtalı Dağı'nın eteklerinde, serin havası ve doğasıyla bilinen Beycik'ten merkeze inen misafirlerimiz genellikle tek ziyarette birden fazla işlemi birlikte yaptırmayı tercih ediyor. Kesim ve boyayı, ya da saç bakımı ile cilt bakımını aynı randevuda planlayarak yolculuğunuzu verimli hale getirebiliriz. Randevu talebinizde yapmak istediğiniz tüm işlemleri yazarsanız süreyi ona göre ayırırız.",
-      en: "Guests coming down from Beycik, known for its cool mountain air at the foot of Mount Tahtalı, often like to combine several services in one visit. We can plan a cut and colour, or hair and skin care, in a single appointment — just list everything you'd like in your request and we'll reserve enough time.",
-      ru: "Гостьи из Бейджика, известного прохладным горным воздухом у подножия горы Тахталы, часто совмещают несколько процедур за один визит. Мы можем запланировать стрижку и окрашивание или уход за волосами и кожей в одну запись — просто перечислите всё в заявке, и мы выделим нужное время.",
-      de: "Gäste aus Beycik, bekannt für die kühle Bergluft am Fuß des Tahtalı-Bergs, verbinden gern mehrere Leistungen in einem Besuch. Schnitt und Farbe oder Haar- und Gesichtspflege planen wir gern in einem Termin – nennen Sie einfach alles in Ihrer Anfrage, und wir reservieren genug Zeit.",
+      tr: "Beycik, Tahtalı Dağı'nın eteklerinde, serin havası ve doğasıyla bilinen bir köy. Merkeze uzak olduğu için kesim ve boya ya da saç bakımı ile cilt bakımı gibi birden fazla işlemi aynı randevuda planlayabiliriz. Randevu talebinizde yaptırmak istediğiniz tüm işlemleri yazarsanız süreyi buna göre ayırırız.",
+      en: "Beycik, on the slopes of Mount Tahtalı, is known for its cool air and natural surroundings. As it is some distance from the centre, we can combine several services in one appointment, such as a cut and colour or hair and skin care. List everything you would like in your request and we will reserve enough time.",
+      ru: "Бейджик у подножия горы Тахталы известен прохладным воздухом и природой. Поскольку до центра неблизко, несколько процедур можно объединить в один визит — например, стрижку и окрашивание или уход за волосами и кожей. Перечислите в заявке всё, что хотите сделать, и мы выделим нужное время.",
+      de: "Beycik am Fuß des Tahtalı-Bergs ist für seine kühle Luft und die Natur bekannt. Da der Weg ins Zentrum etwas länger ist, können wir mehrere Leistungen in einem Termin verbinden, etwa Schnitt und Farbe oder Haar- und Hautpflege. Nennen Sie in Ihrer Anfrage alles Gewünschte, dann planen wir genug Zeit ein.",
     },
     howTo: {
       tr: "Beycik'ten dağ yolunu takip ederek sahile, oradan D400 karayolu ile kuzeye Kemer merkezine ulaşabilirsiniz.",
@@ -72,10 +72,10 @@ export const neighborhoods: Neighborhood[] = [
     fromTr: "Çamyuva'dan",
     popular: ["hands-feet", "waxing", "hair-coloring"],
     note: {
-      tr: "Çamyuva, çam ormanlarının denize indiği koylarıyla Kemer'in güneyindeki en sevilen tatil bölgelerinden biri. Buradaki otellerde konaklayan misafirlerimiz tatil başında manikür, pedikür ve ağda; tatil sonunda ise güneşle açılan saç rengini dengelemek için toner ve bakım uygulamaları için salonumuza geliyor. Yıllardır her yaz Çamyuva'dan gelen müdavimlerimizi tekrar ağırlamaktan mutluluk duyuyoruz.",
-      en: "With pine forests reaching down to its bays, Çamyuva is one of the favourite holiday areas south of Kemer. Hotel guests here often visit us at the start of their stay for a manicure, pedicure or waxing, and at the end for toner and care to balance sun-lightened colour. We are always happy to welcome back our regulars from Çamyuva each summer.",
-      ru: "Чамьюва с сосновыми лесами, спускающимися к бухтам, — один из любимых курортов к югу от Кемера. Гостьи местных отелей приходят к нам в начале отпуска на маникюр, педикюр и депиляцию, а в конце — на тонирование и уход, чтобы выровнять выгоревший на солнце цвет. Мы всегда рады нашим постоянным гостьям из Чамьювы.",
-      de: "Mit Pinienwäldern, die bis an die Buchten reichen, ist Çamyuva einer der beliebtesten Urlaubsorte südlich von Kemer. Hotelgäste kommen oft zu Urlaubsbeginn für Maniküre, Pediküre oder Waxing und am Ende für Toner und Pflege, um sonnengebleichte Farbe auszugleichen. Unsere Stammgäste aus Çamyuva begrüßen wir jeden Sommer gern wieder.",
+      tr: "Çamyuva, çam ormanlarının denize indiği koylarıyla Kemer'in güneyindeki tatil bölgelerinden biri. Tatilin başında manikür, pedikür ya da ağda; sonunda ise güneşle açılan saç rengi için toner ve bakım uygulamalarını salonumuzda planlayabilirsiniz.",
+      en: "With pine forests reaching down to its bays, Çamyuva is one of the holiday areas south of Kemer. You can plan a manicure, pedicure or waxing at the start of your stay, and toner and care for sun-lightened colour towards the end.",
+      ru: "Чамьюва с сосновыми лесами, спускающимися к бухтам, — один из курортов к югу от Кемера. В начале отдыха можно запланировать маникюр, педикюр или депиляцию, а в конце — тонирование и уход для выгоревших на солнце волос.",
+      de: "Mit Pinienwäldern, die bis an die Buchten reichen, ist Çamyuva einer der Urlaubsorte südlich von Kemer. Zu Urlaubsbeginn bieten sich Maniküre, Pediküre oder Waxing an, gegen Ende Toner und Pflege für sonnengebleichte Farbe.",
     },
     howTo: {
       tr: "Çamyuva'dan D400 karayolu ile kuzeye, Kiriş'i geçerek Kemer merkezine ulaşabilirsiniz; merkeze dolmuş seferleri de vardır.",
@@ -90,10 +90,10 @@ export const neighborhoods: Neighborhood[] = [
     fromTr: "Göynük'ten",
     popular: ["hair-care-repair", "styling-special", "brows-lashes"],
     note: {
-      tr: "Kanyonu ve sahiliyle bilinen Göynük, Kemer merkezinin hemen kuzeyinde yer alıyor. Kanyon gezisi, deniz ve havuz sonrası saçını toparlamak isteyen misafirlerimiz için yoğun nem bakımı, saç botoksu ve kalıcı fön en çok tercih edilen uygulamalar. Tatil boyunca makyajla uğraşmak istemeyenler için kirpik lifting ve kaş laminasyonu da Göynük'ten gelen misafirlerimizin favorileri arasında.",
-      en: "Known for its canyon and beach, Göynük lies just north of Kemer Centre. After canyon trips, sea and pool, guests often choose intensive moisture treatments, hair botox or a long-lasting blow-dry. For a fuss-free holiday look, lash lifts and brow lamination are also favourites with guests from Göynük.",
-      ru: "Гёйнюк, известный каньоном и пляжем, находится чуть севернее центра Кемера. После прогулок по каньону, моря и бассейна гостьи чаще всего выбирают интенсивное увлажнение, ботокс для волос и долговременную укладку. Для отпуска без лишнего макияжа популярны лифтинг ресниц и ламинирование бровей.",
-      de: "Göynük, bekannt für Canyon und Strand, liegt direkt nördlich des Zentrums von Kemer. Nach Canyon-Ausflügen, Meer und Pool wählen Gäste oft intensive Feuchtigkeitspflege, Haarbotox oder einen Dauerföhn. Für einen unkomplizierten Urlaubslook sind Wimpernlifting und Brow Lamination ebenfalls beliebt.",
+      tr: "Kanyonu ve sahiliyle bilinen Göynük, Kemer merkezinin hemen kuzeyinde yer alıyor. Kanyon gezisi, deniz ve havuzdan sonra saçınız için yoğun nem bakımı, saç botoksu veya kalıcı fön düşünebilirsiniz. Tatilde makyajla uğraşmak istemiyorsanız kirpik lifting ve kaş laminasyonu da seçenekler arasında.",
+      en: "Known for its canyon and beach, Göynük lies just north of Kemer Centre. After canyon trips, the sea and the pool, you might consider an intensive moisture treatment, hair botox or a long-lasting blow-dry. If you would rather skip make-up on holiday, lash lift and brow lamination are also available.",
+      ru: "Гёйнюк, известный каньоном и пляжем, находится сразу к северу от центра Кемера. После каньона, моря и бассейна волосам подойдут интенсивное увлажнение, ботокс для волос или долговременная укладка. Если в отпуске не хочется тратить время на макияж, есть ламинирование ресниц и бровей.",
+      de: "Göynük, bekannt für Canyon und Strand, liegt direkt nördlich des Zentrums von Kemer. Nach Canyon-Tour, Meer und Pool bieten sich eine intensive Feuchtigkeitspflege, Haarbotox oder ein langanhaltender Blow-Dry an. Wer im Urlaub auf Make-up verzichten möchte, kann Wimpernlifting und Brow Lamination wählen.",
     },
     howTo: {
       tr: "Göynük'ten D400 karayolu ile güneye kısa bir yolculukla Kemer merkezine ve Atatürk Caddesi'ne ulaşabilirsiniz.",
@@ -108,10 +108,10 @@ export const neighborhoods: Neighborhood[] = [
     fromTr: "Kiriş'ten",
     popular: ["makeup", "styling-special", "hands-feet"],
     note: {
-      tr: "Kemer merkezi ile Çamyuva arasında, otelleriyle bilinen Kiriş, salonumuza en yakın tatil bölgelerinden biri. Otelde düzenlenen bir düğün, yıl dönümü kutlaması ya da gala yemeği öncesinde saç ve makyaj hazırlığı için Kiriş'ten gelen misafirlerimizi sıkça ağırlıyoruz. Etkinlik saatinizi bize bildirirseniz hazırlığınızı zamanında tamamlayacak şekilde randevu planlarız.",
-      en: "Between Kemer Centre and Çamyuva, Kiriş is one of the hotel areas closest to our salon. We often welcome guests from Kiriş for hair and make-up before a hotel wedding, anniversary or gala dinner. Tell us your event time and we'll plan your appointment so you're ready on time.",
-      ru: "Кириш, расположенный между центром Кемера и Чамьювой, — один из ближайших к салону курортных районов. Гостьи из Кириша часто приходят к нам за причёской и макияжем перед свадьбой в отеле, годовщиной или гала-ужином. Сообщите время мероприятия — и мы спланируем запись так, чтобы вы были готовы вовремя.",
-      de: "Zwischen dem Zentrum von Kemer und Çamyuva gelegen, gehört Kiriş zu den Hotelgebieten, die unserem Salon am nächsten sind. Häufig stylen wir Gäste aus Kiriş vor einer Hotelhochzeit, einem Jubiläum oder Galadinner. Nennen Sie uns die Uhrzeit Ihres Events, und wir planen Ihren Termin so, dass Sie pünktlich fertig sind.",
+      tr: "Kemer merkezi ile Çamyuva arasında yer alan Kiriş, otelleriyle bilinen ve salonumuza yakın bir tatil bölgesi. Otelde bir düğün, yıl dönümü ya da gala yemeği öncesinde saç ve makyaj hazırlığı için randevu alabilirsiniz. Etkinlik saatinizi bildirirseniz hazırlığın zamanında tamamlanacağı şekilde planlarız.",
+      en: "Between Kemer Centre and Çamyuva, Kiriş is a hotel area close to our salon. You can book hair and make-up before a hotel wedding, anniversary or gala dinner. Let us know the time of your event and we will plan your appointment so you are ready on time.",
+      ru: "Кириш между центром Кемера и Чамьювой — курортный район с отелями недалеко от нашего салона. Перед свадьбой в отеле, годовщиной или гала-ужином можно записаться на причёску и макияж. Сообщите время мероприятия, и мы спланируем запись так, чтобы вы были готовы вовремя.",
+      de: "Kiriş liegt zwischen dem Zentrum von Kemer und Çamyuva und ist ein Hotelgebiet in der Nähe unseres Salons. Vor einer Hotelhochzeit, einem Jubiläum oder einem Galadinner können Sie Haare und Make-up bei uns buchen. Nennen Sie uns die Uhrzeit Ihrer Veranstaltung, dann planen wir den Termin so, dass Sie pünktlich fertig sind.",
     },
     howTo: {
       tr: "Kiriş'ten D400 karayolu ile kuzeye kısa bir yolculukla Kemer merkezindeki salonumuza ulaşabilirsiniz.",
@@ -126,10 +126,10 @@ export const neighborhoods: Neighborhood[] = [
     fromTr: "Kuzdere'den",
     popular: ["hair-coloring", "hair-cut-design", "bridal-packages"],
     note: {
-      tr: "Toros eteklerindeki yeşil vadisiyle sakin bir yaşam sunan Kuzdere'de yaşayan kadınlar, renk ve kesim için yıllardır merkezdeki salonumuzu tercih ediyor. Beyaz kapatma, dip boya ve doğal görünümlü balyaj, Kuzdere'den gelen misafirlerimizin en çok istediği uygulamalar. Köydeki nişan, kına ve düğünler için gelin ve aile hazırlığını da önceden planlayarak yapıyoruz.",
-      en: "Women from Kuzdere, a quiet green valley at the foot of the Taurus Mountains, have long chosen our central salon for colour and cuts. Grey coverage, root touch-ups and natural-looking balayage are the most requested services. We also plan bride and family styling in advance for engagements, henna nights and weddings in the village.",
-      ru: "Жительницы Куздере — тихой зелёной долины у подножия Таврских гор — давно выбирают наш салон в центре для окрашивания и стрижек. Чаще всего просят закрашивание седины, окрашивание корней и натуральный балаяж. Также заранее планируем образы для невесты и семьи на помолвки, вечера хны и свадьбы.",
-      de: "Frauen aus Kuzdere, einem ruhigen grünen Tal am Fuß des Taurusgebirges, kommen seit Jahren für Farbe und Schnitt in unseren Salon im Zentrum. Am häufigsten gewünscht sind Grauabdeckung, Ansatzfarbe und natürlich wirkende Balayage. Auch Braut- und Familienstyling für Verlobungen, Henna-Abende und Hochzeiten im Dorf planen wir rechtzeitig.",
+      tr: "Kuzdere, Toros eteklerindeki yeşil vadisiyle sakin bir köy. Beyaz kapatma, dip boya veya doğal görünümlü balyaj için merkezdeki salonumuzda randevu alabilirsiniz. Nişan, kına ve düğünler için gelin ve aile hazırlığını önceden birlikte planlıyoruz.",
+      en: "Kuzdere is a quiet village in a green valley at the foot of the Taurus Mountains. You can book grey coverage, root colour or a natural-looking balayage at our salon in the centre. For engagements, henna nights and weddings, we plan bridal and family styling together in advance.",
+      ru: "Куздере — тихая деревня в зелёной долине у подножия Таврских гор. В нашем салоне в центре можно записаться на закрашивание седины, окрашивание корней или естественный балаяж. Подготовку невесты и семьи к помолвке, хне и свадьбе мы планируем заранее вместе с вами.",
+      de: "Kuzdere ist ein ruhiges Dorf in einem grünen Tal am Fuß des Taurusgebirges. In unserem Salon im Zentrum können Sie Grauabdeckung, Ansatzfarbe oder eine natürlich wirkende Balayage buchen. Für Verlobung, Henna-Abend und Hochzeit planen wir Braut- und Familienstyling gemeinsam im Voraus.",
     },
     howTo: {
       tr: "Kuzdere'den vadi yolunu takip ederek Kemer merkezine inebilir, Atatürk Caddesi'ndeki salonumuza ulaşabilirsiniz.",
@@ -144,10 +144,10 @@ export const neighborhoods: Neighborhood[] = [
     fromTr: "Merkez'den",
     popular: ["hair-coloring", "hair-cut-design", "hair-care-repair"],
     note: {
-      tr: "Jasmine Coiffeur, Merkez Mahallesi'nde, Atatürk Caddesi No:29/1'dedir. Marina, sahil ve çarşıya yürüme mesafesindeki salonumuzda 20 yılı aşkın süredir Kemer merkezinde yaşayan ve tatil yapan kadınlara hizmet veriyoruz. Merkezde konaklıyorsanız gün içinde bir yürüyüşle uğrayabilir, alışveriş ya da sahil öncesi bakımınızı yaptırabilirsiniz.",
-      en: "Jasmine Coiffeur is located in the Merkez (Centre) neighbourhood at Atatürk Street No. 29/1. Within walking distance of the marina, beach and bazaar, our salon has served women living and holidaying in central Kemer for over 20 years. If you are staying in the centre, simply walk over during the day.",
-      ru: "Jasmine Coiffeur находится в районе Меркез (центр), на улице Ататюрка, 29/1. Салон в пешей доступности от марины, пляжа и рынка более 20 лет принимает жительниц и гостей центра Кемера. Если вы живёте в центре, просто зайдите к нам во время прогулки.",
-      de: "Jasmine Coiffeur befindet sich im Ortsteil Merkez (Zentrum), Atatürk-Straße Nr. 29/1. Fußläufig zu Marina, Strand und Basar betreut unser Salon seit über 20 Jahren Frauen, die im Zentrum von Kemer leben oder Urlaub machen. Wenn Sie im Zentrum wohnen, kommen Sie einfach zu Fuß vorbei.",
+      tr: "Jasmine Coiffeur, Merkez Mahallesi'nde, Atatürk Caddesi No:29/1'dedir. Marina, sahil ve çarşı salonumuza yürüme mesafesinde. Merkezde konaklıyorsanız gün içinde yürüyerek uğrayabilir, alışveriş ya da sahil öncesinde randevunuzu planlayabilirsiniz.",
+      en: "Jasmine Coiffeur is in Merkez, at Atatürk Cd. No:29/1. The marina, beach and bazaar are within walking distance of the salon. If you are staying in the centre, you can walk over during the day and plan your appointment around shopping or the beach.",
+      ru: "Jasmine Coiffeur находится в районе Меркез, Atatürk Cd. No:29/1. Марина, пляж и рынок — в пешей доступности от салона. Если вы живёте в центре, можно зайти пешком и спланировать визит до прогулки по магазинам или пляжа.",
+      de: "Jasmine Coiffeur befindet sich in Merkez, Atatürk Cd. No:29/1. Marina, Strand und Basar sind zu Fuß erreichbar. Wenn Sie im Zentrum wohnen, kommen Sie tagsüber einfach zu Fuß vorbei und planen Ihren Termin rund um Einkauf oder Strand.",
     },
     howTo: {
       tr: "Salonumuz Atatürk Caddesi üzerindedir; merkezdeki pek çok noktadan yürüyerek ulaşabilirsiniz.",
@@ -162,10 +162,10 @@ export const neighborhoods: Neighborhood[] = [
     fromTr: "Ovacık'tan",
     popular: ["hair-care-repair", "hair-coloring", "skin-care"],
     note: {
-      tr: "Doğayla iç içe ve şehrin kalabalığından uzak Ovacık'ta yaşayan misafirlerimiz, merkeze indikleri günü çoğu zaman kendilerine ayırıyor. Uzun süre etkisini koruyan keratin ve saç botoksu kürleri ile seyrek aralıklarla tazelenebilen balyaj ve ombre teknikleri, bu bölgeden gelenlerin en çok tercih ettiği uygulamalar. Aynı gün cilt bakımını da ekleyerek ziyaretinizi tam bir bakım gününe dönüştürebilirsiniz.",
-      en: "Guests from Ovacık, close to nature and far from the bustle, often make their trip to the centre a day for themselves. Longer-lasting keratin and hair botox treatments, and balayage or ombré that need refreshing only occasionally, are popular choices. Add a facial on the same day to turn your visit into a full beauty day.",
-      ru: "Гостьи из Оваджика, живущие среди природы вдали от суеты, часто посвящают поездку в центр себе. Популярны стойкие кератин и ботокс для волос, а также балаяж и омбре, которые нужно обновлять нечасто. Добавьте в тот же день уход за лицом — и визит станет полноценным днём красоты.",
-      de: "Gäste aus Ovacık, naturnah und fern vom Trubel, machen ihren Ausflug ins Zentrum oft zu einem Tag nur für sich. Beliebt sind lang anhaltende Keratin- und Haarbotox-Behandlungen sowie Balayage oder Ombré, die nur gelegentlich aufgefrischt werden müssen. Ergänzen Sie am selben Tag eine Gesichtspflege für einen echten Beauty-Tag.",
+      tr: "Ovacık, doğayla iç içe ve şehrin kalabalığından uzak bir yerleşim. Merkeze inmeyi seyrek planlıyorsanız etkisi uzun süren keratin ve saç botoksu kürleri ya da seyrek tazelenen balyaj ve ombre teknikleri size uygun olabilir. Aynı güne cilt bakımı da ekleyebilirsiniz.",
+      en: "Ovacık is a village surrounded by nature, away from the bustle of town. If you come to the centre only occasionally, long-lasting keratin and hair botox treatments, or balayage and ombré that need refreshing less often, may suit you. You can add a facial on the same day.",
+      ru: "Оваджик — посёлок среди природы, вдали от городской суеты. Если вы редко бываете в центре, вам могут подойти долговременные кератин и ботокс для волос или балаяж и омбре, которые реже требуют обновления. В тот же день можно добавить уход за лицом.",
+      de: "Ovacık liegt mitten in der Natur, abseits des Trubels. Wenn Sie nur selten ins Zentrum kommen, passen vielleicht langanhaltende Keratin- und Haarbotox-Behandlungen oder Balayage und Ombré, die seltener aufgefrischt werden müssen. Eine Gesichtsbehandlung lässt sich am selben Tag ergänzen.",
     },
     howTo: {
       tr: "Ovacık'tan Kemer merkezine giden yolu takip ederek salonumuza ulaşabilirsiniz; yola çıkmadan WhatsApp'tan randevu saatinizi teyit etmenizi öneririz.",
@@ -180,10 +180,10 @@ export const neighborhoods: Neighborhood[] = [
     fromTr: "Tekirova'dan",
     popular: ["bridal-packages", "makeup", "hair-coloring"],
     note: {
-      tr: "Phaselis antik kentine komşu Tekirova, büyük otelleri ve uzun plajlarıyla Kemer'in güneyindeki önemli tatil merkezlerinden biri. Tekirova'da evlenmeye karar veren çiftler ve otel düğünlerine katılan misafirler için gelin saçı, gelin makyajı ve aile hazırlığı en çok sorulan hizmetlerimiz. Tarihinizi erken paylaşırsanız deneme seansını da tatil programınıza uygun şekilde planlarız.",
-      en: "Next to the ancient city of Phaselis, Tekirova is one of the main resort areas in southern Kemer, with large hotels and long beaches. For couples marrying in Tekirova and guests attending hotel weddings, bridal hair, bridal make-up and family styling are our most requested services. Share your date early and we'll fit a trial session into your holiday plans.",
-      ru: "Текирова рядом с античным городом Фаселис — один из главных курортов юга Кемера с большими отелями и длинными пляжами. Для пар, которые женятся в Текирове, и гостей свадеб в отелях чаще всего спрашивают свадебную причёску, свадебный макияж и образы для семьи. Сообщите дату заранее — и мы впишем пробный образ в ваш отпуск.",
-      de: "Neben der antiken Stadt Phaselis gelegen, ist Tekirova mit großen Hotels und langen Stränden einer der wichtigsten Urlaubsorte im Süden von Kemer. Für Paare, die in Tekirova heiraten, und Gäste von Hotelhochzeiten sind Brautfrisur, Braut-Make-up und Familienstyling am meisten gefragt. Nennen Sie uns Ihr Datum früh, dann planen wir den Probetermin passend zu Ihrem Urlaub.",
+      tr: "Phaselis antik kentine komşu Tekirova, büyük otelleri ve uzun plajlarıyla Kemer'in güneyindeki tatil merkezlerinden biri. Tekirova'da bir düğüne hazırlanıyorsanız gelin saçı, gelin makyajı ve aile hazırlığını salonumuzda planlayabilirsiniz. Tarihinizi erken paylaşırsanız deneme seansını tatil programınıza göre ayarlarız.",
+      en: "Next to the ancient city of Phaselis, Tekirova is one of the holiday resorts south of Kemer, known for its large hotels and long beaches. If you are preparing for a wedding in Tekirova, you can plan bridal hair, bridal make-up and family styling with us. Share your date early and we will fit a trial session into your holiday schedule.",
+      ru: "Текирова рядом с античным Фаселисом — один из курортов к югу от Кемера с крупными отелями и длинными пляжами. Если вы готовитесь к свадьбе в Текирове, у нас можно запланировать свадебную причёску, макияж и подготовку семьи. Сообщите дату заранее — мы впишем пробную сессию в ваш отпуск.",
+      de: "Tekirova neben der antiken Stadt Phaselis ist einer der Urlaubsorte südlich von Kemer, bekannt für große Hotels und lange Strände. Bereiten Sie sich auf eine Hochzeit in Tekirova vor, planen Sie Brautfrisur, Braut-Make-up und Familienstyling bei uns. Teilen Sie Ihr Datum früh mit, dann passen wir den Probetermin in Ihren Urlaub ein.",
     },
     howTo: {
       tr: "Tekirova'dan D400 karayolu ile kuzeye, Çamyuva ve Kiriş üzerinden Kemer merkezine ulaşabilirsiniz.",
@@ -198,10 +198,10 @@ export const neighborhoods: Neighborhood[] = [
     fromTr: "Ulupınar'dan",
     popular: ["hair-cut-design", "hair-care-repair", "hands-feet"],
     note: {
-      tr: "Olimpos'a yakın, serin su kaynakları ve doğal güzelliğiyle bilinen Ulupınar, Kemer'in merkeze uzak mahallelerinden biri. Bu nedenle Ulupınar'dan gelen misafirlerimiz için ziyaretlerini önceden planlıyor, kesim, bakım ve manikür gibi işlemleri tek randevuda bir araya getiriyoruz. Gelmeden önce WhatsApp'tan bilgi verirseniz beklemeden hizmet almanız için hazırlık yapabiliriz.",
-      en: "Near Olympos and known for its cool springs and natural beauty, Ulupınar is one of Kemer's neighbourhoods furthest from the centre. That's why we plan visits from Ulupınar in advance, combining services such as a cut, hair care and a manicure in a single appointment. Message us on WhatsApp before you come and we'll be ready for you.",
-      ru: "Улупынар рядом с Олимпосом, известный прохладными источниками и природой, — один из самых удалённых от центра районов Кемера. Поэтому визиты гостий из Улупынара мы планируем заранее и объединяем стрижку, уход и маникюр в одну запись. Напишите нам в WhatsApp перед выездом — и мы подготовимся к вашему приходу.",
-      de: "Nahe Olympos und bekannt für kühle Quellen und Natur, gehört Ulupınar zu den vom Zentrum am weitesten entfernten Ortsteilen von Kemer. Besuche aus Ulupınar planen wir daher im Voraus und kombinieren Schnitt, Haarpflege und Maniküre in einem Termin. Schreiben Sie uns vorher per WhatsApp, dann sind wir für Sie bereit.",
+      tr: "Olimpos'a yakın, serin su kaynakları ve doğasıyla bilinen Ulupınar, merkeze uzak mahallelerden biri. Yolculuğunuzu değerli kılmak için kesim, bakım ve manikür gibi işlemleri tek randevuda bir araya getirebiliriz. Gelmeden önce WhatsApp'tan yazarsanız hazırlığı önceden yaparız.",
+      en: "Near Olympos and known for its cool springs and nature, Ulupınar is one of the areas furthest from the centre. To make the trip worthwhile, we can combine a cut, care and manicure in one appointment. Message us on WhatsApp before you set off and we will prepare in advance.",
+      ru: "Улупынар недалеко от Олимпоса известен прохладными источниками и природой и находится далеко от центра. Чтобы поездка того стоила, стрижку, уход и маникюр можно объединить в одну запись. Напишите нам в WhatsApp перед выездом, и мы всё подготовим заранее.",
+      de: "Ulupınar nahe Olympos ist für kühle Quellen und Natur bekannt und liegt weit vom Zentrum entfernt. Damit sich der Weg lohnt, verbinden wir Schnitt, Pflege und Maniküre gern in einem Termin. Schreiben Sie uns vor der Abfahrt per WhatsApp, dann bereiten wir alles vor.",
     },
     howTo: {
       tr: "Ulupınar'dan D400 karayoluna çıkıp kuzeye, Tekirova ve Çamyuva yönünden Kemer merkezine ulaşabilirsiniz.",
@@ -216,10 +216,10 @@ export const neighborhoods: Neighborhood[] = [
     fromTr: "Yeni Mahalle'den",
     popular: ["hair-coloring", "brows-lashes", "hands-feet"],
     note: {
-      tr: "Kemer merkezine komşu Yeni Mahalle'de yaşayan kadınlar için salonumuz, günlük hayatın bir parçası. Düzenli kaş bakımı, kalıcı oje yenileme ve dip boya gibi rutin uygulamaları kısa ziyaretlerle halletmek isteyen komşularımızı ağırlamaktan memnuniyet duyuyoruz. Aynı zamanda özel günlerinizde fön, topuz ve makyaj için de yakınınızdayız.",
-      en: "For women living in Yeni Mahalle, next to Kemer Centre, our salon is part of everyday life. We're happy to welcome neighbours who want to fit routine services like brow care, gel polish refills and root colour into short visits — and we're close by for blow-dries, updos and make-up on special days too.",
-      ru: "Для жительниц района Ени Махалле, соседствующего с центром Кемера, наш салон — часть повседневной жизни. Мы рады соседкам, которые хотят быстро сделать коррекцию бровей, обновить гель-лак или окрасить корни, и всегда рядом для укладок, причёсок и макияжа к праздникам.",
-      de: "Für Frauen aus Yeni Mahalle, direkt neben dem Zentrum von Kemer, gehört unser Salon zum Alltag. Wir freuen uns über Nachbarinnen, die Routineleistungen wie Brauenpflege, Shellac-Erneuerung oder Ansatzfarbe in kurzen Besuchen erledigen möchten – und sind auch für Föhnfrisuren, Hochsteckfrisuren und Make-up an besonderen Tagen ganz in der Nähe.",
+      tr: "Yeni Mahalle, Kemer merkezine komşu bir mahalle. Düzenli kaş bakımı, kalıcı oje yenileme ve dip boya gibi rutin uygulamaları kısa ziyaretlerle planlayabilirsiniz. Özel günleriniz için fön, topuz ve makyajda da yakınınızdayız.",
+      en: "Yeni Mahalle borders Kemer Centre. Routine treatments such as brow shaping, gel polish refills and root colour can be planned as short visits. For special occasions, we are also close by for blow-dries, updos and make-up.",
+      ru: "Ени Махалле граничит с центром Кемера. Регулярные процедуры — коррекцию бровей, обновление гель-лака и окрашивание корней — можно планировать как короткие визиты. К особым случаям мы рядом и для укладки, пучка и макияжа.",
+      de: "Yeni Mahalle grenzt an das Zentrum von Kemer. Routinebehandlungen wie Augenbrauenpflege, Shellac-Auffüllen oder Ansatzfarbe lassen sich als kurze Besuche planen. Für besondere Anlässe sind wir auch für Föhnfrisur, Hochsteckfrisur und Make-up in Ihrer Nähe.",
     },
     howTo: {
       tr: "Yeni Mahalle'den merkeze kısa bir yürüyüş ya da sürüşle Atatürk Caddesi'ndeki salonumuza ulaşabilirsiniz.",

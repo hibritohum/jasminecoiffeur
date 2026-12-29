@@ -9,7 +9,6 @@ import { galleryView } from "@/lib/gallery";
 import { absUrl, asset, site, telHref } from "@/lib/site";
 import { waLink } from "@/lib/whatsapp";
 import Picture from "@/components/Picture";
-import Logo from "@/components/Logo";
 import SectionHeading from "@/components/SectionHeading";
 import ServiceVisual from "@/components/ServiceVisual";
 import { ButtonLink } from "@/components/Button";
@@ -20,7 +19,7 @@ import SalonVideo from "@/components/SalonVideo";
 import { homeSeo } from "@/data/home-seo";
 import { focusServices } from "@/data/focus-services";
 import JsonLd from "@/components/JsonLd";
-import { ArrowIcon, ClockIcon, InstagramIcon, PhoneIcon, PinIcon, WhatsAppIcon, YouTubeIcon } from "@/components/Icons";
+import { ArrowIcon, ClockIcon, PhoneIcon, PinIcon, WhatsAppIcon } from "@/components/Icons";
 
 export const generateStaticParams = langParams;
 
@@ -49,36 +48,46 @@ export default async function HomePage({ params }: LangParams) {
   const focusByItem = new Map(focusServices.flatMap((f) => f.items.map((id) => [id, f] as const)));
   const care = getCategory("hair-care-repair")!;
   const bridal = getCategory("bridal-packages")!;
-  const beforeAfter = galleryView(lang, (c) => (t.gallery.categories as Record<string, string>)[c] || "Jasmine Coiffeur")
-    .filter((g) => g.type === "before-after");
+  // Portföy: önce öncesi/sonrası çalışmalar, sonra diğer gerçek fotoğraflar (en çok 6)
+  const all = galleryView(lang, (c) => (t.gallery.categories as Record<string, string>)[c] || "Jasmine Coiffeur");
+  const portfolio = [...all.filter((g) => g.type === "before-after"), ...all.filter((g) => g.type !== "before-after")].slice(0, 6);
 
   return (
     <>
-      {/* 1 · HERO */}
-      <section className="relative isolate overflow-hidden bg-cream">
-        <Picture src={site.heroImage} mobileSrc="/images/gallery/salon-sac-tasarim-alani.jpg"
-          alt="Jasmine Coiffeur – Hair Design & Beauty Center, Kemer" priority sizes="100vw"
-          className="absolute inset-0 -z-20 block h-full w-full"
-          imgClassName="h-full w-full animate-slowZoom object-cover object-center sm:object-right" />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-cream via-cream/85 to-cream/10 max-sm:bg-none max-sm:bg-cream/[.82]" aria-hidden />
-        <div className="container-site flex min-h-[calc(100svh-64px-62px)] items-center py-12 sm:min-h-[86vh] sm:py-20">
-          <div className="max-w-xl animate-fadeUp text-center sm:text-left">
-            <h1 className="font-serif font-normal text-ink">
-              <span className="block text-[clamp(42px,13.5vw,56px)] leading-none tracking-[0.14em] sm:text-[84px]">JASMINE</span>
-              <span className="mt-4 flex items-center justify-center gap-4 sm:justify-start">
-                <span className="h-px w-12 bg-ink/70" aria-hidden />
-                <span className="font-sans text-base font-normal tracking-[0.5em] sm:text-lg">COIFFEUR</span>
-                <span className="h-px w-12 bg-ink/70" aria-hidden />
-              </span>
-              <span className="mt-5 block font-sans text-[11px] font-medium tracking-luxe text-gold-dark sm:text-xs">HAIR DESIGN &amp; BEAUTY CENTER</span>
-            </h1>
-            <p className="mt-7 font-serif text-[22px] italic leading-snug text-ink-soft sm:mt-8 sm:text-[28px]">“{t.hero.slogan}”</p>
-            <p className="mt-6 inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.24em] text-mink-dark">
-              <span className="h-1.5 w-1.5 rotate-45 bg-gold" aria-hidden />{t.hero.experience}
-            </p>
-            <div className="mt-9 flex flex-col gap-3 sm:mt-10 sm:flex-row">
-              <ButtonLink href={`/${lang}/appointment/`} variant="dark" className="max-sm:py-4">{t.hero.ctaBook}</ButtonLink>
-              <ButtonLink href={`/${lang}/services/`} variant="outline">{t.hero.ctaServices}</ButtonLink>
+      {/* 1 · HERO – editorial: masaüstünde metin + gerçek salon fotoğrafı, mobilde fotoğraf üzerinde metin */}
+      <section className="relative isolate overflow-hidden bg-ink lg:bg-cream">
+        <div className="lg:grid lg:min-h-[min(88vh,860px)] lg:grid-cols-[minmax(0,1.05fr)_minmax(0,.95fr)]">
+          <div className="absolute inset-0 -z-10 lg:relative lg:inset-auto lg:z-0 lg:order-2">
+            <Picture src={site.heroImage} alt={h.heroAlt} priority
+              sizes="(min-width:1024px) 46vw, 100vw" className="block h-full w-full"
+              imgClassName="h-full w-full object-cover object-center motion-safe:animate-slowZoom lg:absolute lg:inset-0" />
+            <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/70 to-ink/25 lg:hidden" aria-hidden />
+          </div>
+          <div className="container-site flex min-h-[calc(100svh-64px-62px)] items-end pb-10 pt-24 sm:min-h-[80vh] sm:items-center lg:min-h-0 lg:max-w-none lg:items-center lg:py-20 lg:pl-[max(2rem,calc((100vw-80rem)/2+2rem))] lg:pr-16">
+            <div className="max-w-xl motion-safe:animate-fadeUp text-center text-cream sm:text-left lg:text-ink">
+              <h1 className="font-serif font-normal">
+                <span className="block text-[clamp(44px,13.5vw,60px)] leading-none tracking-[0.14em] lg:text-[clamp(64px,6vw,88px)]">JASMINE</span>
+                <span className="mt-4 flex items-center justify-center gap-4 sm:justify-start">
+                  <span className="h-px w-10 bg-current opacity-60" aria-hidden />
+                  <span className="font-sans text-base font-normal tracking-[0.5em] sm:text-lg">COIFFEUR</span>
+                  <span className="h-px w-10 bg-current opacity-60" aria-hidden />
+                </span>
+                <span className="mt-5 block font-sans text-[11px] font-medium tracking-luxe text-gold-light sm:text-xs lg:text-gold-dark">HAIR DESIGN &amp; BEAUTY CENTER</span>
+              </h1>
+              <p className="mt-7 font-serif text-[24px] italic leading-snug text-cream/90 sm:text-[30px] lg:text-ink-soft">{t.hero.slogan}</p>
+              <p className="mt-5 inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.24em] text-cream/75 lg:text-mink-dark">
+                <span className="h-1.5 w-1.5 rotate-45 bg-gold" aria-hidden />{t.hero.experience}
+              </p>
+              <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+                <Link href={`/${lang}/appointment/`}
+                  className="inline-flex min-h-[52px] items-center justify-center bg-gold px-8 text-[11px] font-semibold uppercase tracking-[0.22em] text-ink transition-colors hover:bg-gold-light lg:bg-ink lg:text-cream lg:hover:bg-ink-soft">
+                  {t.hero.ctaBook}
+                </Link>
+                <Link href={`/${lang}/services/`}
+                  className="inline-flex min-h-[52px] items-center justify-center border border-cream/60 px-8 text-[11px] font-semibold uppercase tracking-[0.22em] text-cream transition-colors hover:bg-cream hover:text-ink lg:border-ink/70 lg:text-ink lg:hover:bg-ink lg:hover:text-cream">
+                  {t.hero.ctaServices}
+                </Link>
+              </div>
             </div>
           </div>
         </div>
@@ -96,45 +105,27 @@ export default async function HomePage({ params }: LangParams) {
         </section>
       )}
 
-      {/* 2 · MARKA TANITIMI */}
-      <section className="section">
-        <div className="container-site grid items-center gap-14 lg:grid-cols-2">
-          <div className="reveal relative mx-auto w-full max-w-md">
-            <div className="absolute -inset-4 border border-gold/50" aria-hidden />
-            <div className="relative flex aspect-[4/5] items-center justify-center bg-ink p-10">
-              <Logo alt="Jasmine Coiffeur – Yasemin BEYAZ" sizes="(min-width:1024px) 360px, 280px" className="w-full" />
-            </div>
-          </div>
-          <div>
-            <SectionHeading eyebrow={h.introEyebrow} title={h.introTitle} align="left" />
-            <p className="reveal text-[15px] leading-[1.9] text-ink-soft">{h.introText}</p>
-            <div className="reveal mt-8">
-              <Link href={`/${lang}/about/`} className="group inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-ink">
-                {t.nav.about} <ArrowIcon className="h-4 w-4 text-gold transition-transform group-hover:translate-x-1" />
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 2b · SALON TURU (gerçek salon videosu) */}
-      <section className="section bg-cream-deep" aria-label={h.tourTitle}>
-        <div className="container-site grid items-center gap-12 lg:grid-cols-[minmax(0,380px)_1fr] lg:gap-20">
+      {/* 2 · KURUCU VE SALON HİKÂYESİ (gerçek salon videosu) */}
+      <section className="section" aria-labelledby="story">
+        <div className="container-site grid items-center gap-12 lg:grid-cols-[minmax(0,360px)_minmax(0,1fr)] lg:gap-20 xl:grid-cols-[minmax(0,400px)_minmax(0,1fr)]">
           <div className="reveal mx-auto w-full max-w-[300px] lg:max-w-none">
-            <SalonVideo
-              src={asset("/video/salon-turu.mp4")}
-              poster={asset("/images/salon/video-kapak.jpg")}
-              label={h.tourVideoLabel}
-              playLabel={h.tourPlay}
-              pauseLabel={h.tourPause}
-            />
+            <SalonVideo src={asset("/video/salon-turu.mp4")} poster={asset("/images/salon/video-kapak.jpg")}
+              label={h.tourVideoLabel} playLabel={h.tourPlay} pauseLabel={h.tourPause} />
           </div>
-          <div>
-            <SectionHeading eyebrow={h.tourEyebrow} title={h.tourTitle} align="left" />
-            <p className="reveal max-w-xl text-[15px] leading-[1.9] text-ink-soft">{h.tourText}</p>
-            <div className="reveal mt-8">
-              <Link href={`/${lang}/gallery/`} className="group inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-ink">
-                {h.tourCta} <ArrowIcon className="h-4 w-4 text-gold transition-transform group-hover:translate-x-1" />
+          <div className="max-w-2xl">
+            <p className="reveal mb-4 text-[11px] font-medium uppercase tracking-luxe text-gold-dark">{h.storyEyebrow}</p>
+            <h2 id="story" className="reveal font-serif text-4xl font-medium leading-[1.1] text-ink sm:text-5xl">{h.introTitle}</h2>
+            <div className="reveal my-7 h-px w-16 bg-gold" aria-hidden />
+            <p className="reveal text-[16px] leading-[1.85] text-ink-soft">{h.introText}</p>
+            <p className="reveal mt-8 font-serif text-2xl italic text-ink">Yasemin Beyaz
+              <span className="ml-3 align-middle font-sans text-[11px] not-italic uppercase tracking-[0.22em] text-mink-dark">{h.founderRole}</span>
+            </p>
+            <div className="reveal mt-9 flex flex-wrap gap-x-8 gap-y-4">
+              <Link href={`/${lang}/about/`} className="group inline-flex min-h-[44px] items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-ink">
+                {t.nav.about} <ArrowIcon className="h-4 w-4 text-gold-dark transition-transform group-hover:translate-x-1" />
+              </Link>
+              <Link href={`/${lang}/gallery/`} className="group inline-flex min-h-[44px] items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-ink">
+                {h.tourCta} <ArrowIcon className="h-4 w-4 text-gold-dark transition-transform group-hover:translate-x-1" />
               </Link>
             </div>
           </div>
@@ -271,86 +262,42 @@ export default async function HomePage({ params }: LangParams) {
         </div>
       </section>
 
-      {/* 8 · ÖNCESİ / SONRASI */}
-      <section className="section">
-        <div className="container-site">
-          <SectionHeading eyebrow={t.nav.gallery} title={h.beforeAfterTitle} text={beforeAfter.length ? undefined : h.beforeAfterText} />
-          <div className="mt-12">
-            {beforeAfter.length > 0 ? (
-              <Gallery items={beforeAfter.slice(0, 6)} t={t.gallery} categories={[]} instagram={site.social.instagram} showFilter={false} />
-            ) : (
-              <div className="reveal mx-auto grid max-w-3xl grid-cols-2 gap-4">
-                {[t.gallery.before, t.gallery.after].map((x) => (
-                  <div key={x} className="flex aspect-[4/5] items-end border border-dashed border-gold/50 bg-cream-deep/70 p-5">
-                    <span className="text-[11px] uppercase tracking-luxe text-mink-dark">{x}</span>
-                  </div>
-                ))}
+      {/* 8 · GERÇEK PORTFÖY – yalnızca gerçek fotoğraf varsa görünür */}
+      {portfolio.length > 0 && (
+        <section className="section">
+          <div className="container-site">
+            <SectionHeading eyebrow={h.portfolioEyebrow} title={h.portfolioTitle} text={h.portfolioText} />
+            <div className="mt-12">
+              <Gallery items={portfolio} t={t.gallery} categories={[]} instagram={site.social.instagram} showFilter={false} />
+              <div className="mt-10 text-center">
+                <ButtonLink href={`/${lang}/gallery/`} variant="outline">{t.nav.gallery}</ButtonLink>
               </div>
-            )}
-            <div className="mt-10 text-center">
-              <ButtonLink href={`/${lang}/gallery/`} variant="outline">{t.nav.gallery}</ButtonLink>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
-      {/* 9 · MÜŞTERİ YORUMLARI */}
+      {/* 9 · GERÇEK MÜŞTERİ YORUMLARI */}
       <Testimonials lang={lang} t={t.testimonials} items={testimonials} />
 
-      {/* 10 · FİYAT BİLGİSİ */}
-      <section className="section">
-        <div className="container-site">
-          <div className="reveal mx-auto max-w-4xl border border-gold/40 p-10 text-center sm:p-16">
-            <SectionHeading title={h.pricesTitle} text={h.pricesText} />
-            <p className="mx-auto mt-2 max-w-2xl text-[13px] italic text-mink-dark">{t.prices.disclaimer}</p>
-            <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
-              <ButtonLink href={`/${lang}/prices/`} variant="dark">{h.pricesCta}</ButtonLink>
-              <ButtonLink href={waLink(t.wa.askGeneral)} variant="outline"><WhatsAppIcon className="h-4 w-4" />{t.prices.ask}</ButtonLink>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 11 · WHATSAPP RANDEVU */}
-      <section className="bg-ink text-cream">
-        <div className="container-site flex flex-col items-center gap-8 py-16 text-center lg:flex-row lg:justify-between lg:text-left">
+      {/* 10 · RANDEVU VE İLETİŞİM */}
+      <section className="bg-ink text-cream" aria-labelledby="book">
+        <div className="container-site grid gap-10 py-16 sm:py-20 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:items-center lg:gap-16">
           <div className="reveal max-w-2xl">
-            <h2 className="font-serif text-4xl">{h.waTitle}</h2>
-            <p className="mt-4 text-[15px] text-cream/70">{h.waText}</p>
+            <h2 id="book" className="font-serif text-4xl leading-tight sm:text-5xl">{h.contactTitle}</h2>
+            <p className="mt-5 text-[15px] leading-relaxed text-cream/75">{h.contactText}</p>
+            <p className="mt-3 text-[13px] leading-relaxed text-cream/60">{h.pricesText}</p>
           </div>
-          <div className="reveal flex flex-col gap-3 sm:flex-row">
-            <ButtonLink href={waLink(t.wa.book)} variant="wa"><WhatsAppIcon className="h-5 w-5" />WhatsApp</ButtonLink>
-            <ButtonLink href={`/${lang}/appointment/`} variant="outlineLight">{t.form.title}</ButtonLink>
-          </div>
-        </div>
-      </section>
-
-      {/* 12 · INSTAGRAM & YOUTUBE */}
-      <section className="section">
-        <div className="container-site">
-          <SectionHeading eyebrow="@jasminecoiffeur" title={h.socialTitle} text={h.socialText} />
-          <div className="mx-auto mt-12 grid max-w-4xl gap-6 sm:grid-cols-2">
-            {[
-              { href: site.social.instagram, name: "Instagram", handle: "@jasminecoiffeur", Icon: InstagramIcon },
-              { href: site.social.youtube, name: "YouTube", handle: "@jasminekuafor9553", Icon: YouTubeIcon },
-            ].map(({ href, name, handle, Icon }) => (
-              <a key={name} href={href} target="_blank" rel="noopener noreferrer"
-                className="reveal group flex items-center gap-6 border border-mink/20 bg-white/60 p-8 transition-colors hover:border-gold">
-                <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-ink text-gold-light transition-colors group-hover:bg-gold group-hover:text-ink">
-                  <Icon className="h-7 w-7" />
-                </span>
-                <span>
-                  <span className="block font-serif text-3xl text-ink">{name}</span>
-                  <span className="text-[13px] text-mink-dark">{handle}</span>
-                </span>
-                <ArrowIcon className="ml-auto h-5 w-5 text-gold transition-transform group-hover:translate-x-1" />
-              </a>
-            ))}
+          <div className="reveal grid gap-3 sm:grid-cols-2">
+            <ButtonLink href={waLink(t.wa.book)} variant="wa" className="min-h-[52px]"><WhatsAppIcon className="h-5 w-5" />WhatsApp</ButtonLink>
+            <ButtonLink href={`/${lang}/appointment/`} variant="gold" className="min-h-[52px]">{t.form.title}</ButtonLink>
+            <ButtonLink href={telHref()} variant="outlineLight" className="min-h-[52px]"><PhoneIcon className="h-4 w-4" />{site.phoneDisplay}</ButtonLink>
+            <ButtonLink href={`/${lang}/prices/`} variant="outlineLight" className="min-h-[52px]">{h.pricesCta}</ButtonLink>
           </div>
         </div>
       </section>
 
-      {/* SIK SORULAN SORULAR */}
+      {/* 11 · SIK SORULAN SORULAR */}
       <section className="section" aria-labelledby="faq">
         <div className="container-site max-w-3xl">
           <h2 id="faq" className="reveal text-center font-serif text-4xl text-ink sm:text-5xl">{hs.faqTitle}</h2>
@@ -373,7 +320,7 @@ export default async function HomePage({ params }: LangParams) {
         }} />
       </section>
 
-      {/* 13 · GOOGLE HARİTALAR */}
+      {/* 12 · KONUM VE İLETİŞİM */}
       <section className="bg-cream-deep" aria-labelledby="visit">
         <div className="grid lg:grid-cols-[1fr_1.4fr]">
           <div className="container-site py-16 lg:max-w-none lg:px-16">

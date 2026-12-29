@@ -1,5 +1,5 @@
 {
-  "_bilgi": "Fotoğrafları panelden ekleyin. category değerleri (10 hizmet kategorisi + salon): hair-cut-design, hair-coloring, hair-care-repair, styling-special, brows-lashes, skin-care, hands-feet, makeup, waxing, bridal-packages, salon. type: 'photo' veya öncesi/sonrası için 'before-after' (before ve after alanlarını doldurun).",
+  "_bilgi": "Fotoğrafları panelden ekleyin. category değerleri: haircut, balayage, ombre, highlights, coloring, keratin, hair-care, bridal, makeup, nails, skin-care, salon. type: 'photo' veya öncesi/sonrası için 'before-after'.",
   "items": [
     {
       "type": "photo",

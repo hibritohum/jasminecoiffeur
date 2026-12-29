@@ -1,11 +1,22 @@
-@import "@fontsource/cormorant-garamond/400.css";
-@import "@fontsource/cormorant-garamond/500.css";
-@import "@fontsource/cormorant-garamond/600.css";
-@import "@fontsource/cormorant-garamond/400-italic.css";
-@import "@fontsource/montserrat/300.css";
-@import "@fontsource/montserrat/400.css";
-@import "@fontsource/montserrat/500.css";
-@import "@fontsource/montserrat/600.css";
+/* Yalnızca kullanılan ağırlıklar ve Türkçe/İngilizce/Almanca (latin, latin-ext) ile Rusça (cyrillic) alt kümeleri */
+@import "@fontsource/cormorant-garamond/latin-400.css";
+@import "@fontsource/cormorant-garamond/latin-500.css";
+@import "@fontsource/cormorant-garamond/latin-400-italic.css";
+@import "@fontsource/montserrat/latin-400.css";
+@import "@fontsource/montserrat/latin-500.css";
+@import "@fontsource/montserrat/latin-600.css";
+@import "@fontsource/cormorant-garamond/latin-ext-400.css";
+@import "@fontsource/cormorant-garamond/latin-ext-500.css";
+@import "@fontsource/cormorant-garamond/latin-ext-400-italic.css";
+@import "@fontsource/montserrat/latin-ext-400.css";
+@import "@fontsource/montserrat/latin-ext-500.css";
+@import "@fontsource/montserrat/latin-ext-600.css";
+@import "@fontsource/cormorant-garamond/cyrillic-400.css";
+@import "@fontsource/cormorant-garamond/cyrillic-500.css";
+@import "@fontsource/cormorant-garamond/cyrillic-400-italic.css";
+@import "@fontsource/montserrat/cyrillic-400.css";
+@import "@fontsource/montserrat/cyrillic-500.css";
+@import "@fontsource/montserrat/cyrillic-600.css";
 
 /* Yazı tipi yüklenirken ölçüleri eşleşen yedek yazı tipi: metin kayması (CLS) olmaz */
 @font-face { font-family: "Montserrat Fallback"; src: local("Arial"), local("Liberation Sans"), local("Helvetica"), local("Roboto");
@@ -21,13 +32,18 @@
   html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
   body { @apply bg-cream font-sans text-ink antialiased; font-weight: 400; }
   /* Telefonda alttaki sabit Ara · WhatsApp · Randevu çubuğu için boşluk */
-  @media (max-width: 767.98px) { body { padding-bottom: calc(62px + env(safe-area-inset-bottom)); } }
-  ::selection { background: #E6D3B3; color: #15120F; }
-  :focus-visible { outline: 2px solid #B8924A; outline-offset: 3px; }
+  @media (max-width: 767.98px) {
+    body { padding-bottom: calc(62px + env(safe-area-inset-bottom)); }
+    /* Klavye odağı ve kaydırma: öğeler üstteki menünün ya da alttaki çubuğun arkasında kalmasın (WCAG 2.4.11) */
+    html { scroll-padding-top: 120px; scroll-padding-bottom: calc(80px + env(safe-area-inset-bottom)); }
+  }
+  ::selection { background: #E3D3B5; color: #171615; }
+  :focus-visible { outline: 2px solid #C5A46A; outline-offset: 3px; }
   [id] { scroll-margin-top: 110px; }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+    .js .reveal { opacity: 1 !important; transform: none !important; }
   }
 }
 
@@ -35,7 +51,7 @@
   .container-site { @apply mx-auto w-full max-w-site px-5 sm:px-8; }
   .section { @apply py-16 sm:py-28; }
   .font-serif { font-variant-numeric: lining-nums; }
-  .hairline { background: linear-gradient(90deg, transparent, #B8924A 20%, #B8924A 80%, transparent); height: 1px; }
+  .hairline { background: linear-gradient(90deg, transparent, #C5A46A 20%, #C5A46A 80%, transparent); height: 1px; }
   .prose-lux p { @apply mb-5 text-[15px] leading-[1.85] text-ink-soft; }
 }
 

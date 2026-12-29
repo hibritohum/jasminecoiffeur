@@ -20,6 +20,8 @@ const nextConfig = {
   },
   poweredByHeader: false,
   reactStrictMode: true,
+  // CSS doğrudan HTML içine yazılır: ilk görüntü için ayrı CSS dosyası beklenmez (LCP iyileşir)
+  experimental: { inlineCss: true },
 };
 
 export default nextConfig;

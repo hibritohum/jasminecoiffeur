@@ -55,7 +55,7 @@ export default function Gallery({ items, t, categories, instagram, showFilter = 
       {showFilter && (
         <div role="group" aria-label={t.title}
           className="-mx-5 mb-10 flex gap-2 overflow-x-auto px-5 pb-2 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0 sm:pb-0">
-          {["all", "before-after", ...categories].map((c) => (
+          {["all", "before-after", ...categories].filter((c) => c === "all" || counts[c] > 0).map((c) => (
             <button key={c} type="button" onClick={() => setFilter(c)} aria-pressed={filter === c}
               className={`shrink-0 whitespace-nowrap border px-4 py-2 text-[11px] font-medium uppercase tracking-[0.16em] transition-colors ${filter === c ? "border-ink bg-ink text-cream" : "border-mink/30 text-ink-soft hover:border-ink"}`}>
               {c === "all" ? t.all : label(c)}

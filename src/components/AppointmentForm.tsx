@@ -206,7 +206,7 @@ export default function AppointmentForm({ lang, t, cats, idPrefix = "f" }: {
       </div>
       <div className="sm:col-span-2">
         <label className="flex items-start gap-3 text-[13px] leading-relaxed text-ink-soft">
-          <input id={id("consent")} name="consent" type="checkbox" className="mt-0.5 h-5 w-5 shrink-0 accent-[#8C6B2F]" {...aria("consent")} />
+          <input id={id("consent")} name="consent" type="checkbox" className="mt-0.5 h-5 w-5 shrink-0 accent-[#7D6130]" {...aria("consent")} />
           <span>{t.consent}{" "}
             <Link href={`/${lang}/privacy/#kvkk`} className="underline decoration-gold underline-offset-4 hover:text-gold-dark">{t.consentLink}</Link>
           </span>

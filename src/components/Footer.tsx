@@ -70,7 +70,7 @@ export default function Footer({ lang, t }: { lang: Locale; t: Dictionary }) {
       </div>
       <div className="border-t border-cream/10">
         <div className="mx-auto flex max-w-site flex-col gap-3 px-5 py-6 text-[11px] text-cream/70 sm:flex-row sm:items-center sm:justify-between sm:px-8">
-          <p>© {year} Jasmine Coiffeur · Yasemin BEYAZ. {t.footer.rights}</p>
+          <p>© {year} Jasmine Coiffeur · Yasemin Beyaz. {t.footer.rights}</p>
           <div className="flex flex-wrap gap-x-5 gap-y-2">
             <Link href={`/${lang}/privacy/`} className="text-cream/60 hover:text-gold-light">{t.footer.legal}</Link>
             <Link href={`/${lang}/privacy/#cookies`} className="text-cream/60 hover:text-gold-light">{t.footer.cookies}</Link>

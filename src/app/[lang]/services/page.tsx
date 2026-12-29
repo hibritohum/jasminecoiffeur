@@ -55,14 +55,14 @@ export default async function ServicesPage({ params }: LangParams) {
                       <p className="mt-2.5 text-[12px] leading-relaxed text-mink-dark sm:mt-3">{c.items.slice(0, 5).map((it) => pick(it.name, lang)).join(" · ")}{c.items.length > 5 ? " …" : ""}</p>
                     </div>
                   </Link>
-                  <div className="mt-5 flex gap-2 max-sm:px-5 max-sm:pb-5">
+                  <div className="mt-5 flex flex-wrap gap-2 max-sm:px-5 max-sm:pb-5">
                     <Link href={`/${lang}/services/${c.slug}/`}
-                      className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 whitespace-nowrap bg-ink px-3 text-[10.5px] font-semibold uppercase tracking-[0.14em] sm:text-[11px] sm:tracking-[0.18em] text-cream transition-colors hover:bg-ink-soft sm:flex-none sm:bg-transparent sm:px-0 sm:text-gold-dark sm:hover:bg-transparent">
+                      className="inline-flex min-h-[44px] flex-1 basis-[150px] items-center justify-center gap-2 whitespace-nowrap bg-ink px-3 text-[10.5px] font-semibold uppercase tracking-[0.14em] sm:text-[11px] sm:tracking-[0.18em] text-cream transition-colors hover:bg-ink-soft sm:flex-none sm:bg-transparent sm:px-0 sm:text-gold-dark sm:hover:bg-transparent">
                       {t.services.explore} <ArrowIcon className="h-4 w-4" />
                     </Link>
                     <a href={waLink(fill(t.wa.askPrice, { service: lang === "tr" || name === tr ? name : `${name} (${tr})` }))} target="_blank" rel="noopener noreferrer"
                       aria-label={`${t.prices.ask}: ${name}`}
-                      className="inline-flex min-h-[44px] items-center justify-center gap-2 whitespace-nowrap border border-[#1F7A4D]/50 px-3 text-[10.5px] font-semibold uppercase tracking-[0.14em] sm:text-[11px] text-[#1F7A4D] transition-colors hover:bg-[#1F7A4D] hover:text-white sm:ml-auto">
+                      className="inline-flex min-h-[44px] flex-1 basis-[150px] items-center justify-center gap-2 whitespace-nowrap border border-[#1F7A4D]/50 px-3 sm:flex-none sm:basis-auto text-[10.5px] font-semibold uppercase tracking-[0.14em] sm:text-[11px] text-[#1F7A4D] transition-colors hover:bg-[#1F7A4D] hover:text-white sm:ml-auto">
                       <WhatsAppIcon className="h-4 w-4" />{t.prices.ask}
                     </a>
                   </div>

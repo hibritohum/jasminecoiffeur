@@ -49,7 +49,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   };
 }
 
-export const viewport: Viewport = { themeColor: "#15120F", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#171615", width: "device-width", initialScale: 1 };
 
 export default async function LangLayout({ children, params }: { children: ReactNode; params: Promise<{ lang: string }> }) {
   const { lang } = await params;
@@ -67,6 +67,8 @@ export default async function LangLayout({ children, params }: { children: React
         </a>
         <Header lang={l} nav={t.nav} />
         <main id="main">{children}</main>
+        {/* İlk ekrandaki .reveal öğeleri JS yüklenmeden görünür olsun (LCP gecikmesin) */}
+        <script dangerouslySetInnerHTML={{ __html: "(function(){var h=window.innerHeight;document.querySelectorAll('.reveal').forEach(function(e){if(e.getBoundingClientRect().top<h){e.style.transition='none';e.classList.add('is-in')}})})()" }} />
         <Footer lang={l} t={t} />
         <FloatingWhatsApp label={t.wa.float} message={t.wa.book} callLabel={t.contact.call} bookLabel={t.nav.book} bookHref={`/${l}/appointment/`} />
         <CookieConsent lang={l} t={t.cookie} />

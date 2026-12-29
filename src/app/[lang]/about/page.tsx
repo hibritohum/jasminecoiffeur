@@ -3,7 +3,7 @@ import { langParams, resolveLang, type LangParams } from "@/lib/page";
 import { breadcrumbSchema, pageMeta } from "@/lib/seo";
 import { absUrl, asset, site } from "@/lib/site";
 import PageHero from "@/components/PageHero";
-import Logo from "@/components/Logo";
+import Picture from "@/components/Picture";
 import SectionHeading from "@/components/SectionHeading";
 import { ButtonLink } from "@/components/Button";
 import JsonLd from "@/components/JsonLd";
@@ -24,15 +24,13 @@ export default async function AboutPage({ params }: LangParams) {
         crumbs={[{ href: `/${lang}/`, label: t.nav.home }, { href: `/${lang}/about/`, label: a.title }]} />
       <section className="section">
         <div className="container-site grid gap-16 lg:grid-cols-[1fr_1.15fr] lg:items-center">
-          <div className="reveal relative mx-auto w-full max-w-md">
-            <div className="absolute -inset-4 border border-gold/50" aria-hidden />
-            <div className="relative flex aspect-[4/5] flex-col items-center justify-center gap-6 bg-ink p-10 text-center">
-              <Logo alt="Jasmine Coiffeur logo" sizes="(min-width:1024px) 360px, 280px" className="w-full" />
-              <p className="text-[11px] uppercase tracking-luxe text-cream/60">{a.ownerLabel} · {site.owner}</p>
-            </div>
-          </div>
+          <figure className="relative mx-auto w-full max-w-md">
+            <div className="absolute -inset-3 border border-gold/40" aria-hidden />
+            <Picture src="/images/gallery/salon-resepsiyon.jpg" alt={t.gallery.categories.salon + " – Jasmine Coiffeur Kemer"} priority
+              sizes="(min-width:1024px) 420px, 90vw" className="relative block aspect-[4/5] overflow-hidden bg-beige" imgClassName="h-full w-full object-cover" />
+            <figcaption className="relative mt-5 text-center text-[11px] uppercase tracking-luxe text-mink-dark">{a.ownerLabel} · {site.owner}</figcaption>
+          </figure>
           <div className="prose-lux">
-            <p className="reveal mb-8 font-serif text-3xl leading-snug text-ink sm:text-4xl">{a.lead}</p>
             {a.paragraphs.map((p) => <p key={p} className="reveal">{p}</p>)}
           </div>
         </div>
