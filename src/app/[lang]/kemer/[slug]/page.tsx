@@ -10,6 +10,7 @@ import { absUrl, site } from "@/lib/site";
 import { waLink } from "@/lib/whatsapp";
 import { getNeighborhood, neighborhoods } from "@/data/neighborhoods";
 import PageHero from "@/components/PageHero";
+import ServiceVisual from "@/components/ServiceVisual";
 import MapEmbed from "@/components/MapEmbed";
 import JsonLd from "@/components/JsonLd";
 import { ButtonLink } from "@/components/Button";
@@ -63,6 +64,15 @@ export default async function AreaPage({ params }: P) {
             </div>
           </div>
           <aside>
+            {(() => {
+              const first = getCategory(n.popular[0]);
+              return first ? (
+                <Link href={`/${lang}/services/${first.slug}/`} className="group mb-8 block">
+                  <ServiceVisual image={first.image} stockKey={first.slug} icon={first.icon} alt={`${pick(first.name, lang)} – Jasmine Coiffeur Kemer`}
+                    label={t.services.photoSoon} className="aspect-[4/3]" sizes="(min-width:1024px) 380px, 100vw" />
+                </Link>
+              ) : null;
+            })()}
             <h2 className="text-[11px] font-semibold uppercase tracking-luxe text-gold-dark">{t.local.popular}</h2>
             <ul className="mt-5 divide-y divide-mink/20 border-y border-mink/20">
               {n.popular.map((s) => {
