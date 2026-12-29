@@ -6,6 +6,7 @@ import { fill } from "@/i18n/dictionaries";
 import { resolveLang } from "@/lib/page";
 import { breadcrumbSchema, pageMeta } from "@/lib/seo";
 import { categories, getCategory, priceFor } from "@/lib/content";
+import { priceNote } from "@/data/price-notes";
 import { absUrl } from "@/lib/site";
 import { waLink } from "@/lib/whatsapp";
 import { categorySeo } from "@/data/seo-categories";
@@ -117,7 +118,7 @@ export default async function ServiceCategoryPage({ params }: P) {
               );
             })}
           </ul>
-          <p className="mx-auto mt-10 max-w-2xl text-center text-[13px] italic text-mink-dark">{t.prices.disclaimer}</p>
+          <p className="mx-auto mt-10 max-w-2xl text-center text-[13px] italic text-mink-dark">{priceNote(c.slug, lang) ?? t.prices.disclaimer}</p>
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
             <ButtonLink href={waLink(fill(t.wa.bookService, { service: withTr(name, pick(c.name, "tr")) }))} variant="wa"><WhatsAppIcon className="h-4 w-4" />{t.services.bookCategory}</ButtonLink>
             <ButtonLink href={`/${lang}/prices/#${c.slug}`} variant="outline">{t.nav.prices}</ButtonLink>

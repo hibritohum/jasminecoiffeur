@@ -117,7 +117,7 @@ const tr = {
   prices: {
     title: "Fiyat Bilgisi",
     intro: "Hizmet kategorilerine göre fiyat bilgimiz. Fiyatı belirtilmeyen uygulamalar için WhatsApp'tan bize yazabilirsiniz.",
-    disclaimer: "Uygulama fiyatları saç uzunluğu, saç yoğunluğu, kullanılan ürünler ve işlem kapsamına göre değişiklik gösterebilir. Güncel fiyat bilgisi için bizimle iletişime geçebilirsiniz.",
+    disclaimer: "Fiyatlar hizmetin türüne ve kapsamına göre değişebilir; fiyatı belirleyen etkenleri her kategorinin altında bulabilirsiniz. Güncel fiyat bilgisi için bizimle iletişime geçebilirsiniz.",
     ask: "Fiyat sor",
     onRequest: "Bilgi için sorun",
     service: "Hizmet",
@@ -363,7 +363,7 @@ const en: Dictionary = {
   prices: {
     title: "Prices",
     intro: "Our prices by service category. For services without a listed price, just message us on WhatsApp.",
-    disclaimer: "Prices may vary depending on hair length, hair density, the products used and the scope of the service. Please contact us for current prices.",
+    disclaimer: "Prices vary with the type and scope of each service; the factors that apply are listed under each category. Please contact us for current prices.",
     ask: "Ask price",
     onRequest: "On request",
     service: "Service",
@@ -607,7 +607,7 @@ const ru: Dictionary = {
   prices: {
     title: "Цены",
     intro: "Цены по категориям услуг. Если цена не указана — напишите нам в WhatsApp.",
-    disclaimer: "Стоимость процедур может меняться в зависимости от длины и густоты волос, используемых средств и объёма работы. Актуальные цены уточняйте у нас.",
+    disclaimer: "Стоимость зависит от вида и объёма услуги; что влияет на цену, указано в каждой категории. Актуальные цены уточняйте у нас.",
     ask: "Узнать цену",
     onRequest: "По запросу",
     service: "Услуга",
@@ -851,7 +851,7 @@ const de: Dictionary = {
   prices: {
     title: "Preise",
     intro: "Unsere Preise nach Leistungsbereichen. Für Leistungen ohne Preisangabe schreiben Sie uns einfach per WhatsApp.",
-    disclaimer: "Die Preise können je nach Haarlänge, Haardichte, verwendeten Produkten und Umfang der Behandlung variieren. Für aktuelle Preise kontaktieren Sie uns bitte.",
+    disclaimer: "Die Preise hängen von Art und Umfang der jeweiligen Leistung ab; die maßgeblichen Faktoren finden Sie bei jeder Kategorie. Für aktuelle Preise kontaktieren Sie uns bitte.",
     ask: "Preis anfragen",
     onRequest: "Auf Anfrage",
     service: "Leistung",

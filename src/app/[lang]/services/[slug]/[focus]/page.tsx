@@ -6,6 +6,7 @@ import { fill } from "@/i18n/dictionaries";
 import { resolveLang } from "@/lib/page";
 import { breadcrumbSchema, pageMeta } from "@/lib/seo";
 import { categories, getCategory, priceFor } from "@/lib/content";
+import { priceNote } from "@/data/price-notes";
 import { absUrl } from "@/lib/site";
 import { waLink } from "@/lib/whatsapp";
 import { focusServices, getFocus } from "@/data/focus-services";
@@ -84,7 +85,7 @@ export default async function FocusPage({ params }: P) {
                     );
                   })}
                 </ul>
-                <p className="mt-4 !text-[13px] italic text-mink-dark">{t.prices.disclaimer}</p>
+                <p className="mt-4 !text-[13px] italic text-mink-dark">{priceNote(c.slug, lang) ?? t.prices.disclaimer}</p>
               </>
             )}
           </article>

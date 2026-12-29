@@ -7,6 +7,7 @@ import { breadcrumbSchema, pageMeta } from "@/lib/seo";
 import { categories, priceFor } from "@/lib/content";
 import { absUrl } from "@/lib/site";
 import { waLink } from "@/lib/whatsapp";
+import { priceNote } from "@/data/price-notes";
 import AccordionHelper from "@/components/AccordionHelper";
 import PageHero from "@/components/PageHero";
 import JsonLd from "@/components/JsonLd";
@@ -55,6 +56,7 @@ export default async function PricesPage({ params }: LangParams) {
                     </span>
                   </summary>
                   <div className="max-md:border-t max-md:border-mink/15 max-md:px-4 max-md:pb-2">
+                  {priceNote(c.slug, lang) && <p className="pb-1 pt-4 text-[13px] italic leading-relaxed text-mink-dark md:pb-2 md:pt-5">{priceNote(c.slug, lang)}</p>}
                   <table className="w-full text-left">
                     <caption className="sr-only">{cname}</caption>
                     <thead className="sr-only"><tr><th scope="col">{t.prices.service}</th><th scope="col">{t.prices.price}</th><th scope="col">WhatsApp</th></tr></thead>
