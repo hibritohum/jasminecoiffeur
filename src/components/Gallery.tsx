@@ -75,16 +75,26 @@ export default function Gallery({ items, t, categories, instagram, showFilter = 
           </a>
         </div>
       ) : (
-        <ul className="columns-2 gap-3 sm:gap-4 lg:columns-3">
-          {visible.map((it, i) => (
-            <li key={it.key} className="mb-3 break-inside-avoid sm:mb-4">
+        <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
+          {visible.map((it, i) => {
+            const n = visible.length;
+            // Eşit boyutlu hücreler: sütunlar arasında boşluk kalmaz. Tek kalan son görsel satırı doldurur.
+            const lastOddMobile = n % 2 === 1 && i === n - 1;
+            const lastOddDesk = n % 3 === 1 && i === n - 1;
+            const cell = [
+              lastOddMobile ? "col-span-2 aspect-[8/5]" : "aspect-[4/5]",
+              lastOddDesk ? "lg:col-span-3 lg:aspect-[12/5]" : "lg:col-span-1 lg:aspect-[4/5]",
+            ].join(" ");
+            const sizes = `${lastOddDesk ? "(min-width:1024px) 100vw" : "(min-width:1024px) 33vw"}, ${lastOddMobile ? "100vw" : "50vw"}`;
+            return (
+            <li key={it.key} className={cell}>
               <button type="button" onClick={() => open(i)} aria-label={`${t.open}: ${it.alt}`}
-                className="group relative block w-full overflow-hidden bg-beige focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold">
+                className="group relative block h-full w-full overflow-hidden bg-beige focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold">
                 <picture>
-                  {it.thumb.avif && <source type="image/avif" srcSet={it.thumb.avif} sizes="(min-width:1024px) 33vw, 50vw" />}
-                  {it.thumb.webp && <source type="image/webp" srcSet={it.thumb.webp} sizes="(min-width:1024px) 33vw, 50vw" />}
+                  {it.thumb.avif && <source type="image/avif" srcSet={it.thumb.avif} sizes={sizes} />}
+                  {it.thumb.webp && <source type="image/webp" srcSet={it.thumb.webp} sizes={sizes} />}
                   <img src={it.thumb.fallback} alt={it.alt} width={it.thumb.w} height={it.thumb.h} loading={showFilter && i < 2 ? "eager" : "lazy"} decoding="async"
-                    className="h-auto w-full transition-transform duration-[1200ms] group-hover:scale-105" />
+                    className="h-full w-full object-cover object-[50%_35%] transition-transform duration-[1200ms] group-hover:scale-105" />
                 </picture>
                 <span className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/70 to-transparent p-4 text-left text-xs uppercase tracking-[0.16em] text-cream opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
                   {it.type === "before-after" ? `${t.before} / ${t.after}` : label(it.category)}
@@ -93,7 +103,8 @@ export default function Gallery({ items, t, categories, instagram, showFilter = 
                 {it.sample && <span className="absolute left-3 top-3 bg-cream/90 px-2 py-1 text-[10px] uppercase tracking-[0.14em] text-ink">{t.sample}</span>}
               </button>
             </li>
-          ))}
+            );
+          })}
         </ul>
       )}
 
