@@ -81,6 +81,8 @@ content:
                 - { value: keratin, label: "Keratin" }
                 - { value: hair-care, label: "Saç bakımı" }
                 - { value: bridal, label: "Gelin saçı" }
+                - { value: updo, label: "Topuz ve şekillendirme" }
+                - { value: extension, label: "Kaynak saç" }
                 - { value: makeup, label: "Makyaj" }
                 - { value: nails, label: "Manikür ve protez tırnak" }
                 - { value: skin-care, label: "Cilt bakımı" }

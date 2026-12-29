@@ -83,7 +83,7 @@ export default function Gallery({ items, t, categories, instagram, showFilter = 
                 <picture>
                   {it.thumb.avif && <source type="image/avif" srcSet={it.thumb.avif} sizes="(min-width:1024px) 33vw, 50vw" />}
                   {it.thumb.webp && <source type="image/webp" srcSet={it.thumb.webp} sizes="(min-width:1024px) 33vw, 50vw" />}
-                  <img src={it.thumb.fallback} alt={it.alt} width={it.thumb.w} height={it.thumb.h} loading={i < 2 ? "eager" : "lazy"} decoding="async"
+                  <img src={it.thumb.fallback} alt={it.alt} width={it.thumb.w} height={it.thumb.h} loading={showFilter && i < 2 ? "eager" : "lazy"} decoding="async"
                     className="h-auto w-full transition-transform duration-[1200ms] group-hover:scale-105" />
                 </picture>
                 <span className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/70 to-transparent p-4 text-left text-[11px] uppercase tracking-[0.18em] text-cream opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">

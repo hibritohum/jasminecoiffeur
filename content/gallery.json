@@ -1,6 +1,270 @@
 {
-  "_bilgi": "Fotoğrafları panelden ekleyin. category değerleri: haircut, balayage, ombre, highlights, coloring, keratin, hair-care, bridal, makeup, nails, skin-care, salon. type: 'photo' veya öncesi/sonrası için 'before-after'.",
+  "_bilgi": "Fotoğrafları panelden ekleyin. category değerleri: haircut, balayage, ombre, highlights, coloring, keratin, hair-care, bridal, makeup, nails, skin-care, updo, extension, salon. type: 'photo' veya öncesi/sonrası için 'before-after'.",
   "items": [
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-balyaj-1.jpg",
+      "category": "balayage",
+      "alt": {
+        "tr": "Kemer Jasmine Coiffeur'da bal ve bej tonlarında balyaj",
+        "en": "Honey and beige balayage at Jasmine Coiffeur, Kemer",
+        "ru": "Балаяж в медово-бежевых тонах, Jasmine Coiffeur, Кемер",
+        "de": "Balayage in Honig- und Beigetönen bei Jasmine Coiffeur, Kemer"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-ombre-1.jpg",
+      "category": "ombre",
+      "alt": {
+        "tr": "Küllü ombre ve dalgalı fön",
+        "en": "Ash ombré with soft waves",
+        "ru": "Пепельное омбре с мягкими волнами",
+        "de": "Asch-Ombré mit weichen Wellen"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-gelin-orgu.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Aksesuarlı gelin örgüsü",
+        "en": "Bridal braid with hair accessories",
+        "ru": "Свадебная коса с украшениями",
+        "de": "Brautzopf mit Haarschmuck"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-renk-kizil-bob.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Bob kesimde bakır kızıl renk",
+        "en": "Copper red colour on a bob",
+        "ru": "Медно-рыжий цвет на стрижке боб",
+        "de": "Kupferrot auf einem Bob"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-rofle-1.jpg",
+      "category": "highlights",
+      "alt": {
+        "tr": "Sarı röfle ve dalgalı şekillendirme",
+        "en": "Blonde highlights with waves",
+        "ru": "Светлое мелирование с волнами",
+        "de": "Blonde Strähnen mit Wellen"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-balyaj-3.jpg",
+      "category": "balayage",
+      "alt": {
+        "tr": "Uzun saçta sıcak tonlu balyaj, Jasmine Coiffeur Kemer",
+        "en": "Warm-toned balayage on long hair, Jasmine Coiffeur Kemer",
+        "ru": "Тёплый балаяж на длинных волосах, Jasmine Coiffeur Кемер",
+        "de": "Warme Balayage auf langem Haar, Jasmine Coiffeur Kemer"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-gelin-topuz-2.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Taşlı tarakla dalgalı gelin topuzu",
+        "en": "Textured bridal updo with jewelled comb",
+        "ru": "Свадебный пучок с гребнем",
+        "de": "Brauthochsteckfrisur mit Schmuckkamm"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-kesim-bob.jpg",
+      "category": "haircut",
+      "alt": {
+        "tr": "Düz bob saç kesimi",
+        "en": "Straight bob haircut",
+        "ru": "Прямая стрижка боб",
+        "de": "Gerader Bob-Haarschnitt"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-ombre-2.jpg",
+      "category": "ombre",
+      "alt": {
+        "tr": "Kahveden bej tonlara ombre",
+        "en": "Ombré from brown to beige",
+        "ru": "Омбре от каштанового к бежевому",
+        "de": "Ombré von Braun zu Beige"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-renk-bordo.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Bordo saç renklendirme",
+        "en": "Burgundy hair colour",
+        "ru": "Окрашивание в бордовый цвет",
+        "de": "Bordeaux-Haarfarbe"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-sombre-1.jpg",
+      "category": "ombre",
+      "alt": {
+        "tr": "Katlı kesimde sombre",
+        "en": "Sombré on a layered cut",
+        "ru": "Сомбре на многослойной стрижке",
+        "de": "Sombré auf Stufenschnitt"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-topuz-2.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Ense topuzu, sarı tonlu saçta",
+        "en": "Low chignon on blonde hair",
+        "ru": "Низкий шиньон на светлых волосах",
+        "de": "Tiefer Chignon auf blondem Haar"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-balyaj-2.jpg",
+      "category": "balayage",
+      "alt": {
+        "tr": "Koyu kahve saçta doğal geçişli balyaj",
+        "en": "Natural blended balayage on dark brown hair",
+        "ru": "Балаяж с мягким переходом на тёмно-каштановых волосах",
+        "de": "Balayage mit weichem Übergang auf dunkelbraunem Haar"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-renk-acma-bob.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Bob kesimde açma ve sarı renk",
+        "en": "Lightening and blonde colour on a bob",
+        "ru": "Осветление и блонд на стрижке боб",
+        "de": "Aufhellung und Blond auf einem Bob"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-gelin-topuz-1.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Taç aksesuarlı gelin topuzu",
+        "en": "Bridal updo with hair accessory",
+        "ru": "Свадебный пучок с украшением",
+        "de": "Brauthochsteckfrisur mit Haarschmuck"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-ombre-3.jpg",
+      "category": "ombre",
+      "alt": {
+        "tr": "Düz kesimde küllü ombre",
+        "en": "Ash ombré on a straight cut",
+        "ru": "Пепельное омбре на прямой стрижке",
+        "de": "Asch-Ombré auf geradem Schnitt"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-rofle-2.jpg",
+      "category": "highlights",
+      "alt": {
+        "tr": "Kısa saçta küllü röfle",
+        "en": "Ash highlights on shorter hair",
+        "ru": "Пепельное мелирование на коротких волосах",
+        "de": "Aschige Strähnen auf kürzerem Haar"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-balyaj-4.jpg",
+      "category": "balayage",
+      "alt": {
+        "tr": "Küllü sarı uçlu balyaj",
+        "en": "Balayage with ash-blonde ends",
+        "ru": "Балаяж с пепельно-блондовыми концами",
+        "de": "Balayage mit aschblonden Spitzen"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-renk-bej-blond.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Bej sarı saç renklendirme",
+        "en": "Beige blonde hair colour",
+        "ru": "Окрашивание в бежевый блонд",
+        "de": "Beigeblonde Haarfarbe"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-topuz-1.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Burgu topuz modeli",
+        "en": "Twisted updo",
+        "ru": "Пучок со жгутами",
+        "de": "Gedrehte Hochsteckfrisur"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-kaynak-sac-1.jpg",
+      "category": "extension",
+      "alt": {
+        "tr": "Mikro kaynak saç ile uzun ve hacimli görünüm",
+        "en": "Micro hair extensions for length and volume",
+        "ru": "Микро-наращивание для длины и объёма",
+        "de": "Mikro-Extensions für Länge und Volumen"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-balyaj-5.jpg",
+      "category": "balayage",
+      "alt": {
+        "tr": "Düz saçta bej balyaj",
+        "en": "Beige balayage on straight hair",
+        "ru": "Бежевый балаяж на прямых волосах",
+        "de": "Beige Balayage auf glattem Haar"
+      },
+      "sample": false
+    },
     {
       "type": "photo",
       "src": "/images/gallery/salon-vitrin.jpg",

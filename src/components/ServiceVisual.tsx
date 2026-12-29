@@ -1,16 +1,18 @@
 import manifest from "@/generated/images.json";
 import Picture from "./Picture";
 import { CategoryIcon } from "./Icons";
+import { realImages } from "@/data/real-images";
 
 const m = manifest as Record<string, unknown>;
 
-/** Hizmet görseli. Öncelik: işletmenin kendi fotoğrafı (image) → hizmet görseli (stockKey, content/stock-images.json)
+/** Hizmet görseli. Öncelik: panelden yüklenen fotoğraf (image) → salonun Instagram'dan seçilmiş gerçek fotoğrafı (realImages) → temsili görsel (stockKey, content/stock-images.json)
  *  → zarif çizim. Galeri ve öncesi/sonrası bölümleri bu bileşeni kullanmaz. */
 export default function ServiceVisual({
   image, stockKey, icon, alt, label, className = "", sizes,
 }: { image?: string; stockKey?: string; icon: string; alt: string; label: string; className?: string; sizes?: string }) {
   const stock = stockKey ? `/images/stock/${stockKey}.jpg` : "";
-  const src = image || (stock && m[stock] ? stock : "");
+  const real = stockKey ? realImages[stockKey] : "";
+  const src = image || (real && m[real] ? real : "") || (stock && m[stock] ? stock : "");
   if (src) {
     return (
       <Picture src={src} alt={alt} sizes={sizes} className={`block overflow-hidden bg-beige ${className}`}

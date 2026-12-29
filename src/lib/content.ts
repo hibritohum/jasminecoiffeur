@@ -31,7 +31,7 @@ export const testimonials = (testimonialsData as { testimonials: Testimonial[] }
 
 export const galleryCategories = [
   "haircut", "balayage", "ombre", "highlights", "coloring", "keratin",
-  "hair-care", "bridal", "makeup", "nails", "skin-care", "salon",
+  "hair-care", "bridal", "updo", "extension", "makeup", "nails", "skin-care", "salon",
 ] as const;
 
 /** Eski galeri kategori değerlerini güncel portföy kategorilerine eşler */
