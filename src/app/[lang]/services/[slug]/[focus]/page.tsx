@@ -57,6 +57,9 @@ export default async function FocusPage({ params }: P) {
           <ButtonLink href={waLink(fill(t.wa.bookService, { service: lang === "tr" ? service : `${h1} (${service})` }))} variant="wa">
             <WhatsAppIcon className="h-4 w-4" />{t.services.bookCategory}
           </ButtonLink>
+          <ButtonLink href={waLink(fill(t.wa.askPrice, { service: lang === "tr" ? service : `${h1} (${service})` }))} variant="outlineLight">
+            <WhatsAppIcon className="h-4 w-4" />{t.prices.ask}
+          </ButtonLink>
           <ButtonLink href={`/${lang}/appointment/?hizmet=${c.slug}`} variant="outlineLight">{t.form.title}</ButtonLink>
         </div>
       </PageHero>
@@ -81,7 +84,7 @@ export default async function FocusPage({ params }: P) {
                     );
                   })}
                 </ul>
-                <p className="mt-4 !text-[13px] italic text-mink">{t.prices.disclaimer}</p>
+                <p className="mt-4 !text-[13px] italic text-mink-dark">{t.prices.disclaimer}</p>
               </>
             )}
           </article>

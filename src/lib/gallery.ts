@@ -2,7 +2,7 @@ import manifest from "@/generated/images.json";
 import type { Locale } from "@/i18n/config";
 import { pick } from "@/i18n/config";
 import type { GalleryViewItem } from "@/components/Gallery";
-import { galleryItems } from "./content";
+import { galleryItems, legacyGalleryCategory } from "./content";
 import { asset } from "./site";
 
 type Entry = { width: number; height: number; widths: number[]; base: string };
@@ -23,15 +23,16 @@ function variants(src: string) {
 export function galleryView(lang: Locale, defaultAlt: (cat: string) => string): GalleryViewItem[] {
   return galleryItems.map((it, i) => {
     const type = it.type === "before-after" ? "before-after" : "photo";
-    const alt = pick(it.alt, lang) || defaultAlt(it.category);
+    const category = legacyGalleryCategory[it.category] || it.category;
+    const alt = pick(it.alt, lang) || defaultAlt(category);
     if (type === "before-after" && it.before && it.after) {
       const a = variants(it.after);
       return {
-        key: `g${i}`, type, category: it.category, alt, sample: !!it.sample, ...a,
+        key: `g${i}`, type, category, alt, sample: !!it.sample, ...a,
         pair: { before: variants(it.before).full, after: a.full },
       };
     }
     const v = variants(it.src || "");
-    return { key: `g${i}`, type: "photo", category: it.category, alt, sample: !!it.sample, ...v };
+    return { key: `g${i}`, type: "photo", category, alt, sample: !!it.sample, ...v };
   });
 }

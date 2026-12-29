@@ -46,11 +46,14 @@ export default async function ServiceCategoryPage({ params }: P) {
     { href: `/${lang}/services/`, label: t.services.title },
     { href: `/${lang}/services/${c.slug}/`, label: name },
   ];
+  /** Yabancı dildeki mesaja salonun okuyacağı Türkçe hizmet adını da ekler */
+  const withTr = (local: string, tr: string) => (lang === "tr" || local === tr ? local : `${local} (${tr})`);
   return (
     <>
       <PageHero eyebrow={t.services.title} title={h1} text={pick(c.summary, lang)} crumbs={crumbs}>
         <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-          <ButtonLink href={waLink(fill(t.wa.bookService, { service: name }))} variant="wa"><WhatsAppIcon className="h-4 w-4" />{t.services.bookCategory}</ButtonLink>
+          <ButtonLink href={waLink(fill(t.wa.bookService, { service: withTr(name, pick(c.name, "tr")) }))} variant="wa"><WhatsAppIcon className="h-4 w-4" />{t.services.bookCategory}</ButtonLink>
+          <ButtonLink href={waLink(fill(t.wa.askPrice, { service: withTr(name, pick(c.name, "tr")) }))} variant="outlineLight"><WhatsAppIcon className="h-4 w-4" />{t.prices.ask}</ButtonLink>
           <ButtonLink href={`/${lang}/appointment/?hizmet=${c.slug}`} variant="outlineLight">{t.form.title}</ButtonLink>
         </div>
       </PageHero>
@@ -105,8 +108,8 @@ export default async function ServiceCategoryPage({ params }: P) {
                   <span className="h-1.5 w-1.5 shrink-0 rotate-45 bg-gold" aria-hidden />
                   <span className="flex-1 text-[15px] text-ink">{n}</span>
                   {price && <span className="text-[13px] text-mink-dark">{price}</span>}
-                  <a href={waLink(fill(t.wa.bookService, { service: `${name} – ${n}` }))} target="_blank" rel="noopener noreferrer"
-                    aria-label={`${t.services.askItem}: ${n}`} title={t.services.askItem}
+                  <a href={waLink(fill(t.wa.askPrice, { service: withTr(`${name} – ${n}`, `${pick(c.name, "tr")} – ${pick(it.name, "tr")}`) }))} target="_blank" rel="noopener noreferrer"
+                    aria-label={`${t.prices.ask}: ${n}`} title={t.prices.ask}
                     className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-[#1F7A4D] transition-colors hover:bg-[#1F7A4D] hover:text-white">
                     <WhatsAppIcon className="h-4 w-4" />
                   </a>
@@ -114,9 +117,9 @@ export default async function ServiceCategoryPage({ params }: P) {
               );
             })}
           </ul>
-          <p className="mx-auto mt-10 max-w-2xl text-center text-[13px] italic text-mink">{t.prices.disclaimer}</p>
+          <p className="mx-auto mt-10 max-w-2xl text-center text-[13px] italic text-mink-dark">{t.prices.disclaimer}</p>
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-            <ButtonLink href={waLink(fill(t.wa.bookService, { service: name }))} variant="wa"><WhatsAppIcon className="h-4 w-4" />{t.services.bookCategory}</ButtonLink>
+            <ButtonLink href={waLink(fill(t.wa.bookService, { service: withTr(name, pick(c.name, "tr")) }))} variant="wa"><WhatsAppIcon className="h-4 w-4" />{t.services.bookCategory}</ButtonLink>
             <ButtonLink href={`/${lang}/prices/#${c.slug}`} variant="outline">{t.nav.prices}</ButtonLink>
           </div>
         </div>

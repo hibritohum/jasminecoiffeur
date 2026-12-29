@@ -55,10 +55,10 @@ export default async function PricesPage({ params }: LangParams) {
                           <tr key={it.id} className="border-b border-mink/15">
                             <th scope="row" className="py-3.5 pr-4 text-[15px] font-normal text-ink">{n}</th>
                             <td className="whitespace-nowrap py-3.5 pr-3 text-right text-[14px] text-mink-dark">
-                              {price || <span className="italic text-mink">{t.prices.onRequest}</span>}
+                              {price || <span className="italic text-mink-dark">{t.prices.onRequest}</span>}
                             </td>
                             <td className="w-px py-3.5 text-right">
-                              <a href={waLink(fill(t.wa.askPrice, { service: `${cname} – ${n}` }))} target="_blank" rel="noopener noreferrer"
+                              <a href={waLink(fill(t.wa.askPrice, { service: lang === "tr" ? `${cname} – ${n}` : `${cname} – ${n} (${pick(c.name, "tr")} – ${pick(it.name, "tr")})` }))} target="_blank" rel="noopener noreferrer"
                                 aria-label={`${t.prices.ask}: ${n}`}
                                 className="inline-flex items-center gap-1.5 whitespace-nowrap border border-[#1F7A4D]/40 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#1F7A4D] hover:bg-[#1F7A4D] hover:text-white">
                                 <WhatsAppIcon className="h-3.5 w-3.5" /><span className="hidden sm:inline">{t.prices.ask}</span>

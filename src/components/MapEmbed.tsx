@@ -26,7 +26,7 @@ export default function MapEmbed({ t, directionsLabel, className = "" }: {
           <PinIcon className="h-10 w-10 text-gold-dark" />
           <p className="font-serif text-2xl text-ink">Jasmine Coiffeur</p>
           <p className="max-w-xs text-[13px] text-mink-dark">{site.address.full}</p>
-          <p className="max-w-sm text-xs text-mink">{t.mapBlocked}</p>
+          <p className="max-w-sm text-xs text-mink-dark">{t.mapBlocked}</p>
           <div className="flex flex-wrap justify-center gap-3">
             <button type="button" onClick={() => writeConsent("all")}
               className="bg-ink px-5 py-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-cream hover:bg-ink-soft">{t.loadMap}</button>

@@ -19,7 +19,7 @@ export default function CookieConsent({ lang, t }: { lang: Locale; t: Dictionary
   const choose = (v: "all" | "necessary") => { writeConsent(v); setShow(false); };
   return (
     <div role="region" aria-label={t.policy}
-      className="jc-cookie fixed inset-x-3 bottom-3 z-[60] mx-auto max-w-3xl border border-gold/40 bg-cream p-5 shadow-2xl sm:inset-x-6 sm:p-6">
+      className="jc-cookie fixed inset-x-3 bottom-[calc(70px+env(safe-area-inset-bottom))] z-[60] md:bottom-3 mx-auto max-w-3xl border border-gold/40 bg-cream p-5 shadow-2xl sm:inset-x-6 sm:p-6">
       <p className="text-[13px] leading-relaxed text-ink-soft">
         {t.text}{" "}
         <Link href={`/${lang}/privacy/#cookies`} className="underline decoration-gold underline-offset-4 hover:text-gold-dark">{t.policy}</Link>

@@ -55,7 +55,7 @@ export const focusServices: FocusService[] = [
     icon: "palette",
     items: ["hair-coloring--ombre", "hair-coloring--sombre", "hair-coloring--shadow-root"],
     related: ["balayage", "highlights", "hair-botox"],
-    title: { tr: "Kemer Ombre ve Sombre | Jasmine Coiffeur", en: "Ombré & Sombré in Kemer | Jasmine Coiffeur", ru: "Омбре и сомбре в Кемере | Jasmine Coiffeur", de: "Ombré & Sombré in Kemer | Jasmine Coiffeur" },
+    title: { tr: "Kemer Ombre ve Sombre | Jasmine Coiffeur", en: "Ombré & Sombré in Kemer | Jasmine Coiffeur", ru: "Омбре и сомбре в Кемере | Jasmine Coiffeur", de: "Ombré & Sombré Haarfärben in Kemer | Jasmine Coiffeur" },
     desc: { tr: "Kemer'de ombre ve sombre: koyu diplerden açık uçlara belirgin ya da yumuşak renk geçişi. Saç uzunluğunuza ve tonunuza uygun renk planı.", en: "Ombré and sombré in Kemer: a bold or soft colour fade from darker roots to lighter ends, planned for your length and tone.", ru: "Омбре и сомбре в Кемере: яркий или мягкий переход от тёмных корней к светлым кончикам с учётом длины и оттенка.", de: "Ombré und Sombré in Kemer: kräftiger oder weicher Farbverlauf vom dunkleren Ansatz zu helleren Spitzen, passend zu Länge und Ton." },
     h1: { tr: "Kemer'de Ombre ve Sombre", en: "Ombré & Sombré in Kemer", ru: "Омбре и сомбре в Кемере", de: "Ombré & Sombré in Kemer" },
     alt: { tr: "Kemer'de ombre saç renklendirme", en: "Ombré hair colour in Kemer", ru: "Омбре в Кемере", de: "Ombré-Haarfarbe in Kemer" },
