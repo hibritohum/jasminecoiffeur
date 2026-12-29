@@ -56,14 +56,15 @@ export default async function HomePage({ params }: LangParams) {
     <>
       {/* 1 · HERO */}
       <section className="relative isolate overflow-hidden bg-cream">
-        <Picture src={site.heroImage} alt="Jasmine Coiffeur – Hair Design & Beauty Center, Kemer" priority sizes="100vw"
+        <Picture src={site.heroImage} mobileSrc="/images/gallery/salon-sac-tasarim-alani.jpg"
+          alt="Jasmine Coiffeur – Hair Design & Beauty Center, Kemer" priority sizes="100vw"
           className="absolute inset-0 -z-20 block h-full w-full"
-          imgClassName="h-full w-full animate-slowZoom object-cover object-[72%_center] sm:object-right" />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-cream via-cream/85 to-cream/10 max-sm:via-cream/75 max-sm:to-cream/55" aria-hidden />
-        <div className="container-site flex min-h-[78vh] items-center py-20 sm:min-h-[86vh]">
+          imgClassName="h-full w-full animate-slowZoom object-cover object-center sm:object-right" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-cream via-cream/85 to-cream/10 max-sm:bg-none max-sm:bg-cream/[.82]" aria-hidden />
+        <div className="container-site flex min-h-[calc(100svh-64px-62px)] items-center py-12 sm:min-h-[86vh] sm:py-20">
           <div className="max-w-xl animate-fadeUp text-center sm:text-left">
             <h1 className="font-serif font-normal text-ink">
-              <span className="block text-[56px] leading-none tracking-[0.14em] sm:text-[84px]">JASMINE</span>
+              <span className="block text-[clamp(42px,13.5vw,56px)] leading-none tracking-[0.14em] sm:text-[84px]">JASMINE</span>
               <span className="mt-4 flex items-center justify-center gap-4 sm:justify-start">
                 <span className="h-px w-12 bg-ink/70" aria-hidden />
                 <span className="font-sans text-base font-normal tracking-[0.5em] sm:text-lg">COIFFEUR</span>
@@ -71,12 +72,12 @@ export default async function HomePage({ params }: LangParams) {
               </span>
               <span className="mt-5 block font-sans text-[11px] font-medium tracking-luxe text-gold-dark sm:text-xs">HAIR DESIGN &amp; BEAUTY CENTER</span>
             </h1>
-            <p className="mt-8 font-serif text-2xl italic leading-snug text-ink-soft sm:text-[28px]">“{t.hero.slogan}”</p>
+            <p className="mt-7 font-serif text-[22px] italic leading-snug text-ink-soft sm:mt-8 sm:text-[28px]">“{t.hero.slogan}”</p>
             <p className="mt-6 inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.24em] text-mink-dark">
               <span className="h-1.5 w-1.5 rotate-45 bg-gold" aria-hidden />{t.hero.experience}
             </p>
-            <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-              <ButtonLink href={`/${lang}/appointment/`} variant="dark">{t.hero.ctaBook}</ButtonLink>
+            <div className="mt-9 flex flex-col gap-3 sm:mt-10 sm:flex-row">
+              <ButtonLink href={`/${lang}/appointment/`} variant="dark" className="max-sm:py-4">{t.hero.ctaBook}</ButtonLink>
               <ButtonLink href={`/${lang}/services/`} variant="outline">{t.hero.ctaServices}</ButtonLink>
             </div>
           </div>

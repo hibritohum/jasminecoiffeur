@@ -12,6 +12,8 @@ export default function Header({ lang, nav }: { lang: Locale; nav: Dictionary["n
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const toggleRef = useRef<HTMLButtonElement>(null);
+  const [langOpen, setLangOpen] = useState(false);
+  const langRef = useRef<HTMLDivElement>(null);
 
   const links = [
     { href: `/${lang}/`, label: nav.home },
@@ -25,7 +27,15 @@ export default function Header({ lang, nav }: { lang: Locale; nav: Dictionary["n
     href === `/${lang}/` ? pathname === href : pathname.startsWith(href);
   const switchTo = (l: Locale) => pathname.replace(/^\/(tr|en|ru|de)(?=\/|$)/, `/${l}`) || `/${l}/`;
 
-  useEffect(() => setOpen(false), [pathname]);
+  useEffect(() => { setOpen(false); setLangOpen(false); }, [pathname]);
+  useEffect(() => {
+    if (!langOpen) return;
+    const onDown = (e: PointerEvent) => { if (!langRef.current?.contains(e.target as Node)) setLangOpen(false); };
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setLangOpen(false); };
+    document.addEventListener("pointerdown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => { document.removeEventListener("pointerdown", onDown); document.removeEventListener("keydown", onKey); };
+  }, [langOpen]);
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
     onScroll();
@@ -79,11 +89,36 @@ export default function Header({ lang, nav }: { lang: Locale; nav: Dictionary["n
           </Link>
         </div>
 
-        <button ref={toggleRef} type="button" onClick={() => setOpen((o) => !o)}
-          className="-mr-2 p-2 text-cream lg:hidden" aria-expanded={open} aria-controls="mobile-menu"
-          aria-label={open ? nav.close : nav.menu}>
-          {open ? <CloseIcon className="h-7 w-7" /> : <MenuIcon className="h-7 w-7" />}
-        </button>
+        <div className="flex items-center gap-1 lg:hidden">
+          <div ref={langRef} className="relative">
+            <button type="button" onClick={() => setLangOpen((o) => !o)} aria-expanded={langOpen} aria-controls="lang-menu"
+              aria-label={`${localeShort[lang]} – ${nav.language}`}
+              className="flex h-11 min-w-[56px] items-center justify-center gap-1.5 border border-cream/20 px-3 text-[12px] font-semibold tracking-[0.14em] text-gold-light">
+              {localeShort[lang]}
+              <svg viewBox="0 0 12 12" className={`h-2.5 w-2.5 transition-transform ${langOpen ? "rotate-180" : ""}`} fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden><path d="M2 4.5l4 3.5 4-3.5" /></svg>
+            </button>
+            {langOpen && (
+              <ul id="lang-menu" aria-label={nav.language}
+                className="absolute right-0 top-[calc(100%+8px)] z-[60] w-44 border border-gold/30 bg-ink py-1 shadow-[0_18px_40px_rgba(0,0,0,.45)]">
+                {locales.map((l) => (
+                  <li key={l}>
+                    <Link href={switchTo(l)} hrefLang={l} lang={l} aria-current={l === lang ? "true" : undefined}
+                      onClick={() => setLangOpen(false)}
+                      className={`flex min-h-[44px] items-center justify-between px-4 text-[14px] ${l === lang ? "text-gold-light" : "text-cream/85"}`}>
+                      <span>{localeNames[l]}</span>
+                      <span className="text-[11px] font-semibold tracking-[0.14em] text-cream/45">{localeShort[l]}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+          <button ref={toggleRef} type="button" onClick={() => { setLangOpen(false); setOpen((o) => !o); }}
+            className="-mr-2 flex h-11 w-11 items-center justify-center text-cream" aria-expanded={open} aria-controls="mobile-menu"
+            aria-label={open ? nav.close : nav.menu}>
+            {open ? <CloseIcon className="h-7 w-7" /> : <MenuIcon className="h-7 w-7" />}
+          </button>
+        </div>
       </div>
 
       <div id="mobile-menu" hidden={!open}
