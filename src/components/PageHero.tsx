@@ -21,7 +21,7 @@ export default function PageHero({ eyebrow, title, text, crumbs, children }: {
           </nav>
         )}
         {eyebrow && <p className="mb-4 text-[11px] font-medium uppercase tracking-luxe text-gold-light">{eyebrow}</p>}
-        <h1 className="max-w-3xl animate-fadeUp font-serif text-5xl font-medium leading-[1.05] sm:text-6xl">{title}</h1>
+        <h1 className="max-w-3xl font-serif text-5xl font-medium leading-[1.05] sm:text-6xl">{title}</h1>
         <div className="hairline mt-8 w-40" aria-hidden />
         {text && <p className="mt-8 max-w-2xl text-[15px] leading-relaxed text-cream/75">{text}</p>}
         {children}

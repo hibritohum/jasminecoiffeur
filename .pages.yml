@@ -83,6 +83,7 @@ content:
                 - { value: bridal, label: "Gelin saçı" }
                 - { value: updo, label: "Topuz ve şekillendirme" }
                 - { value: extension, label: "Kaynak saç" }
+                - { value: brows, label: "Kaş ve kirpik" }
                 - { value: makeup, label: "Makyaj" }
                 - { value: nails, label: "Manikür ve protez tırnak" }
                 - { value: skin-care, label: "Cilt bakımı" }

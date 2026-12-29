@@ -103,7 +103,7 @@ const tr = {
     all: "Tümü",
     categories: {
       haircut: "Saç kesimi", balayage: "Balyaj", ombre: "Ombre", highlights: "Röfle", coloring: "Saç renklendirme",
-      keratin: "Keratin", "hair-care": "Saç bakımı", bridal: "Gelin saçı", makeup: "Makyaj", nails: "Manikür ve protez tırnak",
+      keratin: "Keratin", "hair-care": "Saç bakımı", bridal: "Gelin saçı", brows: "Kaş ve kirpik", makeup: "Makyaj", nails: "Manikür ve protez tırnak",
       updo: "Topuz ve şekillendirme", extension: "Kaynak saç",
       "skin-care": "Cilt bakımı", salon: "Salon içi",
     },
@@ -349,7 +349,7 @@ const en: Dictionary = {
     all: "All",
     categories: {
       haircut: "Haircuts", balayage: "Balayage", ombre: "Ombré", highlights: "Highlights", coloring: "Hair colour",
-      keratin: "Keratin", "hair-care": "Hair care", bridal: "Bridal hair", makeup: "Make-up", nails: "Manicure & nails",
+      keratin: "Keratin", "hair-care": "Hair care", bridal: "Bridal hair", brows: "Brows & lashes", makeup: "Make-up", nails: "Manicure & nails",
       updo: "Updos & styling", extension: "Hair extensions",
       "skin-care": "Skin care", salon: "Our salon",
     },
@@ -593,7 +593,7 @@ const ru: Dictionary = {
     all: "Все",
     categories: {
       haircut: "Стрижки", balayage: "Балаяж", ombre: "Омбре", highlights: "Мелирование", coloring: "Окрашивание",
-      keratin: "Кератин", "hair-care": "Уход за волосами", bridal: "Свадебные причёски", makeup: "Макияж", nails: "Маникюр и наращивание",
+      keratin: "Кератин", "hair-care": "Уход за волосами", bridal: "Свадебные причёски", brows: "Брови и ресницы", makeup: "Макияж", nails: "Маникюр и наращивание",
       updo: "Пучки и укладки", extension: "Наращивание волос",
       "skin-care": "Уход за кожей", salon: "Наш салон",
     },
@@ -837,7 +837,7 @@ const de: Dictionary = {
     all: "Alle",
     categories: {
       haircut: "Haarschnitte", balayage: "Balayage", ombre: "Ombré", highlights: "Strähnen", coloring: "Haarfarbe",
-      keratin: "Keratin", "hair-care": "Haarpflege", bridal: "Brautfrisuren", makeup: "Make-up", nails: "Maniküre & Nägel",
+      keratin: "Keratin", "hair-care": "Haarpflege", bridal: "Brautfrisuren", brows: "Brauen & Wimpern", makeup: "Make-up", nails: "Maniküre & Nägel",
       updo: "Hochsteckfrisuren & Styling", extension: "Haarverlängerung",
       "skin-care": "Hautpflege", salon: "Unser Salon",
     },

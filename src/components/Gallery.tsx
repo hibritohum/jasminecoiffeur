@@ -57,7 +57,7 @@ export default function Gallery({ items, t, categories, instagram, showFilter = 
           className="-mx-5 mb-10 flex gap-2 overflow-x-auto px-5 pb-2 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0 sm:pb-0">
           {["all", "before-after", ...categories].filter((c) => c === "all" || counts[c] > 0).map((c) => (
             <button key={c} type="button" onClick={() => setFilter(c)} aria-pressed={filter === c}
-              className={`shrink-0 whitespace-nowrap border px-4 py-2 text-[11px] font-medium uppercase tracking-[0.16em] transition-colors ${filter === c ? "border-ink bg-ink text-cream" : "border-mink/30 text-ink-soft hover:border-ink"}`}>
+              className={`shrink-0 whitespace-nowrap border px-4 py-2 text-xs font-medium uppercase tracking-[0.14em] transition-colors ${filter === c ? "border-ink bg-ink text-cream" : "border-mink/30 text-ink-soft hover:border-ink"}`}>
               {c === "all" ? t.all : label(c)}
               {c !== "all" && counts[c] > 0 && <span className="ml-1.5 text-gold">{counts[c]}</span>}
             </button>
@@ -86,10 +86,10 @@ export default function Gallery({ items, t, categories, instagram, showFilter = 
                   <img src={it.thumb.fallback} alt={it.alt} width={it.thumb.w} height={it.thumb.h} loading={showFilter && i < 2 ? "eager" : "lazy"} decoding="async"
                     className="h-auto w-full transition-transform duration-[1200ms] group-hover:scale-105" />
                 </picture>
-                <span className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/70 to-transparent p-4 text-left text-[11px] uppercase tracking-[0.18em] text-cream opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
+                <span className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/70 to-transparent p-4 text-left text-xs uppercase tracking-[0.16em] text-cream opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
                   {it.type === "before-after" ? `${t.before} / ${t.after}` : label(it.category)}
                 </span>
-                {it.type === "before-after" && <span className="absolute right-3 top-3 bg-ink/80 px-2 py-1 text-[10px] uppercase tracking-[0.14em] text-cream">{t.before} / {t.after}</span>}
+                {it.type === "before-after" && <span className="absolute right-3 top-3 bg-ink/80 px-2 py-1 text-xs uppercase tracking-[0.12em] text-cream">{t.before} / {t.after}</span>}
                 {it.sample && <span className="absolute left-3 top-3 bg-cream/90 px-2 py-1 text-[10px] uppercase tracking-[0.14em] text-ink">{t.sample}</span>}
               </button>
             </li>
@@ -141,8 +141,8 @@ function BeforeAfter({ before, after, alt, beforeLabel, afterLabel }: {
           <ChevronLeft className="h-4 w-4" /><ChevronRight className="h-4 w-4" />
         </span>
       </div>
-      <span className="absolute left-2 top-2 bg-cream/90 px-2 py-1 text-[10px] uppercase tracking-[0.16em] text-ink">{beforeLabel}</span>
-      <span className="absolute right-2 top-2 bg-cream/90 px-2 py-1 text-[10px] uppercase tracking-[0.16em] text-ink">{afterLabel}</span>
+      <span className="absolute left-2 top-2 bg-cream/90 px-2 py-1 text-xs uppercase tracking-[0.14em] text-ink">{beforeLabel}</span>
+      <span className="absolute right-2 top-2 bg-cream/90 px-2 py-1 text-xs uppercase tracking-[0.14em] text-ink">{afterLabel}</span>
       <input type="range" min={0} max={100} value={pos} onChange={(e) => setPos(Number(e.target.value))}
         aria-label={`${beforeLabel} / ${afterLabel}`}
         className="absolute inset-0 h-full w-full cursor-ew-resize opacity-0" />

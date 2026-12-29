@@ -45,7 +45,7 @@ export default async function ServicesPage({ params }: LangParams) {
                 <li key={c.slug} id={c.slug} className="reveal scroll-mt-32 max-sm:border max-sm:border-mink/15 max-sm:bg-white/60">
                   <Link href={`/${lang}/services/${c.slug}/`} className="group block">
                     <div className="relative">
-                      <ServiceVisual image={c.image} stockKey={c.slug} icon={c.icon} alt={name} label={t.services.photoSoon} className="aspect-[16/10] sm:aspect-[4/3]"
+                      <ServiceVisual image={c.image} stockKey={c.slug} icon={c.icon} alt={name} label={t.services.photoSoon} priority={i === 0} className="aspect-[16/10] sm:aspect-[4/3]"
                         sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" />
                       <span className="absolute left-0 top-0 bg-ink px-3 py-2 font-serif text-lg text-gold-light">{String(i + 1).padStart(2, "0")}</span>
                     </div>
