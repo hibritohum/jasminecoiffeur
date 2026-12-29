@@ -74,9 +74,9 @@ export const categorySeo: Record<string, CategorySeo> = {
   "styling-special": {
     title: {
       tr: "Kemer Brezilya Fönü, Kalıcı Fön ve Saç Kaynak | Jasmine Coiffeur",
-      en: "Brazilian Blow-Dry, Styling & Extensions in Kemer | Jasmine Coiffeur",
-      ru: "Бразильское выпрямление, укладки и наращивание в Кемере | Jasmine Coiffeur",
-      de: "Brazilian Blow-Dry, Styling & Haarverlängerung in Kemer | Jasmine Coiffeur",
+      en: "Brazilian Blow-Dry & Extensions in Kemer | Jasmine Coiffeur",
+      ru: "Укладки и наращивание волос в Кемере | Jasmine Coiffeur",
+      de: "Brazilian Blow-Dry & Extensions in Kemer | Jasmine Coiffeur",
     },
     desc: {
       tr: "Kemer'de Brezilya fönü, kalıcı fön, su dalgası, maşa, davet saçları ve saç kaynak uygulamaları. Özel gününüz için WhatsApp'tan randevu alın.",
@@ -95,10 +95,10 @@ export const categorySeo: Record<string, CategorySeo> = {
   },
   "brows-lashes": {
     title: {
-      tr: "Kemer Kaş Tasarımı, Kaş Laminasyonu ve Kirpik Lifting | Jasmine Coiffeur",
+      tr: "Kemer Kaş Tasarımı ve Kirpik Lifting | Jasmine Coiffeur",
       en: "Brow Design, Brow Lamination & Lash Lift in Kemer | Jasmine Coiffeur",
-      ru: "Дизайн бровей, ламинирование и лифтинг ресниц в Кемере | Jasmine Coiffeur",
-      de: "Augenbrauendesign, Brow Lamination & Wimpernlifting in Kemer | Jasmine Coiffeur",
+      ru: "Брови и ресницы в Кемере | Jasmine Coiffeur",
+      de: "Augenbrauen & Wimpernlifting in Kemer | Jasmine Coiffeur",
     },
     desc: {
       tr: "Kemer'de kaş tasarımı, kaş laminasyonu, kaş ve kirpik boyama, kirpik lifting, ipek kirpik ve kirpik uzatma. Kemer Merkez, her gün 09:00–21:00.",
