@@ -27,6 +27,9 @@ export default function AppointmentForm({ lang, t, cats, idPrefix = "f" }: {
   const [errors, setErrors] = useState<Errors>({});
   const [sentUrl, setSentUrl] = useState<string | null>(null);
   const [minDate, setMinDate] = useState("");
+  const [date, setDate] = useState("");
+  const [time, setTime] = useState("");
+  const [quickDays, setQuickDays] = useState<{ iso: string; top: string; bottom: string }[]>([]);
   const startedAt = useRef(Date.now());
   const formRef = useRef<HTMLFormElement>(null);
   const successRef = useRef<HTMLDivElement>(null);
@@ -34,9 +37,19 @@ export default function AppointmentForm({ lang, t, cats, idPrefix = "f" }: {
 
   useEffect(() => {
     setMinDate(todayISO());
+    // Hızlı tarih seçimi: bugünden itibaren 7 gün (tarayıcı saatine göre)
+    const rel = new Intl.RelativeTimeFormat(lang, { numeric: "auto" });
+    const wd = new Intl.DateTimeFormat(lang, { weekday: "short" });
+    const dm = new Intl.DateTimeFormat(lang, { day: "numeric", month: "short" });
+    const cap = (x: string) => x.charAt(0).toLocaleUpperCase(lang) + x.slice(1);
+    setQuickDays(Array.from({ length: 7 }, (_, i) => {
+      const d = new Date(); d.setDate(d.getDate() + i);
+      const local = new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+      return { iso: local, top: cap(i < 2 ? rel.format(i, "day") : wd.format(d)), bottom: dm.format(d) };
+    }));
     const q = new URLSearchParams(window.location.search).get("hizmet");
     if (q && cats.some((c) => c.slug === q)) setCategory(q);
-  }, [cats]);
+  }, [cats, lang]);
   useEffect(() => { if (sentUrl) successRef.current?.focus(); }, [sentUrl]);
 
   const cat = useMemo(() => cats.find((c) => c.slug === category), [cats, category]);
@@ -120,7 +133,7 @@ export default function AppointmentForm({ lang, t, cats, idPrefix = "f" }: {
   const aria = (k: keyof Errors) => ({ "aria-invalid": !!errors[k], "aria-describedby": errors[k] ? id(k) + "-err" : undefined });
 
   return (
-    <form ref={formRef} noValidate onSubmit={onSubmit} className="grid gap-5 sm:grid-cols-2">
+    <form ref={formRef} noValidate onSubmit={onSubmit} className="grid min-w-0 gap-5 sm:grid-cols-2">
       <div className="sm:col-span-2">
         <label htmlFor={id("name")} className={label}>{t.name} *</label>
         <input id={id("name")} name="name" autoComplete="name" required maxLength={80} className={field} {...aria("name")} />
@@ -152,19 +165,36 @@ export default function AppointmentForm({ lang, t, cats, idPrefix = "f" }: {
           {cat?.items.map((i) => <option key={i.id} value={i.id}>{i.name}</option>)}
         </select>
       </div>
-      <div>
+      <div className="min-w-0 sm:col-span-2">
         <label htmlFor={id("date")} className={label}>{t.date} *</label>
-        <input id={id("date")} name="date" type="date" min={minDate || undefined} required className={field} {...aria("date")} />
+        {quickDays.length > 0 && (
+          <div className="-mx-5 mt-2 flex gap-2 overflow-x-auto px-5 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0" role="group" aria-label={t.date}>
+            {quickDays.map((d) => (
+              <button key={d.iso} type="button" onClick={() => setDate(d.iso)} aria-pressed={date === d.iso}
+                className={`flex min-h-[56px] min-w-[72px] shrink-0 flex-col items-center justify-center border px-3 py-2 transition-colors ${date === d.iso ? "border-ink bg-ink text-cream" : "border-mink/30 bg-white/70 text-ink hover:border-gold"}`}>
+                <span className="text-[12px] font-semibold">{d.top}</span>
+                <span className={`text-[11px] ${date === d.iso ? "text-cream/75" : "text-mink-dark"}`}>{d.bottom}</span>
+              </button>
+            ))}
+          </div>
+        )}
+        <input id={id("date")} name="date" type="date" min={minDate || undefined} required value={date} onChange={(e) => setDate(e.target.value)}
+          className={`${field} sm:max-w-xs`} {...aria("date")} />
         <Err k="date" />
       </div>
-      <div>
-        <label htmlFor={id("time")} className={label}>{t.time} *</label>
-        <select id={id("time")} name="time" required className={field} defaultValue="" {...aria("time")}>
-          <option value="">{t.choose}</option>
-          {TIMES.map((x) => <option key={x} value={x}>{x}</option>)}
-        </select>
+      <fieldset className="min-w-0 sm:col-span-2" aria-describedby={errors.time ? id("time") + "-err" : undefined}>
+        <legend className={label}>{t.time} *</legend>
+        <div className="mt-2 grid grid-cols-4 gap-2 sm:grid-cols-6 lg:grid-cols-8">
+          {TIMES.map((x, i) => (
+            <label key={x} className={`relative flex min-h-[44px] cursor-pointer items-center justify-center border text-[14px] transition-colors has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-gold ${time === x ? "border-ink bg-ink text-cream" : "border-mink/30 bg-white/70 text-ink hover:border-gold"}`}>
+              <input type="radio" name="time" value={x} id={i === 0 ? id("time") : undefined} checked={time === x} onChange={() => setTime(x)}
+                className="sr-only" aria-invalid={!!errors.time} />
+              {x}
+            </label>
+          ))}
+        </div>
         <Err k="time" />
-      </div>
+      </fieldset>
       <div className="sm:col-span-2">
         <label htmlFor={id("note")} className={label}>{t.note}</label>
         <textarea id={id("note")} name="note" rows={4} maxLength={600} placeholder={t.notePh} className={field} />
@@ -176,7 +206,7 @@ export default function AppointmentForm({ lang, t, cats, idPrefix = "f" }: {
       </div>
       <div className="sm:col-span-2">
         <label className="flex items-start gap-3 text-[13px] leading-relaxed text-ink-soft">
-          <input id={id("consent")} name="consent" type="checkbox" className="mt-1 h-4 w-4 shrink-0 accent-[#8C6B2F]" {...aria("consent")} />
+          <input id={id("consent")} name="consent" type="checkbox" className="mt-0.5 h-5 w-5 shrink-0 accent-[#8C6B2F]" {...aria("consent")} />
           <span>{t.consent}{" "}
             <Link href={`/${lang}/privacy/#kvkk`} className="underline decoration-gold underline-offset-4 hover:text-gold-dark">{t.consentLink}</Link>
           </span>
