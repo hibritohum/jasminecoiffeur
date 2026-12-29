@@ -42,7 +42,7 @@ export function salonSchema(lang: Locale) {
     logo: absUrl("/brand/logo-square-512.png"),
     image: [absUrl("/og-image.jpg")],
     telephone: site.phoneE164,
-    founder: { "@type": "Person", name: "Yasemin Beyaz" },
+    founder: { "@type": "Person", name: "Yasemin Beyaz", image: absUrl("/images/brand/yasemin-beyaz.jpg") },
     address: {
       "@type": "PostalAddress",
       streetAddress: "Merkez Mah., Atatürk Cd. No:29/1",

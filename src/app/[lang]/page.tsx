@@ -117,9 +117,13 @@ export default async function HomePage({ params }: LangParams) {
             <h2 id="story" className="reveal font-serif text-4xl font-medium leading-[1.1] text-ink sm:text-5xl">{h.introTitle}</h2>
             <div className="reveal my-7 h-px w-16 bg-gold" aria-hidden />
             <p className="reveal text-[16px] leading-[1.85] text-ink-soft">{h.introText}</p>
-            <p className="reveal mt-8 font-serif text-2xl italic text-ink">Yasemin Beyaz
-              <span className="ml-3 align-middle font-sans text-[11px] not-italic uppercase tracking-[0.22em] text-mink-dark">{h.founderRole}</span>
-            </p>
+            <div className="reveal mt-8 flex items-center gap-4">
+              <Picture src="/images/brand/yasemin-beyaz-portre.jpg" alt={`Yasemin Beyaz – ${h.founderRole}, Jasmine Coiffeur`} sizes="64px"
+                className="block h-16 w-16 shrink-0 overflow-hidden rounded-full ring-1 ring-gold/50" imgClassName="h-full w-full object-cover" />
+              <p className="font-serif text-2xl italic text-ink">Yasemin Beyaz
+                <span className="mt-0.5 block font-sans text-[11px] not-italic uppercase tracking-[0.22em] text-mink-dark">{h.founderRole}</span>
+              </p>
+            </div>
             <div className="reveal mt-9 flex flex-wrap gap-x-8 gap-y-4">
               <Link href={`/${lang}/about/`} className="group inline-flex min-h-[44px] items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-ink">
                 {t.nav.about} <ArrowIcon className="h-4 w-4 text-gold-dark transition-transform group-hover:translate-x-1" />

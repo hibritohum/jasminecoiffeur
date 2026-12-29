@@ -26,7 +26,7 @@ export default async function AboutPage({ params }: LangParams) {
         <div className="container-site grid gap-16 lg:grid-cols-[1fr_1.15fr] lg:items-center">
           <figure className="relative mx-auto w-full max-w-md">
             <div className="absolute -inset-3 border border-gold/40" aria-hidden />
-            <Picture src="/images/gallery/salon-resepsiyon.jpg" alt={t.gallery.categories.salon + " – Jasmine Coiffeur Kemer"} priority
+            <Picture src="/images/brand/yasemin-beyaz.jpg" alt={`${site.owner} – ${t.home.founderRole}, Jasmine Coiffeur Kemer`} priority
               sizes="(min-width:1024px) 420px, 90vw" className="relative block aspect-[4/5] overflow-hidden bg-beige" imgClassName="h-full w-full object-cover" />
             <figcaption className="relative mt-5 text-center text-[11px] uppercase tracking-luxe text-mink-dark">{a.ownerLabel} · {site.owner}</figcaption>
           </figure>
