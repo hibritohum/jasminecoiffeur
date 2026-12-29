@@ -2,48 +2,6 @@
   "_bilgi": "Fotoğrafları panelden ekleyin. category değerleri: haircut, balayage, ombre, highlights, coloring, keratin, hair-care, bridal, makeup, nails, skin-care, updo, extension, brows, salon. type: 'photo' veya öncesi/sonrası için 'before-after'.",
   "items": [
     {
-      "type": "before-after",
-      "before": "/images/gallery/fb-oncesi-ombre-once.jpg",
-      "after": "/images/gallery/fb-oncesi-ombre-sonra.jpg",
-      "category": "ombre",
-      "alt": {
-        "tr": "Koyu kahve uzun saçtan küllü ombreye dönüşüm",
-        "en": "From long dark brown hair to an ash ombré",
-        "ru": "От длинных тёмно-каштановых волос к пепельному омбре",
-        "de": "Von langem dunkelbraunem Haar zum Asch-Ombré"
-      },
-      "sample": false,
-      "src": ""
-    },
-    {
-      "type": "before-after",
-      "before": "/images/gallery/fb-microblading-1-once.jpg",
-      "after": "/images/gallery/fb-microblading-1-sonra.jpg",
-      "category": "brows",
-      "alt": {
-        "tr": "Microblading ile kaş tasarımı",
-        "en": "Brow design with microblading",
-        "ru": "Дизайн бровей с микроблейдингом",
-        "de": "Augenbrauendesign mit Microblading"
-      },
-      "sample": false,
-      "src": ""
-    },
-    {
-      "type": "before-after",
-      "before": "/images/gallery/fb-microblading-2-once.jpg",
-      "after": "/images/gallery/fb-microblading-2-sonra.jpg",
-      "category": "brows",
-      "alt": {
-        "tr": "Seyrek kaşlarda microblading uygulaması",
-        "en": "Microblading for sparse brows",
-        "ru": "Микроблейдинг для редких бровей",
-        "de": "Microblading bei lichten Augenbrauen"
-      },
-      "sample": false,
-      "src": ""
-    },
-    {
       "type": "photo",
       "src": "/images/gallery/ig-balyaj-1.jpg",
       "category": "balayage",
@@ -105,18 +63,6 @@
     },
     {
       "type": "photo",
-      "src": "/images/gallery/fb-ombre-kullu.jpg",
-      "category": "ombre",
-      "alt": {
-        "tr": "Küllü yeşil tonlu ombre, iki açıdan",
-        "en": "Ash ombré with a cool tone, two angles",
-        "ru": "Пепельное омбре холодного оттенка, два ракурса",
-        "de": "Kühles Asch-Ombré aus zwei Blickwinkeln"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
       "src": "/images/gallery/ig-rofle-1.jpg",
       "category": "highlights",
       "alt": {
@@ -136,18 +82,6 @@
         "en": "Warm-toned balayage on long hair, Jasmine Coiffeur Kemer",
         "ru": "Тёплый балаяж на длинных волосах, Jasmine Coiffeur Кемер",
         "de": "Warme Balayage auf langem Haar, Jasmine Coiffeur Kemer"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/fb-tirnak-1.jpg",
-      "category": "nails",
-      "alt": {
-        "tr": "Siyah çizgili nail art ve protez tırnak",
-        "en": "Nail art with black lines on nail extensions",
-        "ru": "Нейл-арт с чёрными линиями на наращённых ногтях",
-        "de": "Nail Art mit schwarzen Linien auf künstlichen Nägeln"
       },
       "sample": false
     },
@@ -177,18 +111,6 @@
     },
     {
       "type": "photo",
-      "src": "/images/gallery/fb-gelin-orgu-2.jpg",
-      "category": "bridal",
-      "alt": {
-        "tr": "Aksesuarlı gelin örgüsü, arkadan görünüm",
-        "en": "Bridal braid with accessories, back view",
-        "ru": "Свадебная коса с украшениями, вид сзади",
-        "de": "Brautzopf mit Schmuck, Rückansicht"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
       "src": "/images/gallery/ig-ombre-2.jpg",
       "category": "ombre",
       "alt": {
@@ -213,18 +135,6 @@
     },
     {
       "type": "photo",
-      "src": "/images/gallery/fb-topuz-3.jpg",
-      "category": "updo",
-      "alt": {
-        "tr": "Dağınık dokulu topuz ve saç aksesuarı",
-        "en": "Textured messy updo with hair accessory",
-        "ru": "Текстурный пучок с украшением",
-        "de": "Lockere Hochsteckfrisur mit Haarschmuck"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
       "src": "/images/gallery/ig-sombre-1.jpg",
       "category": "ombre",
       "alt": {
@@ -244,18 +154,6 @@
         "en": "Low chignon on blonde hair",
         "ru": "Низкий шиньон на светлых волосах",
         "de": "Tiefer Chignon auf blondem Haar"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/fb-rofle-kullu.jpg",
-      "category": "highlights",
-      "alt": {
-        "tr": "Küllü röfle, iki açıdan",
-        "en": "Ash highlights, two angles",
-        "ru": "Пепельное мелирование, два ракурса",
-        "de": "Aschige Strähnen aus zwei Blickwinkeln"
       },
       "sample": false
     },
@@ -321,18 +219,6 @@
     },
     {
       "type": "photo",
-      "src": "/images/gallery/fb-balyaj-7.jpg",
-      "category": "balayage",
-      "alt": {
-        "tr": "Bej sarı balyaj ve bukleler",
-        "en": "Beige blonde balayage with curls",
-        "ru": "Бежевый блонд-балаяж с локонами",
-        "de": "Beigeblonde Balayage mit Locken"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
       "src": "/images/gallery/ig-rofle-2.jpg",
       "category": "highlights",
       "alt": {
@@ -352,18 +238,6 @@
         "en": "Balayage with ash-blonde ends",
         "ru": "Балаяж с пепельно-блондовыми концами",
         "de": "Balayage mit aschblonden Spitzen"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/fb-kesim-bob-2.jpg",
-      "category": "haircut",
-      "alt": {
-        "tr": "Asimetrik bob kesim",
-        "en": "Asymmetric bob cut",
-        "ru": "Асимметричный боб",
-        "de": "Asymmetrischer Bob"
       },
       "sample": false
     },
@@ -412,114 +286,6 @@
         "en": "Beige balayage on straight hair",
         "ru": "Бежевый балаяж на прямых волосах",
         "de": "Beige Balayage auf glattem Haar"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/fb-microblading-3.jpg",
-      "category": "brows",
-      "alt": {
-        "tr": "Microblading öncesi kaş çizimi ve sonuç",
-        "en": "Brow mapping and result for microblading",
-        "ru": "Разметка бровей и результат микроблейдинга",
-        "de": "Augenbrauen-Mapping und Ergebnis beim Microblading"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/fb-topuz-5.jpg",
-      "category": "updo",
-      "alt": {
-        "tr": "Klasik dalgalı topuz",
-        "en": "Classic wave updo",
-        "ru": "Классический пучок с волнами",
-        "de": "Klassische Wellen-Hochsteckfrisur"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/fb-balyaj-6.jpg",
-      "category": "balayage",
-      "alt": {
-        "tr": "Kahveden sarıya balyaj",
-        "en": "Balayage from brown to blonde",
-        "ru": "Балаяж от каштанового к блонду",
-        "de": "Balayage von Braun zu Blond"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/fb-gelin-topuz-3.jpg",
-      "category": "bridal",
-      "alt": {
-        "tr": "Tül ile gelin topuzu",
-        "en": "Bridal updo with veil",
-        "ru": "Свадебный пучок с фатой",
-        "de": "Brauthochsteckfrisur mit Schleier"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/fb-topuz-4.jpg",
-      "category": "updo",
-      "alt": {
-        "tr": "Bukleli topuz ve aksesuar",
-        "en": "Curled updo with accessory",
-        "ru": "Пучок из локонов с украшением",
-        "de": "Lockige Hochsteckfrisur mit Schmuck"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/fb-gelin-orgu-3.jpg",
-      "category": "bridal",
-      "alt": {
-        "tr": "Gelin örgüsü, yandan görünüm",
-        "en": "Bridal braid, side view",
-        "ru": "Свадебная коса, вид сбоку",
-        "de": "Brautzopf, Seitenansicht"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/fb-balyaj-8.jpg",
-      "category": "balayage",
-      "alt": {
-        "tr": "Kumral saçta sarı balyaj",
-        "en": "Blonde balayage on light brown hair",
-        "ru": "Светлый балаяж на русых волосах",
-        "de": "Blonde Balayage auf hellbraunem Haar"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/fb-gelin-topuz-4.jpg",
-      "category": "bridal",
-      "alt": {
-        "tr": "Gelin topuzu, yandan görünüm",
-        "en": "Bridal updo, side view",
-        "ru": "Свадебный пучок, вид сбоку",
-        "de": "Brauthochsteckfrisur, Seitenansicht"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/fb-gelin-topuz-5.jpg",
-      "category": "bridal",
-      "alt": {
-        "tr": "Gelin topuzu, arkadan görünüm",
-        "en": "Bridal updo, back view",
-        "ru": "Свадебный пучок, вид сзади",
-        "de": "Brauthochsteckfrisur, Rückansicht"
       },
       "sample": false
     },
