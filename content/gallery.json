@@ -267,6 +267,102 @@
     },
     {
       "type": "photo",
+      "src": "/images/gallery/topuz-1.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Siyah saçta kristal tokalı Fransız topuzu",
+        "en": "French twist with a crystal hair clip on black hair",
+        "ru": "Французская ракушка с кристальной заколкой на чёрных волосах",
+        "de": "French Twist mit Kristallspange auf schwarzem Haar"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/topuz-2.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Kahve tonlarında burgulu ense topuzu",
+        "en": "Twisted low bun on brown hair",
+        "ru": "Низкий пучок со жгутами на каштановых волосах",
+        "de": "Gedrehter tiefer Dutt auf braunem Haar"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/topuz-3.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Gergin ve yüksek topuz",
+        "en": "Sleek high bun",
+        "ru": "Гладкий высокий пучок",
+        "de": "Glatter hoher Dutt"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/topuz-4.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Kumral saçta yana burgulu topuz",
+        "en": "Side-twisted chignon on light brown hair",
+        "ru": "Шиньон со жгутом набок на светло-каштановых волосах",
+        "de": "Seitlich gedrehter Chignon auf hellbraunem Haar"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/topuz-5.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Balyajlı saçta bukleli dağınık topuz",
+        "en": "Loose curly updo on balayage hair",
+        "ru": "Небрежный пучок с локонами на волосах с балаяжем",
+        "de": "Lockere Hochsteckfrisur mit Locken auf Balayage-Haar"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/topuz-6.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Dalgalı yarım toplama saç modeli",
+        "en": "Half-up style with soft waves",
+        "ru": "Полусобранная причёска с мягкими волнами",
+        "de": "Halboffene Frisur mit weichen Wellen"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/topuz-7.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Örgülü yan topuz",
+        "en": "Braided side bun",
+        "ru": "Боковой пучок с косой",
+        "de": "Seitlicher Dutt mit Flechtzopf"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/topuz-8.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Bal tonlu röfleli saçta hacimli ense topuzu",
+        "en": "Voluminous low bun on hair with honey highlights",
+        "ru": "Объёмный низкий пучок на волосах с медовыми прядями",
+        "de": "Voluminöser tiefer Dutt auf Haar mit Honigsträhnen"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
       "src": "/images/gallery/ig-kaynak-sac-1.jpg",
       "category": "extension",
       "alt": {
