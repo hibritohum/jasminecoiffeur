@@ -207,6 +207,210 @@
     },
     {
       "type": "photo",
+      "src": "/images/gallery/gelin-1.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-2.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-3.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-4.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-5.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-6.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-7.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-8.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-9.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-10.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-11.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-12.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-13.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-14.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-15.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-16.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-17.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
       "src": "/images/gallery/ig-ombre-3.jpg",
       "category": "ombre",
       "alt": {
