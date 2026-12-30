@@ -363,6 +363,30 @@
     },
     {
       "type": "photo",
+      "src": "/images/gallery/topuz-9.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Dalgalı Hollywood stili gelin saçı",
+        "en": "Hollywood-style bridal waves",
+        "ru": "Свадебная укладка с голливудскими волнами",
+        "de": "Brautfrisur mit Hollywood-Wellen"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/topuz-10.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Çift örgülü dağınık topuz",
+        "en": "Double-braided loose updo",
+        "ru": "Небрежный пучок из двух кос",
+        "de": "Lockere Hochsteckfrisur mit zwei Flechtzöpfen"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
       "src": "/images/gallery/ig-kaynak-sac-1.jpg",
       "category": "extension",
       "alt": {
