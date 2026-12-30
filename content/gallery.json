@@ -411,6 +411,102 @@
     },
     {
       "type": "photo",
+      "src": "/images/gallery/makyaj-1.jpg",
+      "category": "makeup",
+      "alt": {
+        "tr": "Profesyonel makyaj",
+        "en": "Professional make-up",
+        "ru": "Профессиональный макияж",
+        "de": "Professionelles Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/makyaj-2.jpg",
+      "category": "makeup",
+      "alt": {
+        "tr": "Profesyonel makyaj",
+        "en": "Professional make-up",
+        "ru": "Профессиональный макияж",
+        "de": "Professionelles Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/makyaj-3.jpg",
+      "category": "makeup",
+      "alt": {
+        "tr": "Profesyonel makyaj",
+        "en": "Professional make-up",
+        "ru": "Профессиональный макияж",
+        "de": "Professionelles Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/makyaj-4.jpg",
+      "category": "makeup",
+      "alt": {
+        "tr": "Profesyonel makyaj",
+        "en": "Professional make-up",
+        "ru": "Профессиональный макияж",
+        "de": "Professionelles Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/makyaj-5.jpg",
+      "category": "makeup",
+      "alt": {
+        "tr": "Profesyonel makyaj",
+        "en": "Professional make-up",
+        "ru": "Профессиональный макияж",
+        "de": "Professionelles Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/makyaj-6.jpg",
+      "category": "makeup",
+      "alt": {
+        "tr": "Profesyonel makyaj",
+        "en": "Professional make-up",
+        "ru": "Профессиональный макияж",
+        "de": "Professionelles Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/makyaj-7.jpg",
+      "category": "makeup",
+      "alt": {
+        "tr": "Profesyonel makyaj",
+        "en": "Professional make-up",
+        "ru": "Профессиональный макияж",
+        "de": "Professionelles Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/makyaj-8.jpg",
+      "category": "makeup",
+      "alt": {
+        "tr": "Profesyonel makyaj",
+        "en": "Professional make-up",
+        "ru": "Профессиональный макияж",
+        "de": "Professionelles Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
       "src": "/images/gallery/ig-ombre-3.jpg",
       "category": "ombre",
       "alt": {
