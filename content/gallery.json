@@ -3,25 +3,13 @@
   "items": [
     {
       "type": "photo",
-      "src": "/images/gallery/ig-balyaj-1.jpg",
-      "category": "balayage",
+      "src": "/images/gallery/ig-topuz-2.jpg",
+      "category": "updo",
       "alt": {
-        "tr": "Kemer Jasmine Coiffeur'da bal ve bej tonlarında balyaj",
-        "en": "Honey and beige balayage at Jasmine Coiffeur, Kemer",
-        "ru": "Балаяж в медово-бежевых тонах, Jasmine Coiffeur, Кемер",
-        "de": "Balayage in Honig- und Beigetönen bei Jasmine Coiffeur, Kemer"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-ombre-1.jpg",
-      "category": "ombre",
-      "alt": {
-        "tr": "Küllü ombre ve dalgalı fön",
-        "en": "Ash ombré with soft waves",
-        "ru": "Пепельное омбре с мягкими волнами",
-        "de": "Asch-Ombré mit weichen Wellen"
+        "tr": "Topuz saç modeli",
+        "en": "Updo hairstyle",
+        "ru": "Причёска с пучком",
+        "de": "Hochsteckfrisur"
       },
       "sample": false
     },
@@ -39,6 +27,18 @@
     },
     {
       "type": "photo",
+      "src": "/images/gallery/gelin-12.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
       "src": "/images/gallery/ig-gelin-orgu.jpg",
       "category": "bridal",
       "alt": {
@@ -51,103 +51,7 @@
     },
     {
       "type": "photo",
-      "src": "/images/gallery/ig-renk-kizil-bob.jpg",
-      "category": "coloring",
-      "alt": {
-        "tr": "Bob kesimde bakır kızıl renk",
-        "en": "Copper red colour on a bob",
-        "ru": "Медно-рыжий цвет на стрижке боб",
-        "de": "Kupferrot auf einem Bob"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-rofle-1.jpg",
-      "category": "highlights",
-      "alt": {
-        "tr": "Sarı röfle ve dalgalı şekillendirme",
-        "en": "Blonde highlights with waves",
-        "ru": "Светлое мелирование с волнами",
-        "de": "Blonde Strähnen mit Wellen"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-balyaj-3.jpg",
-      "category": "balayage",
-      "alt": {
-        "tr": "Uzun saçta sıcak tonlu balyaj, Jasmine Coiffeur Kemer",
-        "en": "Warm-toned balayage on long hair, Jasmine Coiffeur Kemer",
-        "ru": "Тёплый балаяж на длинных волосах, Jasmine Coiffeur Кемер",
-        "de": "Warme Balayage auf langem Haar, Jasmine Coiffeur Kemer"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-gelin-topuz-2.jpg",
-      "category": "bridal",
-      "alt": {
-        "tr": "Taşlı tarakla dalgalı gelin topuzu",
-        "en": "Textured bridal updo with jewelled comb",
-        "ru": "Свадебный пучок с гребнем",
-        "de": "Brauthochsteckfrisur mit Schmuckkamm"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-kesim-bob.jpg",
-      "category": "haircut",
-      "alt": {
-        "tr": "Düz bob saç kesimi",
-        "en": "Straight bob haircut",
-        "ru": "Прямая стрижка боб",
-        "de": "Gerader Bob-Haarschnitt"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-ombre-2.jpg",
-      "category": "ombre",
-      "alt": {
-        "tr": "Kahveden bej tonlara ombre",
-        "en": "Ombré from brown to beige",
-        "ru": "Омбре от каштанового к бежевому",
-        "de": "Ombré von Braun zu Beige"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-renk-bordo.jpg",
-      "category": "coloring",
-      "alt": {
-        "tr": "Bordo saç renklendirme",
-        "en": "Burgundy hair colour",
-        "ru": "Окрашивание в бордовый цвет",
-        "de": "Bordeaux-Haarfarbe"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-sombre-1.jpg",
-      "category": "ombre",
-      "alt": {
-        "tr": "Katlı kesimde sombre",
-        "en": "Sombré on a layered cut",
-        "ru": "Сомбре на многослойной стрижке",
-        "de": "Sombré auf Stufenschnitt"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-topuz-2.jpg",
+      "src": "/images/gallery/topuz-5.jpg",
       "category": "updo",
       "alt": {
         "tr": "Topuz saç modeli",
@@ -159,49 +63,13 @@
     },
     {
       "type": "photo",
-      "src": "/images/gallery/ig-balyaj-2.jpg",
+      "src": "/images/gallery/ig-balyaj-1.jpg",
       "category": "balayage",
       "alt": {
-        "tr": "Koyu kahve saçta doğal geçişli balyaj",
-        "en": "Natural blended balayage on dark brown hair",
-        "ru": "Балаяж с мягким переходом на тёмно-каштановых волосах",
-        "de": "Balayage mit weichem Übergang auf dunkelbraunem Haar"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-renk-acma-bob.jpg",
-      "category": "coloring",
-      "alt": {
-        "tr": "Bob kesimde açma ve sarı renk",
-        "en": "Lightening and blonde colour on a bob",
-        "ru": "Осветление и блонд на стрижке боб",
-        "de": "Aufhellung und Blond auf einem Bob"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/fb-gelin-topuz-6.jpg",
-      "category": "bridal",
-      "alt": {
-        "tr": "Çiçek aksesuarlı dalgalı gelin topuzu",
-        "en": "Wavy bridal updo with floral accessory",
-        "ru": "Свадебный пучок с цветочным украшением",
-        "de": "Brauthochsteckfrisur mit Blütenschmuck"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-gelin-topuz-1.jpg",
-      "category": "bridal",
-      "alt": {
-        "tr": "Topuz saç modeli",
-        "en": "Updo hairstyle",
-        "ru": "Причёска с пучком",
-        "de": "Hochsteckfrisur"
+        "tr": "Kemer Jasmine Coiffeur'da bal ve bej tonlarında balyaj",
+        "en": "Honey and beige balayage at Jasmine Coiffeur, Kemer",
+        "ru": "Балаяж в медово-бежевых тонах, Jasmine Coiffeur, Кемер",
+        "de": "Balayage in Honig- und Beigetönen bei Jasmine Coiffeur, Kemer"
       },
       "sample": false
     },
@@ -219,97 +87,49 @@
     },
     {
       "type": "photo",
-      "src": "/images/gallery/gelin-2.jpg",
-      "category": "bridal",
+      "src": "/images/gallery/ig-renk-kizil-bob.jpg",
+      "category": "coloring",
       "alt": {
-        "tr": "Gelin saçı ve makyajı",
-        "en": "Bridal hair and make-up",
-        "ru": "Свадебная причёска и макияж",
-        "de": "Brautfrisur und Make-up"
+        "tr": "Bob kesimde bakır kızıl renk",
+        "en": "Copper red colour on a bob",
+        "ru": "Медно-рыжий цвет на стрижке боб",
+        "de": "Kupferrot auf einem Bob"
       },
       "sample": false
     },
     {
       "type": "photo",
-      "src": "/images/gallery/gelin-3.jpg",
-      "category": "bridal",
+      "src": "/images/gallery/makyaj-8.jpg",
+      "category": "makeup",
       "alt": {
-        "tr": "Gelin saçı ve makyajı",
-        "en": "Bridal hair and make-up",
-        "ru": "Свадебная причёска и макияж",
-        "de": "Brautfrisur und Make-up"
+        "tr": "Profesyonel makyaj",
+        "en": "Professional make-up",
+        "ru": "Профессиональный макияж",
+        "de": "Professionelles Make-up"
       },
       "sample": false
     },
     {
       "type": "photo",
-      "src": "/images/gallery/gelin-4.jpg",
-      "category": "bridal",
+      "src": "/images/gallery/topuz-8.jpg",
+      "category": "updo",
       "alt": {
-        "tr": "Gelin saçı ve makyajı",
-        "en": "Bridal hair and make-up",
-        "ru": "Свадебная причёска и макияж",
-        "de": "Brautfrisur und Make-up"
+        "tr": "Topuz saç modeli",
+        "en": "Updo hairstyle",
+        "ru": "Причёска с пучком",
+        "de": "Hochsteckfrisur"
       },
       "sample": false
     },
     {
       "type": "photo",
-      "src": "/images/gallery/gelin-5.jpg",
-      "category": "bridal",
+      "src": "/images/gallery/ig-ombre-1.jpg",
+      "category": "ombre",
       "alt": {
-        "tr": "Gelin saçı ve makyajı",
-        "en": "Bridal hair and make-up",
-        "ru": "Свадебная причёска и макияж",
-        "de": "Brautfrisur und Make-up"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/gelin-6.jpg",
-      "category": "bridal",
-      "alt": {
-        "tr": "Gelin saçı ve makyajı",
-        "en": "Bridal hair and make-up",
-        "ru": "Свадебная причёска и макияж",
-        "de": "Brautfrisur und Make-up"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/gelin-7.jpg",
-      "category": "bridal",
-      "alt": {
-        "tr": "Gelin saçı ve makyajı",
-        "en": "Bridal hair and make-up",
-        "ru": "Свадебная причёска и макияж",
-        "de": "Brautfrisur und Make-up"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/gelin-8.jpg",
-      "category": "bridal",
-      "alt": {
-        "tr": "Gelin saçı ve makyajı",
-        "en": "Bridal hair and make-up",
-        "ru": "Свадебная причёска и макияж",
-        "de": "Brautfrisur und Make-up"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/gelin-9.jpg",
-      "category": "bridal",
-      "alt": {
-        "tr": "Gelin saçı ve makyajı",
-        "en": "Bridal hair and make-up",
-        "ru": "Свадебная причёска и макияж",
-        "de": "Brautfrisur und Make-up"
+        "tr": "Küllü ombre ve dalgalı fön",
+        "en": "Ash ombré with soft waves",
+        "ru": "Пепельное омбре с мягкими волнами",
+        "de": "Asch-Ombré mit weichen Wellen"
       },
       "sample": false
     },
@@ -327,49 +147,25 @@
     },
     {
       "type": "photo",
-      "src": "/images/gallery/gelin-11.jpg",
-      "category": "bridal",
+      "src": "/images/gallery/ig-sombre-1.jpg",
+      "category": "ombre",
       "alt": {
-        "tr": "Gelin saçı ve makyajı",
-        "en": "Bridal hair and make-up",
-        "ru": "Свадебная причёска и макияж",
-        "de": "Brautfrisur und Make-up"
+        "tr": "Katlı kesimde sombre",
+        "en": "Sombré on a layered cut",
+        "ru": "Сомбре на многослойной стрижке",
+        "de": "Sombré auf Stufenschnitt"
       },
       "sample": false
     },
     {
       "type": "photo",
-      "src": "/images/gallery/gelin-12.jpg",
-      "category": "bridal",
+      "src": "/images/gallery/topuz-7.jpg",
+      "category": "updo",
       "alt": {
-        "tr": "Gelin saçı ve makyajı",
-        "en": "Bridal hair and make-up",
-        "ru": "Свадебная причёска и макияж",
-        "de": "Brautfrisur und Make-up"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/gelin-13.jpg",
-      "category": "bridal",
-      "alt": {
-        "tr": "Gelin saçı ve makyajı",
-        "en": "Bridal hair and make-up",
-        "ru": "Свадебная причёска и макияж",
-        "de": "Brautfrisur und Make-up"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/gelin-14.jpg",
-      "category": "bridal",
-      "alt": {
-        "tr": "Gelin saçı ve makyajı",
-        "en": "Bridal hair and make-up",
-        "ru": "Свадебная причёска и макияж",
-        "de": "Brautfrisur und Make-up"
+        "tr": "Topuz saç modeli",
+        "en": "Updo hairstyle",
+        "ru": "Причёска с пучком",
+        "de": "Hochsteckfrisur"
       },
       "sample": false
     },
@@ -387,13 +183,433 @@
     },
     {
       "type": "photo",
-      "src": "/images/gallery/gelin-16.jpg",
+      "src": "/images/gallery/ig-balyaj-2.jpg",
+      "category": "balayage",
+      "alt": {
+        "tr": "Koyu kahve saçta doğal geçişli balyaj",
+        "en": "Natural blended balayage on dark brown hair",
+        "ru": "Балаяж с мягким переходом на тёмно-каштановых волосах",
+        "de": "Balayage mit weichem Übergang auf dunkelbraunem Haar"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/makyaj-4.jpg",
+      "category": "makeup",
+      "alt": {
+        "tr": "Profesyonel makyaj",
+        "en": "Professional make-up",
+        "ru": "Профессиональный макияж",
+        "de": "Professionelles Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-renk-bordo.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Bordo saç renklendirme",
+        "en": "Burgundy hair colour",
+        "ru": "Окрашивание в бордовый цвет",
+        "de": "Bordeaux-Haarfarbe"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-11.jpg",
       "category": "bridal",
       "alt": {
         "tr": "Gelin saçı ve makyajı",
         "en": "Bridal hair and make-up",
         "ru": "Свадебная причёска и макияж",
         "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/topuz-6.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Topuz saç modeli",
+        "en": "Updo hairstyle",
+        "ru": "Причёска с пучком",
+        "de": "Hochsteckfrisur"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-gelin-topuz-1.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Topuz saç modeli",
+        "en": "Updo hairstyle",
+        "ru": "Причёска с пучком",
+        "de": "Hochsteckfrisur"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-rofle-2.jpg",
+      "category": "highlights",
+      "alt": {
+        "tr": "Kısa saçta küllü röfle",
+        "en": "Ash highlights on shorter hair",
+        "ru": "Пепельное мелирование на коротких волосах",
+        "de": "Aschige Strähnen auf kürzerem Haar"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-13.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/topuz-9.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Topuz saç modeli",
+        "en": "Updo hairstyle",
+        "ru": "Причёска с пучком",
+        "de": "Hochsteckfrisur"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/makyaj-3.jpg",
+      "category": "makeup",
+      "alt": {
+        "tr": "Profesyonel makyaj",
+        "en": "Professional make-up",
+        "ru": "Профессиональный макияж",
+        "de": "Professionelles Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-ombre-3.jpg",
+      "category": "ombre",
+      "alt": {
+        "tr": "Düz kesimde küllü ombre",
+        "en": "Ash ombré on a straight cut",
+        "ru": "Пепельное омбре на прямой стрижке",
+        "de": "Asch-Ombré auf geradem Schnitt"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-5.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/topuz-1.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Topuz saç modeli",
+        "en": "Updo hairstyle",
+        "ru": "Причёска с пучком",
+        "de": "Hochsteckfrisur"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-balyaj-4.jpg",
+      "category": "balayage",
+      "alt": {
+        "tr": "Küllü sarı uçlu balyaj",
+        "en": "Balayage with ash-blonde ends",
+        "ru": "Балаяж с пепельно-блондовыми концами",
+        "de": "Balayage mit aschblonden Spitzen"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-6.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-renk-acma-bob.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Bob kesimde açma ve sarı renk",
+        "en": "Lightening and blonde colour on a bob",
+        "ru": "Осветление и блонд на стрижке боб",
+        "de": "Aufhellung und Blond auf einem Bob"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/topuz-3.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Topuz saç modeli",
+        "en": "Updo hairstyle",
+        "ru": "Причёска с пучком",
+        "de": "Hochsteckfrisur"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-14.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/makyaj-6.jpg",
+      "category": "makeup",
+      "alt": {
+        "tr": "Profesyonel makyaj",
+        "en": "Professional make-up",
+        "ru": "Профессиональный макияж",
+        "de": "Professionelles Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-gelin-topuz-2.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Taşlı tarakla dalgalı gelin topuzu",
+        "en": "Textured bridal updo with jewelled comb",
+        "ru": "Свадебный пучок с гребнем",
+        "de": "Brauthochsteckfrisur mit Schmuckkamm"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/topuz-2.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Topuz saç modeli",
+        "en": "Updo hairstyle",
+        "ru": "Причёска с пучком",
+        "de": "Hochsteckfrisur"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-2.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-balyaj-5.jpg",
+      "category": "balayage",
+      "alt": {
+        "tr": "Düz saçta bej balyaj",
+        "en": "Beige balayage on straight hair",
+        "ru": "Бежевый балаяж на прямых волосах",
+        "de": "Beige Balayage auf glattem Haar"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/makyaj-7.jpg",
+      "category": "makeup",
+      "alt": {
+        "tr": "Profesyonel makyaj",
+        "en": "Professional make-up",
+        "ru": "Профессиональный макияж",
+        "de": "Professionelles Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-3.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/topuz-4.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Topuz saç modeli",
+        "en": "Updo hairstyle",
+        "ru": "Причёска с пучком",
+        "de": "Hochsteckfrisur"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-ombre-2.jpg",
+      "category": "ombre",
+      "alt": {
+        "tr": "Kahveden bej tonlara ombre",
+        "en": "Ombré from brown to beige",
+        "ru": "Омбре от каштанового к бежевому",
+        "de": "Ombré von Braun zu Beige"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-7.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/topuz-10.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Topuz saç modeli",
+        "en": "Updo hairstyle",
+        "ru": "Причёска с пучком",
+        "de": "Hochsteckfrisur"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/fb-gelin-topuz-6.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Çiçek aksesuarlı dalgalı gelin topuzu",
+        "en": "Wavy bridal updo with floral accessory",
+        "ru": "Свадебный пучок с цветочным украшением",
+        "de": "Brauthochsteckfrisur mit Blütenschmuck"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-8.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-kaynak-sac-1.jpg",
+      "category": "extension",
+      "alt": {
+        "tr": "Mikro kaynak saç ile uzun ve hacimli görünüm",
+        "en": "Micro hair extensions for length and volume",
+        "ru": "Микро-наращивание для длины и объёма",
+        "de": "Mikro-Extensions für Länge und Volumen"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/makyaj-5.jpg",
+      "category": "makeup",
+      "alt": {
+        "tr": "Profesyonel makyaj",
+        "en": "Professional make-up",
+        "ru": "Профессиональный макияж",
+        "de": "Professionelles Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-9.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-balyaj-3.jpg",
+      "category": "balayage",
+      "alt": {
+        "tr": "Uzun saçta sıcak tonlu balyaj, Jasmine Coiffeur Kemer",
+        "en": "Warm-toned balayage on long hair, Jasmine Coiffeur Kemer",
+        "ru": "Тёплый балаяж на длинных волосах, Jasmine Coiffeur Кемер",
+        "de": "Warme Balayage auf langem Haar, Jasmine Coiffeur Kemer"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-topuz-1.jpg",
+      "category": "updo",
+      "alt": {
+        "tr": "Topuz saç modeli",
+        "en": "Updo hairstyle",
+        "ru": "Причёска с пучком",
+        "de": "Hochsteckfrisur"
       },
       "sample": false
     },
@@ -406,6 +622,54 @@
         "en": "Bridal hair and make-up",
         "ru": "Свадебная причёска и макияж",
         "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-rofle-1.jpg",
+      "category": "highlights",
+      "alt": {
+        "tr": "Sarı röfle ve dalgalı şekillendirme",
+        "en": "Blonde highlights with waves",
+        "ru": "Светлое мелирование с волнами",
+        "de": "Blonde Strähnen mit Wellen"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/gelin-4.jpg",
+      "category": "bridal",
+      "alt": {
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-kesim-bob.jpg",
+      "category": "haircut",
+      "alt": {
+        "tr": "Düz bob saç kesimi",
+        "en": "Straight bob haircut",
+        "ru": "Прямая стрижка боб",
+        "de": "Gerader Bob-Haarschnitt"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/ig-renk-bej-blond.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Bej sarı saç renklendirme",
+        "en": "Beige blonde hair colour",
+        "ru": "Окрашивание в бежевый блонд",
+        "de": "Beigeblonde Haarfarbe"
       },
       "sample": false
     },
@@ -435,277 +699,13 @@
     },
     {
       "type": "photo",
-      "src": "/images/gallery/makyaj-3.jpg",
-      "category": "makeup",
+      "src": "/images/gallery/gelin-16.jpg",
+      "category": "bridal",
       "alt": {
-        "tr": "Profesyonel makyaj",
-        "en": "Professional make-up",
-        "ru": "Профессиональный макияж",
-        "de": "Professionelles Make-up"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/makyaj-4.jpg",
-      "category": "makeup",
-      "alt": {
-        "tr": "Profesyonel makyaj",
-        "en": "Professional make-up",
-        "ru": "Профессиональный макияж",
-        "de": "Professionelles Make-up"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/makyaj-5.jpg",
-      "category": "makeup",
-      "alt": {
-        "tr": "Profesyonel makyaj",
-        "en": "Professional make-up",
-        "ru": "Профессиональный макияж",
-        "de": "Professionelles Make-up"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/makyaj-6.jpg",
-      "category": "makeup",
-      "alt": {
-        "tr": "Profesyonel makyaj",
-        "en": "Professional make-up",
-        "ru": "Профессиональный макияж",
-        "de": "Professionelles Make-up"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/makyaj-7.jpg",
-      "category": "makeup",
-      "alt": {
-        "tr": "Profesyonel makyaj",
-        "en": "Professional make-up",
-        "ru": "Профессиональный макияж",
-        "de": "Professionelles Make-up"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/makyaj-8.jpg",
-      "category": "makeup",
-      "alt": {
-        "tr": "Profesyonel makyaj",
-        "en": "Professional make-up",
-        "ru": "Профессиональный макияж",
-        "de": "Professionelles Make-up"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-ombre-3.jpg",
-      "category": "ombre",
-      "alt": {
-        "tr": "Düz kesimde küllü ombre",
-        "en": "Ash ombré on a straight cut",
-        "ru": "Пепельное омбре на прямой стрижке",
-        "de": "Asch-Ombré auf geradem Schnitt"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-rofle-2.jpg",
-      "category": "highlights",
-      "alt": {
-        "tr": "Kısa saçta küllü röfle",
-        "en": "Ash highlights on shorter hair",
-        "ru": "Пепельное мелирование на коротких волосах",
-        "de": "Aschige Strähnen auf kürzerem Haar"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-balyaj-4.jpg",
-      "category": "balayage",
-      "alt": {
-        "tr": "Küllü sarı uçlu balyaj",
-        "en": "Balayage with ash-blonde ends",
-        "ru": "Балаяж с пепельно-блондовыми концами",
-        "de": "Balayage mit aschblonden Spitzen"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-renk-bej-blond.jpg",
-      "category": "coloring",
-      "alt": {
-        "tr": "Bej sarı saç renklendirme",
-        "en": "Beige blonde hair colour",
-        "ru": "Окрашивание в бежевый блонд",
-        "de": "Beigeblonde Haarfarbe"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-topuz-1.jpg",
-      "category": "updo",
-      "alt": {
-        "tr": "Topuz saç modeli",
-        "en": "Updo hairstyle",
-        "ru": "Причёска с пучком",
-        "de": "Hochsteckfrisur"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/topuz-1.jpg",
-      "category": "updo",
-      "alt": {
-        "tr": "Topuz saç modeli",
-        "en": "Updo hairstyle",
-        "ru": "Причёска с пучком",
-        "de": "Hochsteckfrisur"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/topuz-2.jpg",
-      "category": "updo",
-      "alt": {
-        "tr": "Topuz saç modeli",
-        "en": "Updo hairstyle",
-        "ru": "Причёска с пучком",
-        "de": "Hochsteckfrisur"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/topuz-3.jpg",
-      "category": "updo",
-      "alt": {
-        "tr": "Topuz saç modeli",
-        "en": "Updo hairstyle",
-        "ru": "Причёска с пучком",
-        "de": "Hochsteckfrisur"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/topuz-4.jpg",
-      "category": "updo",
-      "alt": {
-        "tr": "Topuz saç modeli",
-        "en": "Updo hairstyle",
-        "ru": "Причёска с пучком",
-        "de": "Hochsteckfrisur"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/topuz-5.jpg",
-      "category": "updo",
-      "alt": {
-        "tr": "Topuz saç modeli",
-        "en": "Updo hairstyle",
-        "ru": "Причёска с пучком",
-        "de": "Hochsteckfrisur"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/topuz-6.jpg",
-      "category": "updo",
-      "alt": {
-        "tr": "Topuz saç modeli",
-        "en": "Updo hairstyle",
-        "ru": "Причёска с пучком",
-        "de": "Hochsteckfrisur"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/topuz-7.jpg",
-      "category": "updo",
-      "alt": {
-        "tr": "Topuz saç modeli",
-        "en": "Updo hairstyle",
-        "ru": "Причёска с пучком",
-        "de": "Hochsteckfrisur"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/topuz-8.jpg",
-      "category": "updo",
-      "alt": {
-        "tr": "Topuz saç modeli",
-        "en": "Updo hairstyle",
-        "ru": "Причёска с пучком",
-        "de": "Hochsteckfrisur"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/topuz-9.jpg",
-      "category": "updo",
-      "alt": {
-        "tr": "Topuz saç modeli",
-        "en": "Updo hairstyle",
-        "ru": "Причёска с пучком",
-        "de": "Hochsteckfrisur"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/topuz-10.jpg",
-      "category": "updo",
-      "alt": {
-        "tr": "Topuz saç modeli",
-        "en": "Updo hairstyle",
-        "ru": "Причёска с пучком",
-        "de": "Hochsteckfrisur"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-kaynak-sac-1.jpg",
-      "category": "extension",
-      "alt": {
-        "tr": "Mikro kaynak saç ile uzun ve hacimli görünüm",
-        "en": "Micro hair extensions for length and volume",
-        "ru": "Микро-наращивание для длины и объёма",
-        "de": "Mikro-Extensions für Länge und Volumen"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/ig-balyaj-5.jpg",
-      "category": "balayage",
-      "alt": {
-        "tr": "Düz saçta bej balyaj",
-        "en": "Beige balayage on straight hair",
-        "ru": "Бежевый балаяж на прямых волосах",
-        "de": "Beige Balayage auf glattem Haar"
+        "tr": "Gelin saçı ve makyajı",
+        "en": "Bridal hair and make-up",
+        "ru": "Свадебная причёска и макияж",
+        "de": "Brautfrisur und Make-up"
       },
       "sample": false
     },
@@ -718,6 +718,30 @@
         "en": "Jasmine Coiffeur salon entrance and sign, Atatürk Street, Kemer",
         "ru": "Вход и вывеска салона Jasmine Coiffeur, улица Ататюрка, Кемер",
         "de": "Eingang und Schild des Salons Jasmine Coiffeur, Atatürk-Straße, Kemer"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/salon-resepsiyon.jpg",
+      "category": "salon",
+      "alt": {
+        "tr": "Jasmine Coiffeur salonunun resepsiyonu ve bakım ürünleri rafı",
+        "en": "Reception desk and hair care products at Jasmine Coiffeur",
+        "ru": "Ресепшн и средства по уходу в салоне Jasmine Coiffeur",
+        "de": "Empfang und Pflegeprodukte im Salon Jasmine Coiffeur"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/salon-bekleme-alani.jpg",
+      "category": "salon",
+      "alt": {
+        "tr": "Jasmine Coiffeur salonunun bekleme ve ikram alanı",
+        "en": "Waiting and refreshment area at Jasmine Coiffeur",
+        "ru": "Зона ожидания в салоне Jasmine Coiffeur",
+        "de": "Wartebereich im Salon Jasmine Coiffeur"
       },
       "sample": false
     },
@@ -747,13 +771,13 @@
     },
     {
       "type": "photo",
-      "src": "/images/gallery/salon-resepsiyon.jpg",
+      "src": "/images/gallery/salon-bakim-alani.jpg",
       "category": "salon",
       "alt": {
-        "tr": "Jasmine Coiffeur salonunun resepsiyonu ve bakım ürünleri rafı",
-        "en": "Reception desk and hair care products at Jasmine Coiffeur",
-        "ru": "Ресепшн и средства по уходу в салоне Jasmine Coiffeur",
-        "de": "Empfang und Pflegeprodukte im Salon Jasmine Coiffeur"
+        "tr": "Jasmine Coiffeur salonunda ışık alan bakım bölümü",
+        "en": "Bright treatment area at Jasmine Coiffeur",
+        "ru": "Светлая зона ухода в салоне Jasmine Coiffeur",
+        "de": "Heller Behandlungsbereich im Salon Jasmine Coiffeur"
       },
       "sample": false
     },
@@ -766,30 +790,6 @@
         "en": "Hair extension colour options at Jasmine Coiffeur",
         "ru": "Варианты цвета волос для наращивания в салоне Jasmine Coiffeur",
         "de": "Farbauswahl für Haarverlängerungen im Salon Jasmine Coiffeur"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/salon-bekleme-alani.jpg",
-      "category": "salon",
-      "alt": {
-        "tr": "Jasmine Coiffeur salonunun bekleme ve ikram alanı",
-        "en": "Waiting and refreshment area at Jasmine Coiffeur",
-        "ru": "Зона ожидания в салоне Jasmine Coiffeur",
-        "de": "Wartebereich im Salon Jasmine Coiffeur"
-      },
-      "sample": false
-    },
-    {
-      "type": "photo",
-      "src": "/images/gallery/salon-bakim-alani.jpg",
-      "category": "salon",
-      "alt": {
-        "tr": "Jasmine Coiffeur salonunda ışık alan bakım bölümü",
-        "en": "Bright treatment area at Jasmine Coiffeur",
-        "ru": "Светлая зона ухода в салоне Jasmine Coiffeur",
-        "de": "Heller Behandlungsbereich im Salon Jasmine Coiffeur"
       },
       "sample": false
     }

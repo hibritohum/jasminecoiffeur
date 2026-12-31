@@ -8,7 +8,8 @@ export const realImages: Record<string, string> = {
   "hair-cut-design": "/images/gallery/ig-kesim-bob.jpg",
   "hair-coloring": "/images/gallery/ig-balyaj-3.jpg",
   "styling-special": "/images/gallery/ig-topuz-2.jpg",
-  "bridal-packages": "/images/gallery/ig-gelin-orgu.jpg",
+  "bridal-packages": "/images/services/gelin-paketleri.jpg",
+  makeup: "/images/services/profesyonel-makyaj.jpg",
   // uygulama sayfaları
   balayage: "/images/gallery/ig-balyaj-1.jpg",
   ombre: "/images/gallery/ig-ombre-1.jpg",
