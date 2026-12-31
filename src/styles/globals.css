@@ -61,3 +61,8 @@
 
 /* Çerez tercihi kayıtlıysa bildirim ilk boyamada da görünmesin */
 .jc-consented .jc-cookie { display: none; }
+
+/* Yılbaşı açılış videosu: yalnızca html.jc-intro varken görünür */
+#jc-intro { display: none; }
+html.jc-intro #jc-intro { display: flex; }
+html.jc-intro body { overflow: hidden; }

@@ -13,6 +13,8 @@ import CookieConsent from "@/components/CookieConsent";
 import Reveal from "@/components/Reveal";
 import JsonLd from "@/components/JsonLd";
 import Analytics from "@/components/Analytics";
+import NewYearIntro from "@/components/NewYearIntro";
+import { introHeadScript } from "@/lib/intro";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -60,6 +62,7 @@ export default async function LangLayout({ children, params }: { children: React
     <html lang={l}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js');try{if(localStorage.getItem('jc-consent'))document.documentElement.classList.add('jc-consented')}catch(e){}" }} />
+        <script dangerouslySetInnerHTML={{ __html: introHeadScript }} />
       </head>
       <body>
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-cream focus:px-4 focus:py-3 focus:text-sm">
@@ -73,6 +76,7 @@ export default async function LangLayout({ children, params }: { children: React
         <FloatingWhatsApp label={t.wa.float} message={t.wa.book} callLabel={t.contact.call} bookLabel={t.nav.book} bookHref={`/${l}/appointment/`} />
         <CookieConsent lang={l} t={t.cookie} />
         <Reveal />
+        <NewYearIntro lang={l} />
         <Analytics gtmId={(site.gtmContainerId || "").trim()} gaId={(site.ga4MeasurementId || "").trim()} />
         <JsonLd data={salonSchema(l)} />
       </body>
