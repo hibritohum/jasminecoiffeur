@@ -19,7 +19,7 @@ const LABELS: Record<Locale, { skip: string; title: string; soundOn: string; sou
 };
 
 /** Videoda ses parçası varsa true yapın; ses düğmesi görünür. */
-const HAS_AUDIO = false;
+const HAS_AUDIO = true;
 
 export default function NewYearIntro({ lang }: { lang: Locale }) {
   const [active, setActive] = useState(false);
