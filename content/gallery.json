@@ -99,6 +99,18 @@
     },
     {
       "type": "photo",
+      "src": "/images/gallery/renk-23.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
       "src": "/images/gallery/ig-renk-kizil-bob.jpg",
       "category": "coloring",
       "alt": {
@@ -142,6 +154,18 @@
         "en": "Updo hairstyle",
         "ru": "Причёска с пучком",
         "de": "Hochsteckfrisur"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/renk-22.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
       },
       "sample": false
     },
@@ -195,6 +219,18 @@
     },
     {
       "type": "photo",
+      "src": "/images/gallery/renk-18.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
       "src": "/images/gallery/topuz-7.jpg",
       "category": "updo",
       "alt": {
@@ -238,6 +274,18 @@
         "en": "Natural blended balayage on dark brown hair",
         "ru": "Балаяж с мягким переходом на тёмно-каштановых волосах",
         "de": "Balayage mit weichem Übergang auf dunkelbraunem Haar"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/renk-21.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
       },
       "sample": false
     },
@@ -291,6 +339,18 @@
     },
     {
       "type": "photo",
+      "src": "/images/gallery/renk-17.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
       "src": "/images/gallery/topuz-6.jpg",
       "category": "updo",
       "alt": {
@@ -339,6 +399,18 @@
     },
     {
       "type": "photo",
+      "src": "/images/gallery/renk-19.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
       "src": "/images/gallery/gelin-13.jpg",
       "category": "bridal",
       "alt": {
@@ -382,6 +454,18 @@
         "en": "Professional make-up",
         "ru": "Профессиональный макияж",
         "de": "Professionelles Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/renk-20.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
       },
       "sample": false
     },
