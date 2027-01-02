@@ -75,6 +75,18 @@
     },
     {
       "type": "photo",
+      "src": "/images/gallery/renk-1.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
       "src": "/images/gallery/gelin-1.jpg",
       "category": "bridal",
       "alt": {
@@ -106,6 +118,18 @@
         "en": "Professional make-up",
         "ru": "Профессиональный макияж",
         "de": "Professionelles Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/renk-3.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
       },
       "sample": false
     },
@@ -147,6 +171,18 @@
     },
     {
       "type": "photo",
+      "src": "/images/gallery/renk-7.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
       "src": "/images/gallery/ig-sombre-1.jpg",
       "category": "ombre",
       "alt": {
@@ -178,6 +214,18 @@
         "en": "Bridal hair and make-up",
         "ru": "Свадебная причёска и макияж",
         "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/renk-14.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
       },
       "sample": false
     },
@@ -219,6 +267,18 @@
     },
     {
       "type": "photo",
+      "src": "/images/gallery/renk-13.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
       "src": "/images/gallery/gelin-11.jpg",
       "category": "bridal",
       "alt": {
@@ -250,6 +310,18 @@
         "en": "Updo hairstyle",
         "ru": "Причёска с пучком",
         "de": "Hochsteckfrisur"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/renk-12.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
       },
       "sample": false
     },
@@ -291,6 +363,18 @@
     },
     {
       "type": "photo",
+      "src": "/images/gallery/renk-6.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
       "src": "/images/gallery/makyaj-3.jpg",
       "category": "makeup",
       "alt": {
@@ -322,6 +406,18 @@
         "en": "Bridal hair and make-up",
         "ru": "Свадебная причёска и макияж",
         "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/renk-5.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
       },
       "sample": false
     },
@@ -363,6 +459,18 @@
     },
     {
       "type": "photo",
+      "src": "/images/gallery/renk-8.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
       "src": "/images/gallery/ig-renk-acma-bob.jpg",
       "category": "coloring",
       "alt": {
@@ -394,6 +502,18 @@
         "en": "Bridal hair and make-up",
         "ru": "Свадебная причёска и макияж",
         "de": "Brautfrisur und Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/renk-15.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
       },
       "sample": false
     },
@@ -435,6 +555,18 @@
     },
     {
       "type": "photo",
+      "src": "/images/gallery/renk-4.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
       "src": "/images/gallery/gelin-2.jpg",
       "category": "bridal",
       "alt": {
@@ -466,6 +598,18 @@
         "en": "Professional make-up",
         "ru": "Профессиональный макияж",
         "de": "Professionelles Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/renk-16.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
       },
       "sample": false
     },
@@ -507,6 +651,18 @@
     },
     {
       "type": "photo",
+      "src": "/images/gallery/renk-9.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
       "src": "/images/gallery/gelin-7.jpg",
       "category": "bridal",
       "alt": {
@@ -543,6 +699,18 @@
     },
     {
       "type": "photo",
+      "src": "/images/gallery/renk-10.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
       "src": "/images/gallery/gelin-8.jpg",
       "category": "bridal",
       "alt": {
@@ -574,6 +742,18 @@
         "en": "Professional make-up",
         "ru": "Профессиональный макияж",
         "de": "Professionelles Make-up"
+      },
+      "sample": false
+    },
+    {
+      "type": "photo",
+      "src": "/images/gallery/renk-11.jpg",
+      "category": "coloring",
+      "alt": {
+        "tr": "Saç renklendirme",
+        "en": "Hair colouring",
+        "ru": "Окрашивание волос",
+        "de": "Haarfärbung"
       },
       "sample": false
     },
